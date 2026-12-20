@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, glossário, trilha de aprendizagem e normas oficiais.">
+<meta name="description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, prova final, glossário, trilha de aprendizagem com comprovante e normas oficiais.">
 <meta name="theme-color" content="#11322B">
 <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="APP GECOR — Controle Interno e Gestão de Riscos">
-<meta property="og:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, glossário, trilha de aprendizagem e normas oficiais.">
+<meta property="og:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, prova final, glossário, trilha de aprendizagem com comprovante e normas oficiais.">
 <meta property="og:image" content="assets/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="APP GECOR — Controle Interno e Gestão de Riscos">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="APP GECOR — Controle Interno e Gestão de Riscos">
-<meta name="twitter:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, glossário, trilha de aprendizagem e normas oficiais.">
+<meta name="twitter:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, prova final, glossário, trilha de aprendizagem com comprovante e normas oficiais.">
 <meta name="twitter:image" content="assets/og-image.png">
 <title>Controle Interno e Gestão de Riscos</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -258,7 +258,62 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
 .passo .acoes button.concluir[aria-pressed="true"]{background:var(--gold);color:#11322b;border-color:var(--gold)}
 .trilha-progresso{margin:0 0 20px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
 .trilha-progresso p{margin:0 0 10px;font-weight:600}
-@media (max-width:560px){.passo{flex-direction:column}.quiz-box{padding:24px 18px}}
+.chips button.prova-final-btn{background:var(--gold);color:#11322b;border-color:var(--gold);font-weight:700}
+.chips button.prova-final-btn[aria-pressed="true"]{background:var(--navy);color:var(--gold-light);border-color:var(--gold)}
+.prova-melhor{color:var(--muted);font-weight:600;margin:-6px 0 18px}
+.opcoes button.selecionada{background:var(--gold);color:#11322b;border-color:var(--gold);font-weight:700}
+.quiz-nav button.secundario{background:transparent;color:var(--card-ink);border-color:rgba(212,168,69,.7)}
+.resultado-temas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:18px}
+.resultado-temas div{background:var(--panel);border:1px solid rgba(212,168,69,.35);border-radius:14px;padding:13px 15px}
+.resultado-temas b{display:block;color:var(--gold-light);font-size:1.25rem}
+.resultado-temas span{color:var(--card-muted);font-size:.92rem}
+.revisao{margin-top:20px;display:grid;gap:9px}
+.revisao details{background:rgba(227,235,231,.07);border:1px solid rgba(212,168,69,.35);border-radius:14px;padding:12px 15px}
+.revisao summary{cursor:pointer;font-weight:600;min-height:2.75rem;display:flex;align-items:center}
+.revisao p{color:var(--card-muted);margin:8px 0}
+.revisao b{color:var(--gold-light)}
+.comprovante-box{margin-top:22px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;position:relative}
+.comprovante-box::before{content:"";position:absolute;top:0;left:24px;width:46px;height:3px;background:var(--gold);border-radius:0 0 999px 999px}
+.comprovante-box h3{font-size:1.4rem;margin-bottom:8px}
+.comprovante-box>p{color:var(--muted);margin:0 0 16px;max-width:44em}
+.comprovante-form{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.comprovante-form label{display:grid;gap:6px;font-weight:700;flex:1 1 260px}
+.comprovante-form input{width:100%;padding:12px 16px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:inherit;min-height:2.75rem}
+.comprovante-form input:disabled{opacity:.55}
+.btn-ouro{background:var(--gold);color:#11322b;border:1px solid var(--gold);border-radius:999px;padding:10px 22px;font-weight:700}
+.btn-ouro:disabled{opacity:.45;cursor:default}
+.comprovante-erro{color:#9c2b1b;font-weight:700;margin:12px 0 0}
+@media (prefers-color-scheme:dark){.comprovante-erro{color:#ffb4a2}}
+.comprovante-acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.certificado{margin-top:22px;background:#f2f6f3;color:#11322b;border:1px solid #c2d1ca;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.certificado-topo{background:#11322b;color:#e3ebe7;padding:26px 30px;display:flex;justify-content:space-between;gap:18px;align-items:center}
+.certificado-topo .marca{font-family:"Playfair Display",Georgia,serif;font-size:1.55rem;font-weight:700}
+.certificado-topo .marca small{display:block;font-family:"Public Sans",system-ui,sans-serif;font-size:.86rem;font-weight:600;color:#eacb84;margin-top:4px}
+.certificado-selo{flex:0 0 auto;width:62px;height:62px;border-radius:50%;border:2px solid #d4a845;color:#eacb84;display:grid;place-items:center;font-size:1.7rem;font-weight:700}
+.certificado-corpo{padding:30px}
+.certificado-corpo h3{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:18px}
+.certificado-corpo h3::after{content:"";display:block;width:56px;height:3px;background:#d4a845;border-radius:999px;margin-top:14px}
+.certificado-corpo p{color:#47625a;margin:0 0 10px}
+.certificado-nome{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.55rem,4vw,2.15rem);font-weight:700;color:#11322b!important;margin:14px 0!important}
+.certificado-temas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 26px;margin:16px 0 20px;padding:0;list-style:none}
+.certificado-temas li{padding-left:1.35em;position:relative}
+.certificado-temas li::before{content:"✓";position:absolute;left:0;color:#7a5c14;font-weight:700}
+.certificado-resultado{background:#e3ebe7;border:1px solid #c2d1ca;border-radius:14px;padding:15px 17px;color:#11322b!important;font-weight:700}
+.certificado-data{margin-top:22px!important;font-weight:600}
+@media (max-width:560px){.passo{flex-direction:column}.quiz-box{padding:24px 18px}.certificado-topo,.certificado-corpo{padding:22px}.certificado-temas{grid-template-columns:1fr}}
+@media print{
+  body.tem-comprovante{background:#fff;padding:0}
+  body.tem-comprovante nav.tabs,body.tem-comprovante footer,body.tem-comprovante .wrap>section:not(#trilha),
+  body.tem-comprovante #trilha .sec-head,body.tem-comprovante .trilha-progresso,body.tem-comprovante #lista-trilha,
+  body.tem-comprovante .comprovante-box>h3,body.tem-comprovante .comprovante-box>p,
+  body.tem-comprovante .comprovante-form,body.tem-comprovante .comprovante-erro,body.tem-comprovante .comprovante-acoes{display:none!important}
+  body.tem-comprovante .wrap{max-width:none;padding:0}
+  body.tem-comprovante #trilha{display:block!important;padding:0}
+  body.tem-comprovante .comprovante-box{border:0;border-radius:0;padding:0;margin:0;background:#fff}
+  body.tem-comprovante .comprovante-box::before{display:none}
+  body.tem-comprovante .certificado{margin:0;box-shadow:none;border-radius:0}
+  @page{margin:14mm}
+}
 @media (max-width:560px){.deck{padding:32px 24px;min-height:350px}.hero{padding:30px 22px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.progress span{transition:none}}
 </style>
@@ -362,7 +417,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <button data-go="quiz">
       <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v2M12 17.2v.3"/></svg></span>
       <h3>Quiz</h3>
-      <p>Riscos, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT.</p>
+      <p>Oito perguntas por tema e prova final mista com os oito temas.</p>
     </button>
     <button data-go="glossario">
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h13a1 1 0 0 1 1 1v15H6a1 1 0 0 1-1-1V4z"/><path d="M5 16a1 1 0 0 1 1-1h13"/></svg></span>
@@ -372,7 +427,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <button data-go="trilha">
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 20V6a2 2 0 0 1 2-2h11l-3 4 3 4H7"/></svg></span>
       <h3>Trilha de aprendizagem</h3>
-      <p>Tipos de risco, controles internos, compliance, auditoria interna, GIR, RAS, PRSAC, PLD/FT e quiz.</p>
+      <p>Tipos de risco, controles internos, compliance, auditoria interna, GIR, RAS, PRSAC, PLD/FT, quiz e comprovante.</p>
     </button>
     <button data-go="atualizacoes">
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v4h-4"/></svg></span>
@@ -620,10 +675,11 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
 <!-- QUIZ -->
 <section class="page" id="quiz">
   <div class="sec-head">
-    <h2>Quiz</h2>
-    <p>Escolha um tema e responda.</p>
+    <h2>Quiz e prova final</h2>
+    <p>Oito perguntas por tema, com correção imediata. A prova final reúne duas perguntas de cada tema, embaralhadas.</p>
   </div>
   <div class="chips" id="quiz-temas" role="group" aria-label="Tema do quiz"></div>
+  <p class="prova-melhor" id="prova-melhor" hidden></p>
   <div class="quiz-box" id="quiz-box" aria-live="polite"></div>
 </section>
 
@@ -647,6 +703,21 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <div class="progress" aria-hidden="true"><span id="trilha-barra"></span></div>
   </div>
   <div class="trilha" id="lista-trilha"></div>
+  <div class="comprovante-box" id="comprovante-box">
+    <h3>Comprovante de conclusão</h3>
+    <p id="comprovante-status"></p>
+    <div class="comprovante-form">
+      <label>Nome do colaborador
+        <input id="comprovante-nome" type="text" autocomplete="name" placeholder="Digite o nome completo">
+      </label>
+      <button type="button" class="btn-ouro" id="comprovante-gerar">Gerar comprovante</button>
+    </div>
+    <p class="comprovante-erro" id="comprovante-erro" role="alert" hidden></p>
+    <div id="comprovante-previa" hidden></div>
+    <div class="comprovante-acoes" id="comprovante-acoes" hidden>
+      <button type="button" class="btn-ouro" id="comprovante-imprimir">Baixar comprovante em PDF</button>
+    </div>
+  </div>
 </section>
 
 <!-- ATUALIZAÇÕES -->
@@ -1121,56 +1192,102 @@ document.getElementById("busca-glossario").addEventListener("input", function(e)
 
 /* ===== Quiz ===== */
 var QUIZ = {
- "Riscos":[
+ "Tipos de risco":[
   {p:"Um produtor financiado perde a safra numa seca prolongada e para de pagar. Que riscos aparecem juntos?", o:["Só risco de mercado","Risco climático e risco de crédito","Só risco país"], c:1, e:"O evento climático (seca) afeta a capacidade de pagamento, virando também risco de crédito. Risco raramente vem sozinho."},
   {p:"O que é risco de liquidez?", o:["O tomador não pagar o empréstimo","Faltar caixa para pagar compromissos no prazo, mesmo tendo patrimônio","Oscilação do preço de um título"], c:1, e:"Liquidez é ter recurso disponível na hora certa. Patrimônio sem caixa não paga compromisso vencendo."},
-  {p:"Qual destes é um sinal de alerta de risco operacional?", o:["Processo que só uma pessoa conhece e conferência “de memória”","Carteira diversificada por setor","Garantia avaliada e registrada"], c:0, e:"Dependência de uma pessoa e conferência sem registro são terreno fértil para erro e fraude."}
+  {p:"Qual destes é um sinal de alerta de risco operacional?", o:["Processo que só uma pessoa conhece e conferência “de memória”","Carteira diversificada por setor","Garantia avaliada e registrada"], c:0, e:"Dependência de uma pessoa e conferência sem registro são terreno fértil para erro e fraude."},
+  {p:"Risco de crédito é…", o:["Faltar caixa no vencimento de um compromisso","Oscilar o preço de um título","O tomador não pagar o que deve, ou pagar atrasado, gerando perda"], c:2, e:"É o risco central de quem financia: a parcela que não volta."},
+  {p:"Títulos da carteira perdem valor quando os juros sobem. Que risco é esse?", o:["Risco de mercado","Risco social","Risco país"], c:0, e:"Perdas por oscilações de preços e taxas — juros, câmbio, títulos e mercadorias — são risco de mercado."},
+  {p:"Financiamentos longos a taxa fixa captados com custo variável, e os juros sobem apertando a margem. Isso é…", o:["Risco ambiental","Risco IRRBB, o risco de taxa de juros da carteira bancária","Risco de integridade"], c:1, e:"O IRRBB é o efeito das mudanças de juros sobre operações que não são de negociação, como empréstimos e captações de longo prazo."},
+  {p:"Um projeto financiado é embargado por desmatamento irregular e para de gerar receita. O risco em destaque é…", o:["Risco de liquidez","Risco climático","Risco ambiental"], c:2, e:"Degradação do meio ambiente associada à operação — inclusive o custo de reparar danos — é risco ambiental."},
+  {p:"O pagamento de uma operação fica retido por restrição cambial no país do comprador. Que risco é esse?", o:["Risco país e de transferência","Risco operacional","Risco de mercado"], c:0, e:"Quando o governo estrangeiro impede a transferência de recursos, é risco país e de transferência."}
  ],
- "Controles":[
+ "Controles internos":[
   {p:"Quem analisa o crédito também libera o pagamento. Isso fere qual frente de controle?", o:["Cultura de controle","Segregação de funções","Informação e comunicação"], c:1, e:"Quem executa, aprova e registra devem ser pessoas diferentes, para ninguém controlar o próprio trabalho."},
   {p:"Você percebe um erro num processo. Pela cultura de controle, o esperado é…", o:["Esconder para não gerar problema","Reportar ao gestor, sem medo de punição","Corrigir sem registrar nada"], c:1, e:"Reportar problemas e desvios é dever de todos e comportamento esperado na cultura de controle."},
-  {p:"O relatório anual de controles internos (art. 6º da CMN 4.968/2021) deve trazer…", o:["Só os resultados financeiros do ano","Avaliação da efetividade, deficiências, recomendações e cronograma de saneamento","A lista de clientes inadimplentes"], c:1, e:"Ele acompanha a efetividade dos controles e o que será feito para corrigir as deficiências, com prazo."}
+  {p:"O relatório anual de controles internos (art. 6º da CMN 4.968/2021) deve trazer…", o:["Só os resultados financeiros do ano","Avaliação da efetividade, deficiências, recomendações e cronograma de saneamento","A lista de clientes inadimplentes"], c:1, e:"Ele acompanha a efetividade dos controles e o que será feito para corrigir as deficiências, com prazo."},
+  {p:"Ao lançar uma linha de financiamento nova, mapear antes onde pode haver erro, fraude ou inadimplência é qual frente?", o:["Monitoramento","Identificação e avaliação de riscos","Cultura de controle"], c:1, e:"Avaliar continuamente fatores internos e externos, inclusive o potencial de fraude, é a segunda frente."},
+  {p:"Relatórios de inadimplência e de exceções chegando à diretoria no prazo, com dados conferidos, exemplificam…", o:["Atividades de controle","Segregação de funções","Informação e comunicação"], c:2, e:"Informação relevante, confiável e tempestiva para quem decide é a quarta frente."},
+  {p:"Testar periodicamente se as conferências previstas estão mesmo sendo feitas é…", o:["Monitoramento","Cultura de controle","Identificação de riscos"], c:0, e:"Acompanhamento contínuo e avaliações periódicas, corrigindo deficiências com prazo e responsável."},
+  {p:"Quem responde perante o Banco Central pelo cumprimento da resolução de controles internos?", o:["Cada colaborador, individualmente","Um diretor responsável designado pela instituição","A auditoria externa"], c:1, e:"Controle interno tem dono na alta administração: o diretor responsável do art. 10."},
+  {p:"Os três objetivos do sistema de controles internos são…", o:["Vender, cobrar e divulgar","Crédito, mercado e liquidez","Desempenho, informação e conformidade"], c:2, e:"O sistema busca os três juntos: cumprir objetivos, informar bem e agir em conformidade."}
  ],
  "Compliance":[
   {p:"Compliance é…", o:["A área que aprova o crédito","Conformidade: fazer do jeito certo, seguindo lei, regulamentação e códigos de ética e conduta","O mesmo que auditoria interna"], c:1, e:"A Resolução CMN 4.595/2017 trata da política de conformidade; compliance orienta, testa e previne."},
   {p:"Quem aprova a política de conformidade?", o:["Cada gerente, na sua área","O conselho de administração — sem conselho, a diretoria","O cliente, ao contratar"], c:1, e:"A política é aprovada no topo e compatível com porte, complexidade, estrutura, perfil de risco e modelo de negócio."},
-  {p:"A unidade de conformidade, quando constituída, deve ser…", o:["Parte da auditoria interna","Integralmente segregada da auditoria interna","Subordinada à área comercial"], c:1, e:"Compliance orienta, testa e previne; a auditoria avalia com independência. As funções se coordenam, sem se misturar."}
+  {p:"A unidade de conformidade, quando constituída, deve ser…", o:["Parte da auditoria interna","Integralmente segregada da auditoria interna","Subordinada à área comercial"], c:1, e:"Compliance orienta, testa e previne; a auditoria avalia com independência. As funções se coordenam, sem se misturar."},
+  {p:"O risco de conformidade deve ser gerenciado…", o:["De forma integrada com os demais riscos da instituição","Separado, só quando houver multa","Apenas pela área jurídica"], c:0, e:"Descumprir norma gera multa, sanção, prejuízo e dano à reputação: é risco, gerenciado junto com os demais."},
+  {p:"Mudou uma norma que afeta o crédito. O papel de compliance é…", o:["Esperar a fiscalização apontar","Mudar a norma para a instituição","Informar as áreas, capacitar quem opera e testar se a regra entrou na prática"], c:2, e:"Testar aderência, informar e capacitar empregados e terceirizados relevantes fazem parte da função."},
+  {p:"O relatório de compliance é elaborado, no mínimo…", o:["A cada cinco anos","Todo ano, relatado ao conselho e guardado à disposição do Banco Central por no mínimo cinco anos","Só quando houver falha"], c:1, e:"Resultados, conclusões, recomendações e providências, relatados de forma sistemática e tempestiva ao conselho."},
+  {p:"Identificada uma falha de conformidade, a resposta esperada é…", o:["Aguardar o próximo relatório anual","Esconder até a fiscalização","Medida corretiva, sem demora"], c:2, e:"Falha conhecida e não corrigida vira problema maior: sanção, perda e reputação."},
+  {p:"A política de conformidade deve ser compatível com…", o:["Natureza, porte, complexidade, estrutura, perfil de risco e modelo de negócio da instituição","A política de qualquer outra instituição","Apenas o tamanho da área comercial"], c:0, e:"Política copiada, sem relação com a realidade da agência, não protege."}
  ],
- "Auditoria":[
+ "Auditoria interna":[
   {p:"A auditoria interna avalia, com independência…", o:["Apenas o resultado financeiro do ano","Controles internos, gerenciamento de riscos e governança","As metas comerciais de cada gerente"], c:1, e:"É a avaliação independente, autônoma e imparcial da Resolução CMN 4.879/2020."},
   {p:"A unidade de auditoria interna é subordinada…", o:["À diretoria comercial","Diretamente ao conselho de administração","À área auditada"], c:1, e:"Subordinação ao conselho, chefe aprovado pelo conselho e comunicado ao Banco Central: independência para relatar."},
-  {p:"Quem audita pode desenvolver o controle que vai auditar?", o:["Sim, sem restrição","Não: é vedado desenvolver medidas de controle e auditar atividade de sua responsabilidade antes de doze meses","Só se o cliente autorizar"], c:1, e:"Quem audita não executa: a vedação evita conflito de interesses e preserva a imparcialidade."}
+  {p:"Quem audita pode desenvolver o controle que vai auditar?", o:["Sim, sem restrição","Não: é vedado desenvolver medidas de controle e auditar atividade de sua responsabilidade antes de doze meses","Só se o cliente autorizar"], c:1, e:"Quem audita não executa: a vedação evita conflito de interesses e preserva a imparcialidade."},
+  {p:"O escopo da auditoria interna cobre…", o:["Só as áreas de negócio","Só o que a diretoria indicar","Todas as funções da instituição, inclusive as terceirizadas"], c:2, e:"Terceirizar a execução não terceiriza a responsabilidade pela avaliação."},
+  {p:"O planejamento da auditoria interna parte de…", o:["Um plano anual baseado em risco, com processos, classificação, cronograma e recursos","Pedidos avulsos das áreas","Sorteio dos processos a avaliar"], c:0, e:"Plano anual por risco, e cada trabalho com plano específico e papéis de trabalho."},
+  {p:"Papéis de trabalho são…", o:["As tarefas diárias da equipe","Os registros e provas que fundamentam conclusões e recomendações","Os contratos dos auditores"], c:1, e:"Sem prova registrada, a conclusão da auditoria não se sustenta."},
+  {p:"A remuneração da equipe de auditoria interna…", o:["Depende das vendas das áreas auditadas","É definida pelo cliente auditado","Não depende do desempenho dos negócios auditados"], c:2, e:"Remuneração ligada ao negócio auditado comprometeria a imparcialidade."},
+  {p:"Recomendação de auditoria aceita deve virar…", o:["Providência com responsável e prazo, acompanhada até a correção","Arquivo morto","Nova meta comercial"], c:0, e:"Há relatório de acompanhamento das providências e relatório anual, aprovados pelo conselho."}
  ],
  "GIR":[
   {p:"Uma seca quebra a safra, os produtores atrasam os pagamentos, o caixa aperta e a garantia desvaloriza. O que o GIR enxerga nesse caso?", o:["Quatro problemas sem relação entre si","As interações entre os riscos: climático, crédito e liquidez se somando na mesma carteira","Apenas risco operacional"], c:1, e:"Gerenciamento integrado é olhar os efeitos das interações entre os riscos, não cada um em sua gaveta."},
   {p:"No teste de estresse reverso, o exercício parte de…", o:["Um cenário leve, para confirmar que está tudo bem","Um nível de perda, capital ou liquidez — inclusive o de inviabilidade — para descobrir que eventos levariam até lá","Apenas da variação de um único parâmetro"], c:1, e:"Sensibilidade varia um parâmetro; cenários variam vários juntos; o reverso parte do resultado adverso e procura suas causas."},
-  {p:"Quem é o CRO na estrutura da CMN 4.557/2017?", o:["O diretor comercial responsável pelas metas de crédito","O diretor de gerenciamento de riscos, à frente de unidade segregada das áreas de negócio, com reporte independente ao comitê e ao conselho","O auditor externo da instituição"], c:1, e:"Quem questiona o risco precisa de independência de quem assume o risco para fechar negócio."}
+  {p:"Quem é o CRO na estrutura da CMN 4.557/2017?", o:["O diretor comercial responsável pelas metas de crédito","O diretor de gerenciamento de riscos, à frente de unidade segregada das áreas de negócio, com reporte independente ao comitê e ao conselho","O auditor externo da instituição"], c:1, e:"Quem questiona o risco precisa de independência de quem assume o risco para fechar negócio."},
+  {p:"Ao lado da estrutura de gerenciamento de riscos, a CMN 4.557/2017 pede…", o:["Uma estrutura comercial separada","A estrutura de gerenciamento contínuo de capital, com plano de capital e plano de contingência","Um comitê de marketing"], c:1, e:"Risco assumido precisa de capital compatível: monitorar, avaliar a necessidade e planejar metas de capital."},
+  {p:"O ciclo do gerenciamento de riscos é…", o:["Identificar e arquivar","Medir uma vez por ano","Identificar, mensurar, avaliar, monitorar, reportar, controlar e mitigar"], c:2, e:"Identificar sem controlar, mitigar nem reportar não é gerenciar: o ciclo é contínuo."},
+  {p:"Antes de lançar um produto novo ou mudar um processo relevante, deve-se…", o:["Identificar previamente os riscos envolvidos","Esperar o primeiro prejuízo","Pedir autorização ao cliente"], c:0, e:"A estrutura identifica antes os riscos de novos produtos, mudanças relevantes e alterações macroeconômicas."},
+  {p:"Políticas, estratégias, limites, programa de testes de estresse e plano de capital são aprovados e revisados pelo conselho…", o:["Uma única vez, na criação da instituição","Ao menos uma vez por ano","Só quando o Banco Central mandar"], c:1, e:"O conselho fixa o apetite, aprova e revisa ao menos anualmente e promove a cultura de riscos."},
+  {p:"A cultura de riscos deve ser disseminada…", o:["Só à diretoria","Só à área de riscos","A todo o pessoal, inclusive prestadores terceirizados relevantes"], c:2, e:"Apetite, limites e canais de reporte precisam ser conhecidos em todos os níveis."}
  ],
  "PRSAC":[
   {p:"A PRSAC (CMN 4.945/2021) é…", o:["Um relatório anual de resultados","Um conjunto de princípios e diretrizes sociais, ambientais e climáticos que orienta os negócios","Uma linha de crédito sustentável"], c:1, e:"É o compromisso escrito de considerar impactos sociais, ambientais e climáticos nas decisões."},
   {p:"Com que frequência mínima a PRSAC deve ser revisada pelo conselho?", o:["Todo mês","A cada três anos, ou antes diante de mudança relevante","Nunca, depois de aprovada"], c:1, e:"Revisão no mínimo a cada três anos, ou antes se houver produto relevante ou mudança importante no negócio."},
-  {p:"Onde a PRSAC, as ações e os critérios de avaliação devem ser divulgados?", o:["Só internamente, por e-mail","No site, em local único e fácil de achar","Apenas quando o Banco Central pedir"], c:1, e:"Transparência: divulgação pública no site, em local único e de fácil identificação."}
+  {p:"Onde a PRSAC, as ações e os critérios de avaliação devem ser divulgados?", o:["Só internamente, por e-mail","No site, em local único e fácil de achar","Apenas quando o Banco Central pedir"], c:1, e:"Transparência: divulgação pública no site, em local único e de fácil identificação."},
+  {p:"A PRSAC vale para instituições dos segmentos…", o:["S1 a S5, de forma proporcional ao porte, ao modelo de negócio e à exposição aos riscos","Apenas S1","Apenas cooperativas"], c:0, e:"Proporcionalidade: a exigência alcança todos os segmentos, calibrada à realidade de cada instituição."},
+  {p:"Na governança da PRSAC, o comitê é…", o:["Obrigatório em todos os segmentos","Obrigatório no S1 e no S2 e facultativo no S3, S4 e S5, sempre com diretor responsável","Proibido"], c:1, e:"Há um diretor responsável; o comitê segue a regra do segmento."},
+  {p:"Política sem ação não vale. A instituição deve…", o:["Guardar a PRSAC na gaveta","Divulgar sem implementar","Implementar ações, monitorar continuamente e avaliar a efetividade com critérios claros e verificáveis"], c:2, e:"Ação sem critério verificável e sem monitoramento não comprova efetividade."},
+  {p:"A PRSAC se conecta a qual outra estrutura?", o:["Ao gerenciamento dos riscos social, ambiental e climático da CMN 4.557/2017","Ao plano de marketing","À política de preços"], c:0, e:"Impacto não avaliado vira risco: embargo, conflito ou dano climático podem travar o projeto e o pagamento."},
+  {p:"Antes de financiar um empreendimento, pela PRSAC a agência avalia também…", o:["Apenas a capacidade de pagamento","Os efeitos sobre trabalhadores, comunidade, meio ambiente e clima","Apenas a garantia oferecida"], c:1, e:"A PRSAC considera as partes interessadas, do cliente à comunidade impactada."}
  ],
  "RAS":[
   {p:"Na RAS, capacidade de risco é…", o:["O nível de risco que a instituição escolhe assumir","O máximo de risco suportável sem pôr a instituição em perigo","A margem de variação em torno do apetite"], c:1, e:"Capacidade é o teto suportável; apetite é o nível escolhido, abaixo dele; tolerância é a margem de variação."},
   {p:"Quem fixa e revisa os níveis de apetite por riscos?", o:["Cada gerente, na sua área","O conselho de administração, com apoio do comitê de riscos, da diretoria e do diretor de riscos","O cliente, ao contratar o crédito"], c:1, e:"Apetite é decisão da alta administração — e nenhuma meta pode incentivar risco acima dele."},
-  {p:"Um limite de concentração por setor foi ultrapassado. O que deve acontecer?", o:["Nada, se o cliente for bom","É exceção: reportar, tratar e só continuar com autorização de quem pode aprovar","Aumentar o limite na hora, sem registro"], c:1, e:"Exceção sem registro e autorização vira, na prática, apetite maior do que o aprovado."}
+  {p:"Um limite de concentração por setor foi ultrapassado. O que deve acontecer?", o:["Nada, se o cliente for bom","É exceção: reportar, tratar e só continuar com autorização de quem pode aprovar","Aumentar o limite na hora, sem registro"], c:1, e:"Exceção sem registro e autorização vira, na prática, apetite maior do que o aprovado."},
+  {p:"O apetite por riscos é definido…", o:["Num número único para tudo","Só para risco de crédito","Por tipo de risco, em níveis quantitativos ou qualitativos"], c:2, e:"Crédito, mercado, liquidez, operacional, social, ambiental, climático e outros: um nível claro para cada tipo."},
+  {p:"A elaboração da RAS considera…", o:["Os riscos aceitos, a capacidade de gerenciá-los com prudência, os objetivos estratégicos e o ambiente regulatório","Apenas a meta de vendas","Apenas o ano anterior"], c:0, e:"Apetite não é coragem nem medo: zero risco é não financiar ninguém; risco sem limite põe a instituição em perigo."},
+  {p:"Do apetite aprovado nascem…", o:["Campanhas de crédito","Limites e alçadas que mantêm a exposição dentro do nível aprovado","Novos produtos"], c:1, e:"Políticas, estratégias e limites da estrutura de riscos devem ser compatíveis com a RAS."},
+  {p:"Os testes de estresse servem também para…", o:["Substituir a RAS","Definir salários","Alimentar a revisão do apetite por riscos"], c:2, e:"Exposições e exceções são monitoradas e reportadas, e o estresse ajuda a revisar o apetite."},
+  {p:"Uma meta que só se cumpre assumindo risco acima do apetite aprovado é…", o:["Sinal de alerta: nenhuma meta pode incentivar risco acima do apetite","Motivo para ignorar a RAS","Decisão de cada gerente"], c:0, e:"Meta que empurra para fora da RAS enfraquece toda a estrutura."}
  ],
  "PLD/FT":[
   {p:"Quais são as três fases da lavagem de dinheiro?", o:["Cadastro, análise e aprovação","Colocação, ocultação e integração","Captação, aplicação e resgate"], c:1, e:"O dinheiro ilícito entra (colocação), o caminho é embaralhado (ocultação) e ele volta com aparência limpa (integração)."},
   {p:"Beneficiário final é…", o:["Quem assina o contrato pela empresa","Quem realmente possui ou controla a empresa, em última instância","O gerente da conta"], c:1, e:"Conhecer o cliente inclui identificar quem está por trás da empresa, não só quem aparece no papel."},
-  {p:"Confirmada uma suspeita de lavagem, a comunicação ao Coaf deve ser feita…", o:["Avisando o cliente antes, por transparência","Até o dia útil seguinte à decisão, sem avisar os envolvidos","Só no fechamento do ano"], c:1, e:"Comunicação rápida e sigilosa: nunca avise o cliente sobre análise ou comunicação ao Coaf."}
+  {p:"Confirmada uma suspeita de lavagem, a comunicação ao Coaf deve ser feita…", o:["Avisando o cliente antes, por transparência","Até o dia útil seguinte à decisão, sem avisar os envolvidos","Só no fechamento do ano"], c:1, e:"Comunicação rápida e sigilosa: nunca avise o cliente sobre análise ou comunicação ao Coaf."},
+  {p:"A política de PLD/FT deve ter…", o:["Apenas um manual arquivado","Diretor formalmente responsável e avaliação interna de risco mostrando onde reforçar os controles","Aprovação de cada cliente"], c:1, e:"Política aprovada, atualizada e compatível com o risco, na Circular BCB 3.978/2020."},
+  {p:"Conhecer o cliente (KYC) inclui validar…", o:["Só o nome e o CPF ou CNPJ","Apenas o endereço","Quem ele é, atividade, renda ou faturamento, origem dos recursos e beneficiário final"], c:2, e:"Cadastro incompleto e beneficiário final obscuro abrem a porta para o uso indevido da instituição."},
+  {p:"Pessoa exposta politicamente (PEP) exige…", o:["Atenção reforçada em PLD/FT","Isenção de cadastro","Aprovação automática"], c:0, e:"Maior risco, atenção reforçada — inclusive com PEP e seus relacionados."},
+  {p:"Valores fracionados, movimentação incompatível com a capacidade e pressa incomum são…", o:["Prova de crime","Sinais de alerta: analisar e registrar, sem condenar de imediato","Motivo para avisar o cliente"], c:1, e:"Alerta não é condenação: é analisado e registrado em dossiê."},
+  {p:"Os registros de PLD/FT ficam guardados por…", o:["Um ano","Cinco anos","Dez anos, com avaliação anual de efetividade"], c:2, e:"Registro guardado e efetividade avaliada todo ano fecham o ciclo de prevenção."}
  ]
 };
-var quizTema = "Riscos", quizIdx = 0, quizAcertos = 0, quizRespondida = false;
+var quizTema = "Tipos de risco", quizIdx = 0, quizAcertos = 0, quizRespondida = false;
 var quizTemasEl = document.getElementById("quiz-temas");
 quizTemasEl.innerHTML = Object.keys(QUIZ).map(function(t){
-  return '<button aria-pressed="'+(t===quizTema)+'" data-tema="'+esc(t)+'">'+esc(t)+'</button>';
-}).join("");
-quizTemasEl.querySelectorAll("button").forEach(function(b){
+  return '<button aria-pressed="'+(t===quizTema)+'" data-tema="'+esc(t)+'">'+esc(t)+' · 8</button>';
+}).join("") + '<button class="prova-final-btn" aria-pressed="false" id="prova-final-iniciar">Prova final mista · 16</button>';
+quizTemasEl.querySelectorAll("[data-tema]").forEach(function(b){
   b.addEventListener("click", function(){ iniciarQuiz(b.getAttribute("data-tema")); });
 });
+document.getElementById("prova-final-iniciar").addEventListener("click", iniciarProvaFinal);
+function marcarChipProva(ativa){
+  document.getElementById("prova-final-iniciar").setAttribute("aria-pressed", ativa ? "true" : "false");
+  if (ativa) quizTemasEl.querySelectorAll("[data-tema]").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+}
 function iniciarQuiz(tema){
+  marcarChipProva(false);
   quizTema = tema; quizIdx = 0; quizAcertos = 0;
   quizTemasEl.querySelectorAll("button").forEach(function(b){
     b.setAttribute("aria-pressed", b.getAttribute("data-tema") === tema ? "true" : "false");
@@ -1213,10 +1330,111 @@ function renderPlacar(){
   box.innerHTML = '<span class="tag">'+esc(quizTema)+' · Resultado</span>'
     + '<h3>Você acertou '+quizAcertos+' de '+total+'</h3>'
     + '<p class="placar">'+esc(msg)+'</p>'
-    + '<div class="quiz-nav"><button id="quiz-refazer">Refazer este tema</button></div>';
+    + '<div class="quiz-nav"><button id="quiz-refazer">Refazer este tema</button>'
+    + '<button class="secundario" id="quiz-ir-prova">Fazer a prova final mista</button></div>';
   document.getElementById("quiz-refazer").addEventListener("click", function(){ iniciarQuiz(quizTema); });
+  document.getElementById("quiz-ir-prova").addEventListener("click", iniciarProvaFinal);
 }
-iniciarQuiz("Riscos");
+iniciarQuiz("Tipos de risco");
+
+/* ===== Prova final mista: 2 perguntas por tema, embaralhadas ===== */
+function embaralhar(lista){
+  var a = lista.slice();
+  for (var i = a.length - 1; i > 0; i--){
+    var j = Math.floor(Math.random() * (i + 1)), tmp = a[i]; a[i] = a[j]; a[j] = tmp;
+  }
+  return a;
+}
+function lerMelhorProva(){
+  try {
+    var m = JSON.parse(localStorage.getItem("gecor-prova-final-v1") || "null");
+    return (m && typeof m.acertos === "number" && typeof m.total === "number") ? m : null;
+  } catch(e){ return null; }
+}
+function mostrarMelhorProva(){
+  var m = lerMelhorProva(), el = document.getElementById("prova-melhor");
+  if (!m){ el.hidden = true; el.textContent = ""; return; }
+  var data = m.data ? " · " + new Date(m.data).toLocaleDateString("pt-BR") : "";
+  el.textContent = "Melhor resultado na prova final: " + m.acertos + " de " + m.total + data;
+  el.hidden = false;
+}
+var prova = null;
+function iniciarProvaFinal(){
+  marcarChipProva(true);
+  var lista = [];
+  Object.keys(QUIZ).forEach(function(tema){
+    embaralhar(QUIZ[tema]).slice(0, 2).forEach(function(q){
+      lista.push({tema: tema, q: q,
+        opcoes: embaralhar(q.o.map(function(texto, i){ return {texto: texto, correta: i === q.c}; }))});
+    });
+  });
+  prova = {lista: embaralhar(lista), idx: 0, respostas: []};
+  renderPerguntaProva();
+}
+function renderPerguntaProva(){
+  var item = prova.lista[prova.idx], box = document.getElementById("quiz-box");
+  var ultima = prova.idx === prova.lista.length - 1;
+  box.innerHTML = '<span class="tag">Prova final · Pergunta ' + (prova.idx + 1) + ' de ' + prova.lista.length + '</span>'
+    + '<h3>' + esc(item.q.p) + '</h3><div class="opcoes">'
+    + item.opcoes.map(function(op, i){ return '<button data-op="' + i + '" aria-pressed="false">' + esc(op.texto) + '</button>'; }).join("")
+    + '</div><div id="quiz-feedback"></div>';
+  box.querySelectorAll(".opcoes button").forEach(function(b){
+    b.addEventListener("click", function(){
+      var escolha = parseInt(b.getAttribute("data-op"), 10);
+      prova.respostas[prova.idx] = escolha;
+      box.querySelectorAll(".opcoes button").forEach(function(x, i){
+        x.classList.toggle("selecionada", i === escolha);
+        x.setAttribute("aria-pressed", i === escolha ? "true" : "false");
+      });
+      document.getElementById("quiz-feedback").innerHTML =
+        '<div class="quiz-nav"><button id="prova-proxima">' + (ultima ? "Ver resultado" : "Próxima pergunta →") + '</button></div>';
+      document.getElementById("prova-proxima").addEventListener("click", function(){
+        if (ultima) renderResultadoProva(); else { prova.idx++; renderPerguntaProva(); }
+      });
+    });
+  });
+}
+function renderResultadoProva(){
+  var porTema = {}, acertos = 0;
+  Object.keys(QUIZ).forEach(function(t){ porTema[t] = {acertos: 0, total: 0}; });
+  prova.lista.forEach(function(item, i){
+    porTema[item.tema].total++;
+    if (item.opcoes[prova.respostas[i]].correta){ acertos++; porTema[item.tema].acertos++; }
+  });
+  var total = prova.lista.length, anterior = lerMelhorProva(), novoMelhor = !anterior || acertos > anterior.acertos;
+  if (novoMelhor){
+    try { localStorage.setItem("gecor-prova-final-v1",
+      JSON.stringify({acertos: acertos, total: total, data: new Date().toISOString(), porTema: porTema})); } catch(e){}
+  }
+  mostrarMelhorProva();
+  var melhor = lerMelhorProva();
+  var msg = acertos === total ? "Perfeito — todos os temas dominados." :
+            acertos >= Math.ceil(total * 3 / 4) ? "Muito bem." :
+            acertos >= Math.ceil(total / 2) ? "Bom caminho." : "Vale revisar os temas e tentar de novo.";
+  var box = document.getElementById("quiz-box");
+  box.innerHTML = '<span class="tag">Prova final · Resultado</span>'
+    + '<h3>Você acertou ' + acertos + ' de ' + total + '</h3>'
+    + '<p class="placar">' + esc(msg)
+    + (melhor ? " Melhor resultado registrado: " + melhor.acertos + " de " + melhor.total + "." : "") + '</p>'
+    + '<div class="resultado-temas">'
+    + Object.keys(QUIZ).map(function(t){
+        return '<div><b>' + porTema[t].acertos + '/' + porTema[t].total + '</b><span>' + esc(t) + '</span></div>';
+      }).join("")
+    + '</div><div class="revisao">'
+    + prova.lista.map(function(item, i){
+        var escolhida = item.opcoes[prova.respostas[i]];
+        var certa = item.opcoes.filter(function(op){ return op.correta; })[0];
+        return '<details><summary>' + (escolhida.correta ? "✓" : "✕") + " " + esc(item.tema) + " — " + esc(item.q.p) + '</summary>'
+          + '<p><b>Sua resposta:</b> ' + esc(escolhida.texto) + '</p>'
+          + (escolhida.correta ? "" : '<p><b>Resposta correta:</b> ' + esc(certa.texto) + '</p>')
+          + '<p>' + esc(item.q.e) + '</p></details>';
+      }).join("")
+    + '</div><div class="quiz-nav"><button id="prova-refazer">Refazer a prova final</button>'
+    + '<button class="secundario" id="prova-ir-trilha">Ir para a trilha e o comprovante</button></div>';
+  document.getElementById("prova-refazer").addEventListener("click", iniciarProvaFinal);
+  document.getElementById("prova-ir-trilha").addEventListener("click", function(){ goTo("trilha"); });
+}
+mostrarMelhorProva();
 
 /* ===== Trilha de aprendizagem ===== */
 var TRILHA = [
@@ -1228,7 +1446,7 @@ var TRILHA = [
  {id:"ras", titulo:"6. RAS — apetite a riscos", desc:"Capacidade, apetite, tolerância, limites e exceções.", pagina:"ras", alvo:"tema-1-0"},
  {id:"prsac", titulo:"7. PRSAC", desc:"Responsabilidade social, ambiental e climática orientando o negócio.", pagina:"prsac", alvo:"tema-0-0"},
  {id:"pldft", titulo:"8. PLD/FT", desc:"Fases da lavagem, conheça seu cliente, sinais de alerta e Coaf.", pagina:"pldft", alvo:"tema-2-0"},
- {id:"quiz", titulo:"9. Quiz", desc:"Riscos, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT.", pagina:"quiz"}
+ {id:"quiz", titulo:"9. Quiz e prova final", desc:"Oito perguntas por tema e prova final mista com os oito temas.", pagina:"quiz"}
 ];
 var trilhaFeitos = {};
 try { trilhaFeitos = JSON.parse(localStorage.getItem("gecor-trilha-v1") || "{}") || {}; } catch(e) { trilhaFeitos = {}; }
@@ -1254,6 +1472,7 @@ function renderTrilha(){
       if (p.alvo) destacar(p.alvo);
     });
   });
+  atualizarComprovante();
   document.querySelectorAll("[data-concluir]").forEach(function(b){
     b.addEventListener("click", function(){
       var p = TRILHA[parseInt(b.getAttribute("data-concluir"), 10)];
@@ -1262,6 +1481,136 @@ function renderTrilha(){
     });
   });
 }
+/* ===== Comprovante de conclusão da trilha ===== */
+function trilhaCompleta(){
+  return TRILHA.every(function(p){ return trilhaFeitos[p.id]; });
+}
+function atualizarComprovante(){
+  var completa = trilhaCompleta();
+  var faltam = TRILHA.filter(function(p){ return !trilhaFeitos[p.id]; }).length;
+  document.getElementById("comprovante-status").textContent = completa
+    ? "Trilha completa. Informe o nome do colaborador para gerar o comprovante."
+    : "Conclua os " + TRILHA.length + " temas da trilha para gerar o comprovante. Faltam " + faltam + (faltam === 1 ? " tema." : " temas.");
+  document.getElementById("comprovante-nome").disabled = !completa;
+  document.getElementById("comprovante-gerar").disabled = !completa;
+  if (!completa){
+    document.getElementById("comprovante-previa").hidden = true;
+    document.getElementById("comprovante-previa").innerHTML = "";
+    document.getElementById("comprovante-acoes").hidden = true;
+    document.body.classList.remove("tem-comprovante");
+  }
+}
+var comprovanteAtual = null;
+function gerarComprovante(){
+  var erro = document.getElementById("comprovante-erro");
+  var nome = document.getElementById("comprovante-nome").value.trim();
+  if (!trilhaCompleta()){ atualizarComprovante(); return; }
+  if (!nome){
+    erro.textContent = "Digite o nome do colaborador para gerar o comprovante.";
+    erro.hidden = false;
+    document.getElementById("comprovante-nome").focus();
+    return;
+  }
+  erro.hidden = true;
+  var melhor = lerMelhorProva();
+  comprovanteAtual = {nome: nome, melhor: melhor,
+    temas: TRILHA.filter(function(p){ return trilhaFeitos[p.id]; })
+      .map(function(p){ return p.titulo.replace(/^\d+\.\s*/, ""); }),
+    data: new Date().toLocaleDateString("pt-BR", {day: "numeric", month: "long", year: "numeric"})};
+  var data = new Date().toLocaleDateString("pt-BR", {day: "numeric", month: "long", year: "numeric"});
+  var temas = TRILHA.filter(function(p){ return trilhaFeitos[p.id]; })
+    .map(function(p){ return "<li>" + esc(p.titulo.replace(/^\d+\.\s*/, "")) + "</li>"; }).join("");
+  var previa = document.getElementById("comprovante-previa");
+  previa.innerHTML = '<article class="certificado" aria-label="Comprovante de conclusão">'
+    + '<div class="certificado-topo"><div class="marca">APP GECOR<small>Controle Interno e Gestão de Riscos</small></div>'
+    + '<div class="certificado-selo" aria-hidden="true">✓</div></div>'
+    + '<div class="certificado-corpo"><h3>Comprovante de conclusão</h3>'
+    + '<p>Certificamos que</p><p class="certificado-nome">' + esc(nome) + '</p>'
+    + '<p>concluiu a trilha de aprendizagem do APP GECOR, com os temas:</p>'
+    + '<ul class="certificado-temas">' + temas + '</ul>'
+    + (melhor ? '<p class="certificado-resultado">Prova final mista: ' + melhor.acertos + ' de ' + melhor.total + ' acertos</p>' : "")
+    + '<p class="certificado-data">' + esc(data) + '</p>'
+    + '</div></article>';
+  previa.hidden = false;
+  document.getElementById("comprovante-acoes").hidden = false;
+  document.body.classList.add("tem-comprovante");
+  previa.scrollIntoView({behavior: "smooth", block: "start"});
+}
+document.getElementById("comprovante-gerar").addEventListener("click", gerarComprovante);
+document.getElementById("comprovante-nome").addEventListener("keydown", function(e){
+  if (e.key === "Enter"){ e.preventDefault(); gerarComprovante(); }
+});
+function pdfEscapar(t){
+  var mapa = {"á":225,"à":224,"â":226,"ã":227,"é":233,"ê":234,"í":237,"ó":243,"ô":244,"õ":245,"ú":250,"ü":252,"ç":231,
+    "Á":193,"À":192,"Â":194,"Ã":195,"É":201,"Ê":202,"Í":205,"Ó":211,"Ô":212,"Õ":213,"Ú":218,"Ü":220,"Ç":199,
+    "—":151,"–":150,"·":183,"“":147,"”":148,"‘":145,"’":146};
+  return String(t).split("").map(function(ch){
+    if (ch === "\\" || ch === "(" || ch === ")") return "\\" + ch;
+    var codigo = mapa[ch];
+    if (codigo) return "\\" + codigo.toString(8).padStart(3, "0");
+    if (ch.charCodeAt(0) > 127) return ch.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    return ch;
+  }).join("");
+}
+function baixarComprovantePdf(){
+  if (!comprovanteAtual) return;
+  var d = comprovanteAtual, linhas = [];
+  function texto(fonte, tamanho, cor, x, y, t){
+    linhas.push("BT /" + fonte + " " + tamanho + " Tf " + cor + " rg " + x + " " + y + " Td (" + pdfEscapar(t) + ") Tj ET");
+  }
+  function centrado(fonte, tamanho, cor, y, t){
+    texto(fonte, tamanho, cor, Math.max(40, Math.round(297 - t.length * tamanho * 0.27)), y, t);
+  }
+  linhas.push("0.949 0.965 0.953 rg 0 0 595 842 re f");
+  linhas.push("0.067 0.196 0.169 rg 0 742 595 100 re f");
+  linhas.push("0.831 0.659 0.271 rg 0 738 595 4 re f");
+  linhas.push("0.831 0.659 0.271 RG 2 w 505 792 m 505 810 519 824 537 824 c 555 824 569 810 569 792 c 569 774 555 760 537 760 c 519 760 505 774 505 792 c S");
+  linhas.push("0.918 0.796 0.518 RG 3 w 524 792 m 534 782 l 552 802 l S");
+  texto("F2", 24, "0.890 0.922 0.906", 48, 796, "APP GECOR");
+  texto("F1", 12, "0.918 0.796 0.518", 48, 772, "Controle Interno e Gestão de Riscos");
+  texto("F2", 30, "0.067 0.196 0.169", 48, 682, "Comprovante de conclusão");
+  linhas.push("0.831 0.659 0.271 rg 48 664 56 3 re f");
+  texto("F1", 13, "0.278 0.384 0.353", 48, 630, "Certificamos que");
+  centrado("F2", 26, "0.067 0.196 0.169", 592, d.nome);
+  texto("F1", 13, "0.278 0.384 0.353", 48, 552, "concluiu a trilha de aprendizagem do APP GECOR, com os temas:");
+  d.temas.forEach(function(tema, i){
+    var x = i % 2 === 0 ? 56 : 312, y = 516 - Math.floor(i / 2) * 30;
+    texto("F2", 12, "0.478 0.361 0.078", x, y, "-");
+    texto("F1", 12, "0.067 0.196 0.169", x + 16, y, tema);
+  });
+  var y = 516 - Math.ceil(d.temas.length / 2) * 30 - 24;
+  if (d.melhor){
+    linhas.push("0.890 0.922 0.906 rg 48 " + (y - 14) + " 499 44 re f");
+    linhas.push("0.761 0.820 0.792 RG 1 w 48 " + (y - 14) + " 499 44 re S");
+    texto("F2", 14, "0.067 0.196 0.169", 64, y, "Prova final mista: " + d.melhor.acertos + " de " + d.melhor.total + " acertos");
+    y -= 58;
+  }
+  texto("F1", 13, "0.278 0.384 0.353", 48, y, d.data);
+  var conteudo = linhas.join("\n");
+  var objetos = [
+    "<< /Type /Catalog /Pages 2 0 R >>",
+    "<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+    "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>",
+    "<< /Length " + conteudo.length + " >>\nstream\n" + conteudo + "\nendstream",
+    "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>",
+    "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>"
+  ];
+  var pdf = "%PDF-1.4\n", posicoes = [];
+  objetos.forEach(function(obj, i){
+    posicoes.push(pdf.length);
+    pdf += (i + 1) + " 0 obj\n" + obj + "\nendobj\n";
+  });
+  var xref = pdf.length;
+  pdf += "xref\n0 " + (objetos.length + 1) + "\n0000000000 65535 f \n";
+  posicoes.forEach(function(pos){ pdf += String(pos).padStart(10, "0") + " 00000 n \n"; });
+  pdf += "trailer\n<< /Size " + (objetos.length + 1) + " /Root 1 0 R >>\nstartxref\n" + xref + "\n%%EOF";
+  var url = URL.createObjectURL(new Blob([pdf], {type: "application/pdf"}));
+  var a = document.createElement("a");
+  a.href = url; a.download = "comprovante-app-gecor.pdf";
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+}
+document.getElementById("comprovante-imprimir").addEventListener("click", baixarComprovantePdf);
 renderTrilha();
 renderGlossario("");
 
