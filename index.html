@@ -135,6 +135,12 @@ section.page.active{display:block}
   border-radius:999px;padding:8px 18px;font-weight:600;transition:border-color .2s}
 .versoes button:hover{border-color:var(--gold)}
 .versoes button[aria-pressed="true"]{background:var(--gold);color:#11322b;border-color:var(--gold)}
+.video-card video::cue{background:rgba(10,33,28,.88);color:#e3ebe7;font-family:"Public Sans",system-ui,sans-serif}
+.video-acoes{display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.video-acoes button,.video-acoes a{display:inline-flex;align-items:center;min-height:2.75rem;
+  border:1px solid rgba(212,168,69,.65);background:transparent;color:var(--card-ink);
+  border-radius:999px;padding:8px 18px;font-weight:600;text-decoration:none;transition:background .2s,border-color .2s}
+.video-acoes button:hover,.video-acoes a:hover{border-color:var(--gold);background:rgba(212,168,69,.12)}
 
 /* Slides */
 .deck{background:linear-gradient(150deg,var(--navy) 50%,var(--navy-2));color:var(--card-ink);border-radius:28px;
@@ -420,45 +426,87 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
       <span class="tag">CMN 4.557/2017</span>
       <h3>Tipos de risco</h3>
       <p id="desc-riscos">Os tipos de risco e a estrutura de gerenciamento.</p>
-      <video id="video-riscos" controls preload="none" poster="assets/riscos-completo.jpg" playsinline src="assets/riscos-completo.mp4"></video>
+      <video id="video-riscos" controls preload="none" poster="assets/riscos-completo.jpg" playsinline src="assets/riscos-completo.mp4" data-base="assets/riscos-completo" data-titulo="Tipos de risco">
+        <track kind="subtitles" srclang="pt-BR" label="Português" src="assets/riscos-completo.vtt">
+      </video>
       <div class="versoes">
         <button aria-pressed="true" data-video="video-riscos" data-src="assets/riscos-completo.mp4" data-poster="assets/riscos-completo.jpg" data-desc="desc-riscos" data-texto="Os tipos de risco e a estrutura de gerenciamento.">Completo · 2:47</button>
         <button aria-pressed="false" data-video="video-riscos" data-src="assets/riscos-curto.mp4" data-poster="assets/riscos-curto.jpg" data-desc="desc-riscos" data-texto="O essencial sobre gestão de riscos.">Curto · 1:24</button>
+      </div>
+      <div class="video-acoes">
+        <button type="button" data-transcricao="video-riscos">Transcrição</button>
+        <a data-baixar="video-riscos" href="assets/riscos-completo.mp4" download>Baixar vídeo</a>
+        <button type="button" data-compartilhar="video-riscos">Compartilhar</button>
       </div>
     </article>
     <article class="video-card" id="video-card-controles">
       <span class="tag">CMN 4.968/2021</span>
       <h3>Controles internos</h3>
       <p id="desc-controles">As cinco frentes do sistema de controles internos.</p>
-      <video id="video-controles" controls preload="none" poster="assets/controles-completo.jpg" playsinline src="assets/controles-completo.mp4"></video>
+      <video id="video-controles" controls preload="none" poster="assets/controles-completo.jpg" playsinline src="assets/controles-completo.mp4" data-base="assets/controles-completo" data-titulo="Controles internos">
+        <track kind="subtitles" srclang="pt-BR" label="Português" src="assets/controles-completo.vtt">
+      </video>
       <div class="versoes">
         <button aria-pressed="true" data-video="video-controles" data-src="assets/controles-completo.mp4" data-poster="assets/controles-completo.jpg" data-desc="desc-controles" data-texto="As cinco frentes do sistema de controles internos.">Completo · 3:01</button>
         <button aria-pressed="false" data-video="video-controles" data-src="assets/controles-curto.mp4" data-poster="assets/controles-curto.jpg" data-desc="desc-controles" data-texto="O essencial sobre controles internos.">Curto · 0:54</button>
+      </div>
+      <div class="video-acoes">
+        <button type="button" data-transcricao="video-controles">Transcrição</button>
+        <a data-baixar="video-controles" href="assets/controles-completo.mp4" download>Baixar vídeo</a>
+        <button type="button" data-compartilhar="video-controles">Compartilhar</button>
       </div>
     </article>
     <article class="video-card" id="video-card-gir">
       <span class="tag">CMN 4.557/2017 · GIR</span>
       <h3>GIR — Gerenciamento Integrado de Riscos</h3>
       <p>Todos os riscos vistos em conjunto: integração, estrutura de capital, apetite e limites, testes de estresse e governança.</p>
-      <video controls preload="none" poster="assets/gir-completo.jpg" playsinline src="assets/gir-completo.mp4"></video>
+      <video id="video-gir" controls preload="none" poster="assets/gir-completo.jpg" playsinline src="assets/gir-completo.mp4" data-base="assets/gir-completo" data-titulo="GIR — Gerenciamento Integrado de Riscos">
+        <track kind="subtitles" srclang="pt-BR" label="Português" src="assets/gir-completo.vtt">
+      </video>
+      <div class="video-acoes">
+        <button type="button" data-transcricao="video-gir">Transcrição</button>
+        <a data-baixar="video-gir" href="assets/gir-completo.mp4" download>Baixar vídeo</a>
+        <button type="button" data-compartilhar="video-gir">Compartilhar</button>
+      </div>
     </article>
     <article class="video-card" id="video-card-prsac">
       <span class="tag">CMN 4.945/2021</span>
       <h3>PRSAC</h3>
       <p>A Política de Responsabilidade Social, Ambiental e Climática: princípios, diretrizes e como ela se conecta à gestão de riscos.</p>
-      <video controls preload="none" poster="assets/prsac-completo.jpg" playsinline src="assets/prsac-completo.mp4"></video>
+      <video id="video-prsac" controls preload="none" poster="assets/prsac-completo.jpg" playsinline src="assets/prsac-completo.mp4" data-base="assets/prsac-completo" data-titulo="PRSAC">
+        <track kind="subtitles" srclang="pt-BR" label="Português" src="assets/prsac-completo.vtt">
+      </video>
+      <div class="video-acoes">
+        <button type="button" data-transcricao="video-prsac">Transcrição</button>
+        <a data-baixar="video-prsac" href="assets/prsac-completo.mp4" download>Baixar vídeo</a>
+        <button type="button" data-compartilhar="video-prsac">Compartilhar</button>
+      </div>
     </article>
     <article class="video-card" id="video-card-ras">
       <span class="tag">CMN 4.557/2017 · RAS</span>
       <h3>RAS — apetite a riscos</h3>
       <p>A Declaração de Apetite por Riscos: capacidade, apetite e tolerância, limites, governança e monitoramento.</p>
-      <video controls preload="none" poster="assets/ras-apetite-riscos.jpg" playsinline src="assets/ras-apetite-riscos.mp4"></video>
+      <video id="video-ras" controls preload="none" poster="assets/ras-apetite-riscos.jpg" playsinline src="assets/ras-apetite-riscos.mp4" data-base="assets/ras-apetite-riscos" data-titulo="RAS — apetite a riscos">
+        <track kind="subtitles" srclang="pt-BR" label="Português" src="assets/ras-apetite-riscos.vtt">
+      </video>
+      <div class="video-acoes">
+        <button type="button" data-transcricao="video-ras">Transcrição</button>
+        <a data-baixar="video-ras" href="assets/ras-apetite-riscos.mp4" download>Baixar vídeo</a>
+        <button type="button" data-compartilhar="video-ras">Compartilhar</button>
+      </div>
     </article>
     <article class="video-card" id="video-card-pldft">
       <span class="tag">Lei 9.613/1998 · Circular BCB 3.978/2020</span>
       <h3>PLD/FT</h3>
       <p>Prevenção à lavagem de dinheiro e ao financiamento do terrorismo: fases da lavagem, conheça seu cliente, sinais de alerta e comunicação ao Coaf.</p>
-      <video controls preload="none" poster="assets/pldft-completo.jpg" playsinline src="assets/pldft-completo.mp4"></video>
+      <video id="video-pldft" controls preload="none" poster="assets/pldft-completo.jpg" playsinline src="assets/pldft-completo.mp4" data-base="assets/pldft-completo" data-titulo="PLD/FT">
+        <track kind="subtitles" srclang="pt-BR" label="Português" src="assets/pldft-completo.vtt">
+      </video>
+      <div class="video-acoes">
+        <button type="button" data-transcricao="video-pldft">Transcrição</button>
+        <a data-baixar="video-pldft" href="assets/pldft-completo.mp4" download>Baixar vídeo</a>
+        <button type="button" data-compartilhar="video-pldft">Compartilhar</button>
+      </div>
     </article>
   </div>
 </section>
@@ -661,6 +709,17 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     </div>
     <div class="norma-texto" id="norma-texto" tabindex="0"></div>
     <iframe class="norma-pdf" id="norma-pdf" title="PDF oficial da norma" hidden></iframe>
+  </div>
+</div>
+<div class="norma-modal" id="transcricao-modal" hidden role="dialog" aria-modal="true" aria-labelledby="transcricao-titulo">
+  <div class="norma-modal-caixa">
+    <div class="norma-modal-topo">
+      <div style="flex:1;min-width:0">
+        <h3 id="transcricao-titulo"></h3>
+      </div>
+      <button type="button" class="norma-fechar" id="transcricao-fechar" aria-label="Fechar transcrição">×</button>
+    </div>
+    <div class="norma-texto" id="transcricao-texto" tabindex="0"></div>
   </div>
 </div>
 <footer>
@@ -1190,6 +1249,101 @@ document.getElementById("busca-geral").addEventListener("input", function(e){
           texto.textContent='Não foi possível carregar o texto incorporado.';
           if(pdfAtual) mostrarPdf();
         });
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var LINK_PAGINA = "https://agentedigitalserv.github.io/APP-GECOR/#videos";
+
+  function ativarLegenda(v){
+    var t = v.querySelector("track");
+    if (t && t.track) t.track.mode = "hidden";
+  }
+  function trocarLegenda(v, base){
+    var antiga = v.querySelector("track");
+    var nova = document.createElement("track");
+    nova.kind = "subtitles"; nova.srclang = "pt-BR"; nova.label = "Português";
+    nova.src = base + ".vtt";
+    if (antiga) v.replaceChild(nova, antiga); else v.appendChild(nova);
+    if (nova.track) nova.track.mode = "hidden";
+  }
+  document.querySelectorAll(".video-card video").forEach(ativarLegenda);
+
+  /* Ao alternar Completo/Curto, legenda, transcrição e download acompanham a versão */
+  document.querySelectorAll(".versoes button").forEach(function(b){
+    b.addEventListener("click", function(){
+      var v = document.getElementById(b.getAttribute("data-video"));
+      var base = b.getAttribute("data-src").replace(/\.mp4$/, "");
+      v.setAttribute("data-base", base);
+      trocarLegenda(v, base);
+      var baixar = document.querySelector('[data-baixar="' + v.id + '"]');
+      if (baixar) baixar.setAttribute("href", base + ".mp4");
+    });
+  });
+
+  /* Transcrição */
+  var modal = document.getElementById("transcricao-modal");
+  var titulo = document.getElementById("transcricao-titulo");
+  var texto = document.getElementById("transcricao-texto");
+  var fechar = document.getElementById("transcricao-fechar");
+  var cache = {}; var ultimoFoco = null;
+  function fecharModal(){
+    modal.hidden = true; document.body.style.overflow = "";
+    if (ultimoFoco) ultimoFoco.focus();
+  }
+  fechar.addEventListener("click", fecharModal);
+  modal.addEventListener("click", function(e){ if (e.target === modal) fecharModal(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && !modal.hidden) fecharModal(); });
+  document.querySelectorAll("[data-transcricao]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var v = document.getElementById(btn.getAttribute("data-transcricao"));
+      var txt = v.getAttribute("data-base") + ".txt";
+      ultimoFoco = btn;
+      titulo.textContent = "Transcrição — " + v.getAttribute("data-titulo");
+      modal.hidden = false; document.body.style.overflow = "hidden";
+      texto.scrollTop = 0; fechar.focus();
+      if (cache[txt]){ texto.textContent = cache[txt]; return; }
+      texto.textContent = "Carregando transcrição…";
+      fetch(txt).then(function(r){ if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then(function(s){ cache[txt] = s; texto.textContent = s; texto.scrollTop = 0; })
+        .catch(function(){ texto.textContent = "Não foi possível carregar a transcrição."; });
+    });
+  });
+
+  /* Compartilhar: Web Share API; sem ela, copia o link da página */
+  function copiarLink(btn){
+    function feito(){
+      var original = btn.textContent;
+      btn.textContent = "Link copiado";
+      setTimeout(function(){ btn.textContent = original; }, 2000);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(LINK_PAGINA).then(feito).catch(function(){});
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = LINK_PAGINA; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); feito(); } catch(e){}
+      document.body.removeChild(ta);
+    }
+  }
+  document.querySelectorAll("[data-compartilhar]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var v = document.getElementById(btn.getAttribute("data-compartilhar"));
+      var dados = {
+        title: "APP GECOR — " + v.getAttribute("data-titulo"),
+        text: "Vídeo do APP GECOR: " + v.getAttribute("data-titulo"),
+        url: LINK_PAGINA
+      };
+      if (navigator.share){
+        navigator.share(dados).catch(function(e){
+          if (e && e.name !== "AbortError") copiarLink(btn);
+        });
+      } else {
+        copiarLink(btn);
+      }
     });
   });
 })();
