@@ -1,0 +1,24 @@
+Segurança cibernética
+Referência normativa: Resolução CMN nº 4.893/2021, atualizada pela Resolução CMN nº 5.274/2025
+
+Segurança cibernética protege dados e sistemas contra ataque, vazamento e parada. A Resolução quatro mil oitocentos e noventa e três manda manter política própria e regra clara para contratar nuvem.
+
+São três pilares: confidencialidade, só quem deve acessa; integridade, dado sem alteração indevida; disponibilidade, sistema funcionando quando precisa. A política é compatível com porte, risco e sensibilidade dos dados.
+
+A política define objetivos, procedimentos e controles, registro e análise de incidentes, classificação dos dados, capacitação de pessoal e compartilhamento de informações sobre incidentes relevantes.
+
+No mínimo: autenticação, criptografia, prevenção e detecção de intrusão e de vazamento, testes de vulnerabilidade, proteção contra software malicioso, rastreabilidade, controle de acesso, segmentação de rede e cópias de segurança.
+
+Tecnologia sozinha não basta: política divulgada a funcionários e prestadores, capacitação periódica e orientação a clientes sobre precauções. Ao público, resumo das linhas gerais da política.
+
+Incidente não é questão de se, é de quando: plano de ação e resposta, com rotinas, controles, tecnologias e área responsável pelo registro. Um diretor responde pela política e pelo plano.
+
+Todo ano, relatório com data-base de trinta e um de dezembro, apresentado ao conselho até trinta e um de março. Política e plano aprovados pelo conselho e revisados, no mínimo, anualmente.
+
+Contratar nuvem não terceiriza a responsabilidade: verificar antes a capacidade do prestador, segregar dados, controlar acesso e comunicar o serviço relevante ao Banco Central em até dez dias.
+
+Incidente relevante entra no plano de continuidade: tratar o efeito, cumprir prazo de reinício e comunicar tempestivamente o Banco Central quando configurar crise, com as providências tomadas.
+
+Desde a atualização de dois mil e vinte e cinco, teste de intrusão no mínimo anual, com independência, resultados documentados e plano para corrigir vulnerabilidades. Documentos à disposição do Banco Central por cinco anos.
+
+Resumindo: política aprovada, controles mínimos, cultura, plano de resposta, nuvem com regra e teste anual. Senha forte, segundo fator e desconfiar de link estranho: sua parte conta.

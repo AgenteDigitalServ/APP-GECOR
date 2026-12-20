@@ -13,7 +13,7 @@
      acesso, para não baixar dezenas de MB de uma vez. */
 'use strict';
 
-var VERSAO = 'v1';
+var VERSAO = 'v2';
 var CACHE_PRE = 'app-gecor-' + VERSAO + '-precache';
 var CACHE_RUNTIME = 'app-gecor-' + VERSAO + '-runtime';
 var CACHES_ATUAIS = [CACHE_PRE, CACHE_RUNTIME];
@@ -30,6 +30,9 @@ var PRECACHE = [
   'assets/compliance-completo.jpg',
   'assets/compliance-completo.txt',
   'assets/compliance-completo.vtt',
+  'assets/cibernetica-completo.jpg',
+  'assets/cibernetica-completo.txt',
+  'assets/cibernetica-completo.vtt',
   'assets/controles-completo.jpg',
   'assets/controles-completo.txt',
   'assets/controles-completo.vtt',
@@ -37,6 +40,9 @@ var PRECACHE = [
   'assets/controles-curto.txt',
   'assets/controles-curto.vtt',
   'assets/favicon.png',
+  'assets/governanca-completo.jpg',
+  'assets/governanca-completo.txt',
+  'assets/governanca-completo.vtt',
   'assets/gir-completo.jpg',
   'assets/gir-completo.txt',
   'assets/gir-completo.vtt',
@@ -49,6 +55,7 @@ var PRECACHE = [
   'assets/norma-4001.txt',
   'assets/norma-44.txt',
   'assets/norma-4557.txt',
+  'assets/norma-4893.txt',
   'assets/norma-4595.txt',
   'assets/norma-4879.txt',
   'assets/norma-4943.txt',

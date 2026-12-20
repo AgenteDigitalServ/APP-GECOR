@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, prova final, glossário, trilha de aprendizagem com comprovante e normas oficiais.">
+<meta name="description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, governança e três linhas, segurança cibernética, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, prova final, glossário, trilha de aprendizagem com comprovante e normas oficiais.">
 <meta name="theme-color" content="#11322B">
 <link rel="manifest" href="assets/manifest.webmanifest">
 <meta name="mobile-web-app-capable" content="yes">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="APP GECOR — Controle Interno e Gestão de Riscos">
-<meta property="og:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, prova final, glossário, trilha de aprendizagem com comprovante e normas oficiais.">
+<meta property="og:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, governança e três linhas, segurança cibernética, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, prova final, glossário, trilha de aprendizagem com comprovante e normas oficiais.">
 <meta property="og:image" content="assets/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="APP GECOR — Controle Interno e Gestão de Riscos">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="APP GECOR — Controle Interno e Gestão de Riscos">
-<meta name="twitter:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, prova final, glossário, trilha de aprendizagem com comprovante e normas oficiais.">
+<meta name="twitter:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, governança e três linhas, segurança cibernética, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, prova final, glossário, trilha de aprendizagem com comprovante e normas oficiais.">
 <meta name="twitter:image" content="assets/og-image.png">
 <title>Controle Interno e Gestão de Riscos</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -361,6 +361,8 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <button role="tab" data-page="controles" aria-selected="false">Controles internos</button>
     <button role="tab" data-page="compliance" aria-selected="false">Compliance</button>
     <button role="tab" data-page="auditoria" aria-selected="false">Auditoria interna</button>
+    <button role="tab" data-page="governanca" aria-selected="false">Governança</button>
+    <button role="tab" data-page="cibernetica" aria-selected="false">Segurança cibernética</button>
     <button role="tab" data-page="gir" aria-selected="false">GIR</button>
     <button role="tab" data-page="prsac" aria-selected="false">PRSAC</button>
     <button role="tab" data-page="ras" aria-selected="false">RAS</button>
@@ -386,6 +388,8 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
       <span>Resolução CMN 4.968/2021 · Controles internos</span>
       <span>Resolução CMN 4.595/2017 · Compliance</span>
       <span>Resolução CMN 4.879/2020 · Auditoria interna</span>
+      <span>Modelo das Três Linhas do IIA · Governança</span>
+      <span>Resolução CMN 4.893/2021 · Segurança cibernética</span>
       <span>Resolução CMN 4.945/2021 · PRSAC</span>
       <span>Circular BCB 3.978/2020 · PLD/FT</span>
     </div>
@@ -422,6 +426,16 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
       <h3>Auditoria interna</h3>
       <p>Avaliação independente de controles, riscos e governança, com plano baseado em risco.</p>
     </button>
+    <button data-go="governanca">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M4 21h16M6 21v-8M10 21v-8M14 21v-8M18 21v-8M3 13l9-8 9 8H3z"/></svg></span>
+      <h3>Governança e três linhas</h3>
+      <p>Conselho supervisiona, gestão executa em duas linhas e auditoria interna avalia com independência.</p>
+    </button>
+    <button data-go="cibernetica">
+      <span class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.6"/></svg></span>
+      <h3>Segurança cibernética</h3>
+      <p>Política de segurança cibernética, controles mínimos, plano de resposta, nuvem e teste de intrusão.</p>
+    </button>
     <button data-go="gir">
       <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="3.8" r="1.9"/><circle cx="4.4" cy="17.4" r="1.9"/><circle cx="19.6" cy="17.4" r="1.9"/><path d="M12 9V5.8M9.6 13.9l-3.6 2.1M14.4 13.9l3.6 2.1"/></svg></span>
       <h3>GIR</h3>
@@ -430,12 +444,12 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <button data-go="videos">
       <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9.5 5 2.5-5 2.5z"/></svg></span>
       <h3>Vídeos</h3>
-      <p>Tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT.</p>
+      <p>Tipos de risco, controles internos, compliance, auditoria interna, governança, segurança cibernética, GIR, PRSAC, RAS e PLD/FT.</p>
     </button>
     <button data-go="slides">
       <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v3M8 21h8"/></svg></span>
       <h3>Slides</h3>
-      <p>Gestão de riscos, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT.</p>
+      <p>Gestão de riscos, controles internos, compliance, auditoria interna, governança, segurança cibernética, GIR, PRSAC, RAS e PLD/FT.</p>
     </button>
     <button data-go="prsac">
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 19C5 11 10 5.5 19 4c.5 9-4.5 14.5-12 15"/><path d="M5 19c2.5-5 6-8.5 10-10.5"/></svg></span>
@@ -455,7 +469,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <button data-go="quiz">
       <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v2M12 17.2v.3"/></svg></span>
       <h3>Quiz</h3>
-      <p>Oito perguntas por tema e prova final mista com os oito temas.</p>
+      <p>Oito perguntas por tema e prova final mista com os dez temas.</p>
     </button>
     <button data-go="glossario">
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h13a1 1 0 0 1 1 1v15H6a1 1 0 0 1-1-1V4z"/><path d="M5 16a1 1 0 0 1 1-1h13"/></svg></span>
@@ -465,12 +479,12 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <button data-go="trilha">
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 20V6a2 2 0 0 1 2-2h11l-3 4 3 4H7"/></svg></span>
       <h3>Trilha de aprendizagem</h3>
-      <p>Tipos de risco, controles internos, compliance, auditoria interna, GIR, RAS, PRSAC, PLD/FT, quiz e comprovante.</p>
+      <p>Tipos de risco, controles internos, compliance, auditoria interna, governança, GIR, RAS, PRSAC, PLD/FT, segurança cibernética, quiz e comprovante.</p>
     </button>
     <button data-go="atualizacoes">
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v4h-4"/></svg></span>
       <h3>Atualizações</h3>
-      <p>Resoluções CMN 4.557/2017, 4.595/2017, 4.879/2020 e 4.968/2021, PRSAC, RAS e PLD/FT.</p>
+      <p>Resoluções CMN 4.557/2017, 4.595/2017, 4.879/2020, 4.893/2021 e 4.968/2021, PRSAC, RAS e PLD/FT.</p>
     </button>
   </div>
 
@@ -535,6 +549,28 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
   </div>
   <div class="pdf-acoes"><button type="button" class="btn-ouro" data-cards-pdf="auditoria">Baixar cards em PDF</button></div>
   <div class="grid" id="grid-auditoria"></div>
+</section>
+
+<!-- GOVERNANÇA E TRÊS LINHAS -->
+<section class="page" id="governanca">
+  <div class="sec-head">
+    <span class="ref">Modelo das Três Linhas do IIA (2020) · Resoluções CMN 4.557/2017, 4.968/2021, 4.595/2017 e 4.879/2020</span>
+    <h2>Governança e três linhas</h2>
+    <p>Quem decide, quem executa, quem apoia e monitora e quem avalia com independência — papéis claros, sem mistura e sem silos.</p>
+  </div>
+  <div class="pdf-acoes"><button type="button" class="btn-ouro" data-cards-pdf="governanca">Baixar cards em PDF</button></div>
+  <div class="grid" id="grid-governanca"></div>
+</section>
+
+<!-- SEGURANÇA CIBERNÉTICA -->
+<section class="page" id="cibernetica">
+  <div class="sec-head">
+    <span class="ref">Resolução CMN 4.893/2021</span>
+    <h2>Segurança cibernética</h2>
+    <p>Política de segurança cibernética e requisitos para contratar processamento, armazenamento de dados e computação em nuvem: prevenir, detectar e responder.</p>
+  </div>
+  <div class="pdf-acoes"><button type="button" class="btn-ouro" data-cards-pdf="cibernetica">Baixar cards em PDF</button></div>
+  <div class="grid" id="grid-cibernetica"></div>
 </section>
 
 <!-- GIR -->
@@ -614,6 +650,32 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
         <button type="button" data-compartilhar="video-auditoria">Compartilhar</button>
       </div>
     </article>
+    <article class="video-card" id="video-card-governanca">
+      <span class="tag">Modelo do IIA · CMN 4.557/2017</span>
+      <h3>Governança e três linhas</h3>
+      <p>Conselho fixa o rumo, primeira linha executa, segunda apoia e monitora, auditoria interna avalia com independência.</p>
+      <video id="video-governanca" controls preload="none" poster="assets/governanca-completo.jpg" playsinline src="assets/governanca-completo.mp4" data-base="assets/governanca-completo" data-titulo="Governança e três linhas">
+        <track kind="subtitles" srclang="pt-BR" label="Português" src="assets/governanca-completo.vtt">
+      </video>
+      <div class="video-acoes">
+        <button type="button" data-transcricao="video-governanca">Transcrição</button>
+        <a data-baixar="video-governanca" href="assets/governanca-completo.mp4" download>Baixar vídeo</a>
+        <button type="button" data-compartilhar="video-governanca">Compartilhar</button>
+      </div>
+    </article>
+    <article class="video-card" id="video-card-cibernetica">
+      <span class="tag">CMN 4.893/2021</span>
+      <h3>Segurança cibernética</h3>
+      <p>Política aprovada, controles mínimos, cultura, plano de resposta a incidentes, nuvem com regra e teste de intrusão anual.</p>
+      <video id="video-cibernetica" controls preload="none" poster="assets/cibernetica-completo.jpg" playsinline src="assets/cibernetica-completo.mp4" data-base="assets/cibernetica-completo" data-titulo="Segurança cibernética">
+        <track kind="subtitles" srclang="pt-BR" label="Português" src="assets/cibernetica-completo.vtt">
+      </video>
+      <div class="video-acoes">
+        <button type="button" data-transcricao="video-cibernetica">Transcrição</button>
+        <a data-baixar="video-cibernetica" href="assets/cibernetica-completo.mp4" download>Baixar vídeo</a>
+        <button type="button" data-compartilhar="video-cibernetica">Compartilhar</button>
+      </div>
+    </article>
     <article class="video-card" id="video-card-gir">
       <span class="tag">CMN 4.557/2017 · GIR</span>
       <h3>GIR — Gerenciamento Integrado de Riscos</h3>
@@ -672,7 +734,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
 <!-- SLIDES -->
 <section class="page" id="slides">
   <div class="sec-head">
-    <h2>Riscos, controles, compliance, auditoria, GIR, PRSAC, RAS e PLD/FT</h2>
+    <h2>Riscos, controles, compliance, auditoria, governança, segurança cibernética, GIR, PRSAC, RAS e PLD/FT</h2>
   </div>
   <div class="pdf-acoes"><button type="button" class="btn-ouro" id="slides-pdf">Baixar slides em PDF</button></div>
   <div class="deck" id="deck" aria-live="polite"></div>
@@ -772,7 +834,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
   <div class="sec-head">
     <span class="ref">Normas de cada tema</span>
     <h2>Atualizações</h2>
-    <p>Resoluções e demais normas de tipos de risco, GIR, RAS, controles internos, compliance, auditoria interna, PRSAC e PLD/FT, com o texto oficial de cada uma.</p>
+    <p>Resoluções e demais normas de tipos de risco, GIR, RAS, controles internos, compliance, auditoria interna, governança, segurança cibernética, PRSAC e PLD/FT, com o texto oficial de cada uma.</p>
   </div>
   <div class="norma-grupo"><h3>Tipos de risco, GIR e RAS</h3></div>
   <div class="timeline">
@@ -820,6 +882,24 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
       <h3>Resolução CMN nº 4.879, de 23/12/2020</h3>
       <p>Atividade de auditoria interna e avaliação independente dos controles internos, do gerenciamento de riscos e da governança.</p>
       <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="4879" data-titulo="Resolução CMN nº 4.879, de 23/12/2020" data-fonte="Diário Oficial da União · in.gov.br · 24/12/2020, Seção 1, p. 98–99" data-pdf="assets/norma-4879.pdf" data-txt="assets/norma-4879.txt">Texto oficial</button><a class="fonte-externa" href="https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=4879" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Diário Oficial da União · in.gov.br</span></div>
+    </article>
+  </div>
+  <div class="norma-grupo"><h3>Governança e três linhas</h3></div>
+  <div class="timeline">
+    <article class="update">
+      <span class="quando">Modelo de referência · 2020</span>
+      <h3>Modelo das Três Linhas do IIA</h3>
+      <p>Órgão de governança, gestão em duas linhas e auditoria interna como terceira linha. É modelo de referência do Instituto dos Auditores Internos (IIA), atualizado em 2020; nas normas do Banco Central, a governança está na Resolução CMN nº 4.557/2017 (conselho, comitê de riscos e CRO), nos controles internos da Resolução CMN nº 4.968/2021, no compliance da Resolução CMN nº 4.595/2017 e na auditoria interna da Resolução CMN nº 4.879/2020, todas com texto oficial nesta área.</p>
+      <div class="norma-acoes"><a class="fonte-externa" href="https://iiabrasil.org.br/korbilload/upl/editorHTML/uploadDireto/20200758glob-th-editorHTML-00000013-20082020141130.pdf" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: IIA Brasil · iiabrasil.org.br</span></div>
+    </article>
+  </div>
+  <div class="norma-grupo"><h3>Segurança cibernética</h3></div>
+  <div class="timeline">
+    <article class="update">
+      <span class="quando">Norma-base · 2021</span>
+      <h3>Resolução CMN nº 4.893, de 26/02/2021</h3>
+      <p>Política de segurança cibernética e requisitos para a contratação de serviços de processamento e armazenamento de dados e de computação em nuvem, atualizada pela Resolução CMN nº 5.274, de 18/12/2025, com controles mínimos detalhados e teste de intrusão anual independente.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="4893" data-titulo="Resolução CMN nº 4.893, de 26/02/2021" data-fonte="Banco Central do Brasil · bcb.gov.br · Exibe Normativo" data-pdf="assets/norma-4893.pdf" data-txt="assets/norma-4893.txt">Texto oficial</button><a class="fonte-externa" href="https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=4893" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Banco Central do Brasil · bcb.gov.br</span></div>
     </article>
   </div>
   <div class="norma-grupo"><h3>PRSAC</h3></div>
@@ -872,7 +952,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
   </div>
   <div class="fontes">
     <h3>Fontes oficiais</h3>
-    <p style="color:var(--muted);margin:10px 0 0">Textos e PDFs oficiais incorporados ao aplicativo: Banco Central do Brasil (normativos.bcb.gov.br), Diário Oficial da União (in.gov.br) e Presidência da República (planalto.gov.br), para a Lei nº 9.613/1998. Conteúdo revisado em dezembro de 2026.</p>
+    <p style="color:var(--muted);margin:10px 0 0">Textos e PDFs oficiais incorporados ao aplicativo: Banco Central do Brasil (normativos.bcb.gov.br e bcb.gov.br), Diário Oficial da União (in.gov.br) e Presidência da República (planalto.gov.br), para a Lei nº 9.613/1998. Conteúdo revisado em dezembro de 2026.</p>
   </div>
 </section>
 
@@ -907,7 +987,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
   </div>
 </div>
 <footer>
-  Gerenciamento integrado de riscos (GIR) e RAS (Resolução CMN 4.557/2017) · Controles internos (Resolução CMN 4.968/2021) · Compliance (Resolução CMN 4.595/2017) · Auditoria interna (Resolução CMN 4.879/2020) · PRSAC (Resolução CMN 4.945/2021) · PLD/FT (Lei 9.613/1998 e Circular BCB 3.978/2020).
+  Gerenciamento integrado de riscos (GIR) e RAS (Resolução CMN 4.557/2017) · Controles internos (Resolução CMN 4.968/2021) · Compliance (Resolução CMN 4.595/2017) · Auditoria interna (Resolução CMN 4.879/2020) · Governança e três linhas (Modelo do IIA) · Segurança cibernética (Resolução CMN 4.893/2021) · PRSAC (Resolução CMN 4.945/2021) · PLD/FT (Lei 9.613/1998 e Circular BCB 3.978/2020).
 </footer>
 </div>
 
@@ -991,6 +1071,10 @@ var SLIDES = [
  {k:"RAS na prática", t:"Do apetite nascem limites — e exceção se reporta", p:"Limites e alçadas mantêm a exposição dentro do nível aprovado pelo conselho. Estourou um limite, é exceção: reporta, trata e só continua com autorização. Nenhuma meta pode incentivar risco acima do apetite."},
  {k:"Lei 9.613/1998 · PLD/FT", t:"PLD/FT: não deixar a instituição ser usada", ul:["Lavagem em três fases: colocação, ocultação e integração","Política e controles proporcionais ao risco (Circular BCB 3.978/2020)","Conheça seu cliente e o beneficiário final","Monitoramento, análise e comunicação ao Coaf, com sigilo"]},
  {k:"PLD/FT na prática", t:"Sinal de alerta não é condenação — é para analisar", ul:["Valores fracionados ou incompatíveis com a capacidade","Muito dinheiro em espécie e pressa incomum","Terceiros sem relação com o projeto","Recusa em explicar a origem dos recursos"]},
+ {k:"Modelo do IIA · Governança", t:"Governança e três linhas: quem faz o quê", ul:["Conselho fixa o apetite na RAS, aprova políticas e supervisiona","1ª linha: negócio e suporte executam e controlam o próprio processo","2ª linha: riscos e compliance apoiam, monitoram e questionam","3ª linha: auditoria interna avalia com independência"]},
+ {k:"Governança na prática", t:"Separado, mas coordenado", p:"Quem libera o crédito não é quem monitora a carteira nem quem audita a operação. Segregação protege a independência; coordenação e informação evitam silo, retrabalho e ponto cego."},
+ {k:"CMN 4.893/2021 · Segurança cibernética", t:"Confidencial, íntegro e disponível", ul:["Política de segurança cibernética aprovada pelo conselho","Controles mínimos: autenticação, criptografia, anti-intrusão, antimalware, acesso, rede e backup","Plano de ação e resposta a incidentes, com diretor responsável","Relatório anual até 31 de março e revisão no mínimo anual"]},
+ {k:"Segurança cibernética na prática", t:"Nuvem com regra e teste como o atacante", ul:["Contratar nuvem não terceiriza a responsabilidade","Serviço relevante comunicado ao Banco Central em até dez dias","Teste de intrusão anual e independente (CMN 5.274/2025)","Senha forte, segundo fator e desconfiar de link estranho"]},
  {k:"Fechamento", t:"Risco gerenciado, controle funcionando", p:"Gestão de riscos decide quanto risco a agência aceita correr. Controle interno garante que, no caminho, ninguém se desvie. Os dois juntos protegem a instituição, o cliente e a sua assinatura."}
 ];
 
@@ -1038,7 +1122,7 @@ document.querySelectorAll("[data-go]").forEach(function(b){
 });
 var inicial = location.hash.replace("#","");
 if (inicial === "temas") goTo("prsac");
-else if (["riscos","controles","compliance","auditoria","gir","prsac","ras","pldft","videos","slides","quiz","glossario","trilha","atualizacoes"].indexOf(inicial) !== -1) goTo(inicial);
+else if (["riscos","controles","compliance","auditoria","governanca","cibernetica","gir","prsac","ras","pldft","videos","slides","quiz","glossario","trilha","atualizacoes"].indexOf(inicial) !== -1) goTo(inicial);
 
 /* Vídeos: alternar versão */
 document.querySelectorAll(".versoes button").forEach(function(b){
@@ -1184,6 +1268,40 @@ var TEMAS = [
   {nome:"Plano anual por risco, relatórios e acompanhamento", oque:"O planejamento parte de um plano anual baseado em risco, com processos, classificação, cronograma e recursos. Cada trabalho tem plano específico, papéis de trabalho com as provas e relato de conclusões e recomendações. Há relatório de acompanhamento das providências e relatório anual de auditoria interna, aprovados pelo conselho e pelo comitê de auditoria, quando houver. Os documentos ficam à disposição do Banco Central por no mínimo cinco anos.",
    ex:"Recomendação aceita vira providência com responsável e prazo, e a auditoria acompanha até a correção ser concluída.",
    alerta:"Recomendação sem acompanhamento vira papel: o ciclo só fecha quando a providência é implementada e verificada."}
+ ]},
+ {id:"governanca", tema:"Governança e três linhas", ref:"Modelo das Três Linhas do IIA (2020) · Resoluções CMN 4.557/2017, 4.968/2021, 4.595/2017 e 4.879/2020", intro:"Quem decide, quem executa, quem apoia e monitora e quem avalia com independência — papéis claros, sem mistura e sem silos.", cards:[
+  {nome:"Governança: papéis claros", oque:"Governança é organizar quem decide, quem executa, quem apoia e quem avalia, sem misturar os papéis. É o que sustenta riscos, controles, compliance e auditoria funcionando juntos. Na Resolução CMN 4.557/2017, o conselho de administração fixa os níveis de apetite por riscos na RAS, aprova políticas, estratégias e limites, assegura recursos e promove a cultura de gerenciamento de riscos; sem conselho, essas competências passam à diretoria, que conduz as atividades que implicam assunção de riscos dentro das políticas aprovadas.",
+   ex:"Uma proposta que concentra exposição num único grupo sobe para decisão com parecer independente da área de riscos — não só com a defesa de quem quer fechar a operação.",
+   alerta:"Quem assume o risco não pode ser o único a avaliar o próprio risco: papel misturado enfraquece a decisão e a prestação de contas."},
+  {nome:"O modelo das três linhas do IIA", oque:"As três linhas são um modelo de referência do Instituto dos Auditores Internos (IIA), atualizado em 2020 — não é uma expressão das normas do Banco Central, e sim uma forma de enxergar os papéis: o órgão de governança (conselho) supervisiona; a gestão atua em duas linhas, a primeira executando e a segunda apoiando e monitorando; e a auditoria interna, como terceira linha, avalia com independência. O modelo também prevê coordenação, comunicação e alinhamento entre as linhas.",
+   ex:"Conselho supervisiona, área de crédito executa, riscos e compliance monitoram, auditoria avalia: cada papel enxergado no conjunto, sem ninguém no lugar do outro.",
+   alerta:"Citar as três linhas como se fossem artigo de norma do Banco Central é erro: o modelo é do IIA; as obrigações estão nas resoluções do CMN e do BCB."},
+  {nome:"1ª linha: quem executa é dono do risco", oque:"A primeira linha é formada pelas áreas de negócio e de suporte que entregam produtos e serviços e gerenciam os riscos do dia a dia. Quem executa é dono do processo, dos riscos e dos controles dele: controle começa em quem faz, como prevê o sistema de controles internos da Resolução CMN 4.968/2021, com cultura de controle e responsabilidades de cada um.",
+   ex:"Quem analisa o crédito confere documentação, garantia e enquadramento antes de liberar — e registra o que fez, sem esperar a segunda linha corrigir.",
+   alerta:"Achar que risco e controle são problema só das áreas de riscos e compliance: a primeira linha é a dona do risco que assume."},
+  {nome:"2ª linha: riscos e compliance apoiam e monitoram", oque:"A segunda linha reúne as funções de gerenciamento de riscos e de conformidade, que apoiam, monitoram e questionam a primeira linha, sem tomar o lugar dela. Na CMN 4.557/2017, a unidade específica de gerenciamento de riscos é segregada das áreas de negócio e da auditoria interna, e o diretor de riscos (CRO) pode se reportar diretamente ao comitê de riscos, ao principal executivo e ao conselho; o comitê avalia o apetite e as estratégias e supervisiona o CRO. Na CMN 4.595/2017, a unidade de conformidade é integralmente segregada da auditoria interna.",
+   ex:"A área de riscos aponta que um setor está perto do limite de concentração e compliance testa se a nova regra entrou na prática — quem decide e executa continua sendo a área de negócio, dentro do apetite aprovado.",
+   alerta:"Segunda linha que executa no lugar da primeira perde a função de questionar; segunda linha sem independência vira carimbo."},
+  {nome:"3ª linha: auditoria interna avalia", oque:"A terceira linha é a auditoria interna da Resolução CMN 4.879/2020: atividade independente, autônoma e imparcial, exercida por unidade específica diretamente subordinada ao conselho de administração, que avalia a qualidade e a efetividade dos controles internos, do gerenciamento de riscos e da governança. Os processos de gerenciamento de riscos e de capital são avaliados periodicamente pela auditoria interna, como prevê a CMN 4.557/2017. Papéis e responsabilidades de gerenciamento de riscos ficam documentados para cada nível, inclusive prestadores terceirizados relevantes.",
+   ex:"Quem libera o crédito não é quem monitora a carteira nem quem audita a operação: papel claro protege o recurso e quem trabalha certo.",
+   alerta:"Separação não é silo: sem coordenação e troca de informação entre as linhas, surgem retrabalho e ponto cego — e o risco passa no meio."}
+ ]},
+ {id:"cibernetica", tema:"Segurança cibernética", ref:"Resolução CMN 4.893/2021", intro:"Política de segurança cibernética e requisitos para contratar processamento, armazenamento de dados e computação em nuvem: prevenir, detectar e responder.", cards:[
+  {nome:"Política de segurança cibernética", oque:"A Resolução CMN 4.893/2021 manda as instituições autorizadas pelo Banco Central implementarem e manterem política de segurança cibernética formulada para assegurar a confidencialidade, a integridade e a disponibilidade dos dados e dos sistemas de informação. A política é compatível com o porte, o perfil de risco e o modelo de negócio, com a natureza das operações e a complexidade dos produtos, serviços, atividades e processos, e com a sensibilidade dos dados sob responsabilidade da instituição. É aprovada pelo conselho de administração — sem conselho, pela diretoria —, documentada e revisada no mínimo anualmente, com um diretor responsável designado.",
+   ex:"Dado de cliente só acessa quem precisa, sem alteração indevida, e o sistema de crédito funciona quando a agência precisa dele: confidencial, íntegro e disponível.",
+   alerta:"Política copiada, sem relação com porte, risco e sensibilidade dos dados, não protege: ela precisa caber na realidade da instituição."},
+  {nome:"Conteúdo mínimo e controles", oque:"A política contempla, no mínimo: objetivos de segurança cibernética; procedimentos e controles para reduzir a vulnerabilidade a incidentes e atender aos objetivos; mecanismos de registro e análise de incidentes; classificação dos dados e das informações; capacitação de pessoal; e compartilhamento de informações sobre incidentes relevantes. Entre os controles mínimos estão autenticação, criptografia, prevenção e detecção de intrusão e de vazamento de informações, testes e varreduras de vulnerabilidades, proteção contra software malicioso, rastreabilidade, controle de acesso, segmentação de rede e manutenção de cópias de segurança — lista detalhada pela atualização da Resolução CMN 5.274/2025.",
+   ex:"Senha forte com segundo fator, acesso só ao que a função exige, sistema atualizado e backup testado: controle mínimo funcionando no dia a dia.",
+   alerta:"Senha compartilhada, acesso de quem já mudou de função e backup que nunca foi testado são portas abertas para o atacante."},
+  {nome:"Cultura, divulgação e capacitação", oque:"Tecnologia sozinha não basta: a política é divulgada aos funcionários e aos prestadores de serviços relevantes, com capacitação periódica de pessoal e orientação a clientes e usuários sobre precauções na utilização de produtos e serviços. Ao público, divulga-se um resumo das linhas gerais da política de segurança cibernética no site da instituição.",
+   ex:"E-mail estranho pedindo para trocar a conta de um fornecedor? Não clicar, conferir por outro canal e avisar a área responsável: todo mundo é defesa.",
+   alerta:"O elo mais atacado é a pessoa: pressa, pedido incomum e link desconhecido são o caminho preferido do golpe."},
+  {nome:"Plano de resposta, relatório anual e incidente relevante", oque:"A instituição estabelece plano de ação e de resposta a incidentes, com as ações para adequar a estrutura à política, as rotinas e procedimentos e a área responsável pelo registro e controle dos incidentes. Todo ano, relatório sobre a implementação do plano, com data-base de 31 de dezembro, é apresentado ao conselho até 31 de março. Incidente relevante entra na gestão de continuidade de negócios, com tratamento dos efeitos, prazo de reinício das atividades e comunicação tempestiva ao Banco Central quando configurar situação de crise, informando as providências tomadas.",
+   ex:"Sistema travado por ataque: o plano diz quem aciona quem, o que isolar, como continuar atendendo e o que comunicar — sem improviso na hora da crise.",
+   alerta:"Incidente escondido ou comunicado tarde amplia o dano: registrar, escalar e comunicar pelo canal previsto é o comportamento esperado."},
+  {nome:"Nuvem com regra e teste de intrusão", oque:"Contratar processamento, armazenamento de dados e computação em nuvem não terceiriza a responsabilidade: a instituição permanece responsável pela confiabilidade, integridade, disponibilidade, segurança e confidencialidade dos serviços contratados. Antes de contratar serviço relevante, verifica a capacidade do prestador, inclusive segregação de dados e controles de acesso, e comunica a contratação ao Banco Central em até dez dias. Desde a atualização da Resolução CMN 5.274/2025, há teste de intrusão no mínimo anual, com independência, resultados documentados e plano para corrigir vulnerabilidades; os documentos ficam à disposição do Banco Central por cinco anos.",
+   ex:"Sistema novo na nuvem só entra depois de verificar o prestador, segregar os dados da agência e comunicar o serviço relevante no prazo.",
+   alerta:"Contratar nuvem ou sistema por fora, sem verificação nem comunicação, deixa a instituição responsável por um risco que ela nem enxerga."}
  ]}
 ];
 TEMAS.forEach(function(t, ti){
@@ -1223,7 +1341,17 @@ var GLOSSARIO = [
  ["Risco operacional","Perdas por falhas de processos, pessoas, sistemas ou eventos externos: erro, fraude, pane, documento extraviado."],
  ["Segregação de funções","Separar quem executa, quem aprova e quem registra, para ninguém controlar o próprio trabalho."],
  ["Teste de estresse","Simulação de cenários adversos para avaliar se a instituição suporta perdas e para revisar apetite, políticas e limites."],
- ["Tolerância a riscos","Margem de variação aceita em torno do nível de apetite definido na RAS."]
+ ["Tolerância a riscos","Margem de variação aceita em torno do nível de apetite definido na RAS."],
+ ["Governança","Organização de quem decide, executa, apoia e avalia, com papéis e responsabilidades documentados e prestação de contas ao conselho."],
+ ["Modelo das Três Linhas","Modelo de referência do IIA, atualizado em 2020: órgão de governança, gestão em duas linhas (executa; apoia e monitora) e auditoria interna como terceira linha, avaliando com independência."],
+ ["Primeira linha","Áreas de negócio e de suporte que entregam produtos e serviços e são donas dos riscos e controles do próprio processo."],
+ ["Segunda linha","Funções de gerenciamento de riscos e de conformidade que apoiam, monitoram e questionam a primeira linha, sem executar no lugar dela."],
+ ["Terceira linha","Auditoria interna: avaliação independente, autônoma e imparcial de controles internos, gerenciamento de riscos e governança, subordinada ao conselho (Resolução CMN 4.879/2020)."],
+ ["Segurança cibernética","Proteção de dados e sistemas para assegurar confidencialidade, integridade e disponibilidade, com política aprovada pelo conselho (Resolução CMN 4.893/2021)."],
+ ["Incidente cibernético","Evento que compromete ou pode comprometer dados e sistemas, como ataque, vazamento ou parada; incidente relevante exige continuidade e comunicação tempestiva ao Banco Central em situação de crise."],
+ ["Plano de ação e de resposta a incidentes","Plano com ações, rotinas, procedimentos e área responsável pelo registro e controle dos incidentes cibernéticos (Resolução CMN 4.893/2021)."],
+ ["Computação em nuvem","Disponibilidade, sob demanda e de maneira virtual, de serviços de processamento e armazenamento de dados contratados de prestador, sem terceirizar a responsabilidade da instituição."],
+ ["Teste de intrusão","Teste que simula o ataque para encontrar vulnerabilidades; no mínimo anual e independente desde a atualização da Resolução CMN 5.274/2025."]
 ];
 function renderGlossario(q){
   var lista = GLOSSARIO.slice().sort(function(a,b){ return a[0].localeCompare(b[0],"pt-BR"); })
@@ -1318,13 +1446,33 @@ var QUIZ = {
   {p:"Pessoa exposta politicamente (PEP) exige…", o:["Atenção reforçada em PLD/FT","Isenção de cadastro","Aprovação automática"], c:0, e:"Maior risco, atenção reforçada — inclusive com PEP e seus relacionados."},
   {p:"Valores fracionados, movimentação incompatível com a capacidade e pressa incomum são…", o:["Prova de crime","Sinais de alerta: analisar e registrar, sem condenar de imediato","Motivo para avisar o cliente"], c:1, e:"Alerta não é condenação: é analisado e registrado em dossiê."},
   {p:"Os registros de PLD/FT ficam guardados por…", o:["Um ano","Cinco anos","Dez anos, com avaliação anual de efetividade"], c:2, e:"Registro guardado e efetividade avaliada todo ano fecham o ciclo de prevenção."}
+ ] ,
+ "Governança e três linhas":[
+  {p:"No modelo das três linhas do IIA, a primeira linha é…", o:["A auditoria interna","As áreas de negócio e de suporte que executam e são donas dos riscos e controles do próprio processo","O conselho de administração"], c:1, e:"Quem executa é dono do risco: controle começa em quem faz."},
+  {p:"As três linhas são…", o:["Um artigo da Resolução CMN 4.557/2017","Um modelo de referência do IIA, atualizado em 2020","Uma exigência do Coaf"], c:1, e:"É modelo do Instituto dos Auditores Internos; as obrigações estão nas resoluções do CMN e do BCB."},
+  {p:"A segunda linha, formada por riscos e compliance, deve…", o:["Executar no lugar da área de negócio","Aprovar o crédito no lugar do gerente","Apoiar, monitorar e questionar a primeira linha, sem tomar o lugar dela"], c:2, e:"Segunda linha que executa perde a função de questionar; sem independência, vira carimbo."},
+  {p:"A terceira linha é a auditoria interna, que…", o:["Avalia governança, riscos e controles com independência, subordinada ao conselho","Libera os pagamentos da agência","Define as metas comerciais"], c:0, e:"Avaliação independente, autônoma e imparcial, na Resolução CMN 4.879/2020."},
+  {p:"Quem fixa os níveis de apetite por riscos na RAS e aprova políticas e limites?", o:["Cada gerente, na sua área","O conselho de administração — sem conselho, a diretoria","O cliente, ao contratar"], c:1, e:"Conselho decide e supervisiona; diretoria conduz dentro das políticas aprovadas."},
+  {p:"O diretor de riscos (CRO) pode se reportar diretamente…", o:["Só à área comercial","Ao comitê de riscos, ao principal executivo e ao conselho","Apenas ao cliente auditado"], c:1, e:"Reporte independente protege quem questiona o risco de quem assume o risco."},
+  {p:"A unidade de conformidade (compliance) deve ser…", o:["Parte da auditoria interna","Integralmente segregada da auditoria interna","Subordinada à área de negócio"], c:1, e:"Compliance orienta, testa e previne; auditoria avalia. Funções coordenadas, sem mistura."},
+  {p:"Separação entre as linhas significa…", o:["Cada linha trabalhando isolada, sem trocar informação","Segregação para proteger a independência, com coordenação e comunicação para evitar silo e ponto cego","Ninguém prestando contas"], c:1, e:"Separado, mas coordenado: é assim que o modelo funciona."}
+ ],
+ "Segurança cibernética":[
+  {p:"A política de segurança cibernética da CMN 4.893/2021 busca assegurar…", o:["Confidencialidade, integridade e disponibilidade dos dados e sistemas","Apenas a velocidade dos sistemas","Apenas o sigilo bancário"], c:0, e:"São os três pilares: só quem deve acessa, sem alteração indevida e funcionando quando precisa."},
+  {p:"Quem aprova a política de segurança cibernética e o plano de resposta?", o:["Cada funcionário","O conselho de administração — sem conselho, a diretoria —, com revisão no mínimo anual e diretor responsável","O prestador de nuvem"], c:1, e:"Política e plano aprovados no topo, documentados e revisados no mínimo anualmente."},
+  {p:"Qual destes está entre os controles mínimos?", o:["Compartilhar senha da equipe","Autenticação, criptografia, anti-intrusão, antimalware, controle de acesso, segmentação de rede e cópias de segurança","Desligar o backup"], c:1, e:"A lista mínima inclui ainda prevenção de vazamento, testes de vulnerabilidade e rastreabilidade."},
+  {p:"O relatório anual sobre a implementação do plano de resposta tem data-base de 31 de dezembro e vai ao conselho até…", o:["31 de janeiro","31 de março","31 de dezembro do ano seguinte"], c:1, e:"Relatório anual apresentado ao conselho até 31 de março."},
+  {p:"Ao contratar serviço relevante de nuvem, a instituição…", o:["Transfere toda a responsabilidade ao prestador","Verifica antes a capacidade do prestador e comunica a contratação ao Banco Central em até dez dias","Não precisa comunicar nada"], c:1, e:"Contratar nuvem não terceiriza a responsabilidade pela segurança e confidencialidade."},
+  {p:"Desde a atualização da CMN 5.274/2025, o teste de intrusão é…", o:["Opcional","No mínimo anual, com independência, resultados documentados e plano de correção","Feito só depois de um ataque"], c:1, e:"Testar como o atacante, todo ano, e corrigir as vulnerabilidades encontradas."},
+  {p:"Incidente cibernético relevante em situação de crise deve ser…", o:["Escondido até resolver","Comunicado tempestivamente ao Banco Central, com as providências tomadas, dentro da gestão de continuidade","Avisado só aos clientes"], c:1, e:"Continuidade de negócios, prazo de reinício e comunicação tempestiva fazem parte da resposta."},
+  {p:"E-mail estranho pedindo para trocar a conta de um fornecedor. O esperado é…", o:["Clicar e pagar rápido","Não clicar, conferir por outro canal e avisar a área responsável","Encaminhar para toda a equipe"], c:1, e:"O elo mais atacado é a pessoa: pressa e link desconhecido são o caminho do golpe."}
  ]
 };
 var quizTema = "Tipos de risco", quizIdx = 0, quizAcertos = 0, quizRespondida = false;
 var quizTemasEl = document.getElementById("quiz-temas");
 quizTemasEl.innerHTML = Object.keys(QUIZ).map(function(t){
   return '<button aria-pressed="'+(t===quizTema)+'" data-tema="'+esc(t)+'">'+esc(t)+' · 8</button>';
-}).join("") + '<button class="prova-final-btn" aria-pressed="false" id="prova-final-iniciar">Prova final mista · 16</button>';
+}).join("") + '<button class="prova-final-btn" aria-pressed="false" id="prova-final-iniciar">Prova final mista · 20</button>';
 quizTemasEl.querySelectorAll("[data-tema]").forEach(function(b){
   b.addEventListener("click", function(){ iniciarQuiz(b.getAttribute("data-tema")); });
 });
@@ -1489,11 +1637,13 @@ var TRILHA = [
  {id:"controles", titulo:"2. Controles internos", desc:"As cinco frentes da CMN 4.968/2021.", pagina:"controles"},
  {id:"compliance", titulo:"3. Compliance", desc:"Política de conformidade, testes de aderência e relatório anual.", pagina:"compliance", alvo:"tema-4-0"},
  {id:"auditoria", titulo:"4. Auditoria interna", desc:"Avaliação independente de controles, riscos e governança.", pagina:"auditoria", alvo:"tema-5-0"},
- {id:"gir", titulo:"5. GIR — gerenciamento integrado de riscos", desc:"Todos os riscos em conjunto: integração, capital, estresse e governança.", pagina:"gir", alvo:"tema-3-0"},
- {id:"ras", titulo:"6. RAS — apetite a riscos", desc:"Capacidade, apetite, tolerância, limites e exceções.", pagina:"ras", alvo:"tema-1-0"},
- {id:"prsac", titulo:"7. PRSAC", desc:"Responsabilidade social, ambiental e climática orientando o negócio.", pagina:"prsac", alvo:"tema-0-0"},
- {id:"pldft", titulo:"8. PLD/FT", desc:"Fases da lavagem, conheça seu cliente, sinais de alerta e Coaf.", pagina:"pldft", alvo:"tema-2-0"},
- {id:"quiz", titulo:"9. Quiz e prova final", desc:"Oito perguntas por tema e prova final mista com os oito temas.", pagina:"quiz"}
+ {id:"governanca", titulo:"5. Governança e três linhas", desc:"Conselho, gestão em duas linhas e auditoria interna avaliando com independência.", pagina:"governanca", alvo:"tema-6-0"},
+ {id:"gir", titulo:"6. GIR — gerenciamento integrado de riscos", desc:"Todos os riscos em conjunto: integração, capital, estresse e governança.", pagina:"gir", alvo:"tema-3-0"},
+ {id:"ras", titulo:"7. RAS — apetite a riscos", desc:"Capacidade, apetite, tolerância, limites e exceções.", pagina:"ras", alvo:"tema-1-0"},
+ {id:"prsac", titulo:"8. PRSAC", desc:"Responsabilidade social, ambiental e climática orientando o negócio.", pagina:"prsac", alvo:"tema-0-0"},
+ {id:"pldft", titulo:"9. PLD/FT", desc:"Fases da lavagem, conheça seu cliente, sinais de alerta e Coaf.", pagina:"pldft", alvo:"tema-2-0"},
+ {id:"cibernetica", titulo:"10. Segurança cibernética", desc:"Política, controles mínimos, plano de resposta, nuvem e teste de intrusão.", pagina:"cibernetica", alvo:"tema-7-0"},
+ {id:"quiz", titulo:"11. Quiz e prova final", desc:"Oito perguntas por tema e prova final mista com os dez temas.", pagina:"quiz"}
 ];
 var trilhaFeitos = {};
 try { trilhaFeitos = JSON.parse(localStorage.getItem("gecor-trilha-v1") || "{}") || {}; } catch(e) { trilhaFeitos = {}; }
@@ -1826,7 +1976,9 @@ TEMAS.forEach(function(t, ti){ t.cards.forEach(function(c, ci){
  ["GIR — Gerenciamento Integrado de Riscos","video-card-gir","gir gerenciamento integrado riscos capital estresse governanca cro 4557","Integração, estrutura de capital, apetite e limites, testes de estresse e governança."],
  ["PRSAC","video-card-prsac","prsac responsabilidade social ambiental climatica 4945","Princípios e diretrizes sociais, ambientais e climáticos."],
  ["RAS — apetite a riscos","video-card-ras","ras apetite tolerancia capacidade limites 4557","Capacidade, apetite e tolerância, limites, governança e monitoramento."],
- ["PLD/FT","video-card-pldft","pld ft lavagem dinheiro coaf conheca cliente beneficiario final","Fases da lavagem, conheça seu cliente, sinais de alerta e comunicação ao Coaf."]
+ ["PLD/FT","video-card-pldft","pld ft lavagem dinheiro coaf conheca cliente beneficiario final","Fases da lavagem, conheça seu cliente, sinais de alerta e comunicação ao Coaf."],
+ ["Governança e três linhas","video-card-governanca","governanca tres linhas iia conselho primeira segunda terceira linha cro comite riscos 4557","Conselho supervisiona, gestão executa em duas linhas e auditoria interna avalia com independência."],
+ ["Segurança cibernética","video-card-cibernetica","seguranca cibernetica politica controles nuvem incidente teste intrusao pentest backup criptografia 4893 5274","Política aprovada, controles mínimos, plano de resposta, nuvem com regra e teste de intrusão anual."]
 ].forEach(function(v){ INDICE.push({grupo:"Vídeo", tipo:"Vídeo", titulo:v[0], resumo:v[3], pagina:"videos", alvo:v[1], texto:v[0]+" "+v[2]}); });
 SLIDES.forEach(function(s, i){
   INDICE.push({grupo:"Slide", tipo:"Slide "+(i+1), titulo:s.t, resumo:s.p || (s.ul || []).join(" · "), pagina:"slides", slide:i,

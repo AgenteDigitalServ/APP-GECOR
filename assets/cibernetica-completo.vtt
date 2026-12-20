@@ -1,0 +1,278 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.960
+Segurança cibernética protege dados e sistemas
+
+2
+00:00:02.960 --> 00:00:05.427
+contra ataque, vazamento e parada.
+
+3
+00:00:05.427 --> 00:00:08.387
+A Resolução quatro mil oitocentos e
+
+4
+00:00:08.387 --> 00:00:11.347
+noventa e três manda manter política
+
+5
+00:00:11.347 --> 00:00:14.307
+própria e regra clara para contratar
+
+6
+00:00:14.307 --> 00:00:14.800
+nuvem.
+
+7
+00:00:15.300 --> 00:00:17.129
+São três pilares:
+
+8
+00:00:17.129 --> 00:00:20.177
+confidencialidade, só quem deve acessa;
+
+9
+00:00:20.177 --> 00:00:23.226
+integridade, dado sem alteração indevida;
+
+10
+00:00:23.226 --> 00:00:26.274
+disponibilidade, sistema funcionando quando precisa.
+
+11
+00:00:26.274 --> 00:00:29.932
+A política é compatível com porte,
+
+12
+00:00:29.932 --> 00:00:32.980
+risco e sensibilidade dos dados.
+
+13
+00:00:33.480 --> 00:00:35.912
+A política define objetivos,
+
+14
+00:00:35.912 --> 00:00:39.560
+procedimentos e controles, registro e análise
+
+15
+00:00:39.560 --> 00:00:42.600
+de incidentes, classificação dos dados,
+
+16
+00:00:42.600 --> 00:00:46.248
+capacitação de pessoal e compartilhamento de
+
+17
+00:00:46.248 --> 00:00:48.680
+informações sobre incidentes relevantes.
+
+18
+00:00:49.180 --> 00:00:50.393
+No mínimo:
+
+19
+00:00:50.393 --> 00:00:54.033
+autenticação, criptografia, prevenção e detecção de
+
+20
+00:00:54.033 --> 00:00:56.460
+intrusão e de vazamento,
+
+21
+00:00:56.460 --> 00:01:00.100
+testes de vulnerabilidade, proteção contra software
+
+22
+00:01:00.100 --> 00:01:03.133
+malicioso, rastreabilidade, controle de acesso,
+
+23
+00:01:03.133 --> 00:01:06.773
+segmentação de rede e cópias de
+
+24
+00:01:06.773 --> 00:01:07.380
+segurança.
+
+25
+00:01:07.880 --> 00:01:10.138
+Tecnologia sozinha não basta:
+
+26
+00:01:10.138 --> 00:01:13.526
+política divulgada a funcionários e prestadores,
+
+27
+00:01:13.526 --> 00:01:16.914
+capacitação periódica e orientação a clientes
+
+28
+00:01:16.914 --> 00:01:18.043
+sobre precauções.
+
+29
+00:01:18.043 --> 00:01:21.431
+Ao público, resumo das linhas gerais
+
+30
+00:01:21.431 --> 00:01:22.560
+da política.
+
+31
+00:01:23.060 --> 00:01:25.669
+Incidente não é questão de se,
+
+32
+00:01:25.669 --> 00:01:26.974
+é de quando:
+
+33
+00:01:26.974 --> 00:01:29.148
+plano de ação e resposta,
+
+34
+00:01:29.148 --> 00:01:31.757
+com rotinas, controles, tecnologias e área
+
+35
+00:01:31.757 --> 00:01:33.061
+responsável pelo registro.
+
+36
+00:01:33.061 --> 00:01:35.670
+Um diretor responde pela política e
+
+37
+00:01:35.670 --> 00:01:36.540
+pelo plano.
+
+38
+00:01:37.040 --> 00:01:39.858
+Todo ano, relatório com data-base de
+
+39
+00:01:39.858 --> 00:01:42.206
+trinta e um de dezembro,
+
+40
+00:01:42.206 --> 00:01:45.025
+apresentado ao conselho até trinta e
+
+41
+00:01:45.025 --> 00:01:46.434
+um de março.
+
+42
+00:01:46.434 --> 00:01:49.252
+Política e plano aprovados pelo conselho
+
+43
+00:01:49.252 --> 00:01:51.130
+e revisados, no mínimo,
+
+44
+00:01:51.130 --> 00:01:51.600
+anualmente.
+
+45
+00:01:52.100 --> 00:01:55.160
+Contratar nuvem não terceiriza a responsabilidade:
+
+46
+00:01:55.160 --> 00:01:58.220
+verificar antes a capacidade do prestador,
+
+47
+00:01:58.220 --> 00:02:01.280
+segregar dados, controlar acesso e comunicar
+
+48
+00:02:01.280 --> 00:02:04.340
+o serviço relevante ao Banco Central
+
+49
+00:02:04.340 --> 00:02:06.380
+em até dez dias.
+
+50
+00:02:06.880 --> 00:02:09.956
+Incidente relevante entra no plano de
+
+51
+00:02:09.956 --> 00:02:10.468
+continuidade:
+
+52
+00:02:10.468 --> 00:02:13.544
+tratar o efeito, cumprir prazo de
+
+53
+00:02:13.544 --> 00:02:16.619
+reinício e comunicar tempestivamente o Banco
+
+54
+00:02:16.619 --> 00:02:18.670
+Central quando configurar crise,
+
+55
+00:02:18.670 --> 00:02:20.720
+com as providências tomadas.
+
+56
+00:02:21.220 --> 00:02:23.733
+Desde a atualização de dois mil
+
+57
+00:02:23.733 --> 00:02:25.408
+e vinte e cinco,
+
+58
+00:02:25.408 --> 00:02:27.921
+teste de intrusão no mínimo anual,
+
+59
+00:02:27.921 --> 00:02:30.434
+com independência, resultados documentados e plano
+
+60
+00:02:30.434 --> 00:02:31.691
+para corrigir vulnerabilidades.
+
+61
+00:02:31.691 --> 00:02:34.204
+Documentos à disposição do Banco Central
+
+62
+00:02:34.204 --> 00:02:35.460
+por cinco anos.
+
+63
+00:02:35.960 --> 00:02:36.467
+Resumindo:
+
+64
+00:02:36.467 --> 00:02:38.493
+política aprovada, controles mínimos,
+
+65
+00:02:38.493 --> 00:02:40.520
+cultura, plano de resposta,
+
+66
+00:02:40.520 --> 00:02:43.560
+nuvem com regra e teste anual.
+
+67
+00:02:43.560 --> 00:02:46.600
+Senha forte, segundo fator e desconfiar
+
+68
+00:02:46.600 --> 00:02:48.120
+de link estranho:
+
+69
+00:02:48.120 --> 00:02:49.640
+sua parte conta.
+
