@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, glossário, trilha de aprendizagem e normas oficiais.">
+<meta name="description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, glossário, trilha de aprendizagem e normas oficiais.">
 <meta name="theme-color" content="#11322B">
 <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="APP GECOR — Controle Interno e Gestão de Riscos">
-<meta property="og:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, glossário, trilha de aprendizagem e normas oficiais.">
+<meta property="og:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, glossário, trilha de aprendizagem e normas oficiais.">
 <meta property="og:image" content="assets/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="APP GECOR — Controle Interno e Gestão de Riscos">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="APP GECOR — Controle Interno e Gestão de Riscos">
-<meta name="twitter:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, glossário, trilha de aprendizagem e normas oficiais.">
+<meta name="twitter:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, glossário, trilha de aprendizagem e normas oficiais.">
 <meta name="twitter:image" content="assets/og-image.png">
 <title>Controle Interno e Gestão de Riscos</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -270,6 +270,8 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <button role="tab" data-page="inicio" aria-selected="true">Início</button>
     <button role="tab" data-page="riscos" aria-selected="false">Tipos de risco</button>
     <button role="tab" data-page="controles" aria-selected="false">Controles internos</button>
+    <button role="tab" data-page="compliance" aria-selected="false">Compliance</button>
+    <button role="tab" data-page="auditoria" aria-selected="false">Auditoria interna</button>
     <button role="tab" data-page="gir" aria-selected="false">GIR</button>
     <button role="tab" data-page="prsac" aria-selected="false">PRSAC</button>
     <button role="tab" data-page="ras" aria-selected="false">RAS</button>
@@ -293,6 +295,8 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <div class="normas">
       <span>Resolução CMN 4.557/2017 · GIR e RAS</span>
       <span>Resolução CMN 4.968/2021 · Controles internos</span>
+      <span>Resolução CMN 4.595/2017 · Compliance</span>
+      <span>Resolução CMN 4.879/2020 · Auditoria interna</span>
       <span>Resolução CMN 4.945/2021 · PRSAC</span>
       <span>Circular BCB 3.978/2020 · PLD/FT</span>
     </div>
@@ -315,6 +319,16 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
       <h3>Controles internos</h3>
       <p>Cultura de controle, avaliação de riscos, segregação de funções, comunicação e monitoramento.</p>
     </button>
+    <button data-go="compliance">
+      <span class="ico"><svg viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9.5 4.5a2.5 2.5 0 0 1 5 0"/><path d="m9.5 14 2 2 3.5-4"/></svg></span>
+      <h3>Compliance</h3>
+      <p>Política de conformidade, risco de conformidade, testes de aderência e relatório anual.</p>
+    </button>
+    <button data-go="auditoria">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      <h3>Auditoria interna</h3>
+      <p>Avaliação independente de controles, riscos e governança, com plano baseado em risco.</p>
+    </button>
     <button data-go="gir">
       <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="3.8" r="1.9"/><circle cx="4.4" cy="17.4" r="1.9"/><circle cx="19.6" cy="17.4" r="1.9"/><path d="M12 9V5.8M9.6 13.9l-3.6 2.1M14.4 13.9l3.6 2.1"/></svg></span>
       <h3>GIR</h3>
@@ -323,12 +337,12 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <button data-go="videos">
       <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9.5 5 2.5-5 2.5z"/></svg></span>
       <h3>Vídeos</h3>
-      <p>Tipos de risco, controles internos, GIR, PRSAC, RAS e PLD/FT.</p>
+      <p>Tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT.</p>
     </button>
     <button data-go="slides">
       <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v3M8 21h8"/></svg></span>
       <h3>Slides</h3>
-      <p>Gestão de riscos, GIR, controles internos, PRSAC, RAS e PLD/FT.</p>
+      <p>Gestão de riscos, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT.</p>
     </button>
     <button data-go="prsac">
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 19C5 11 10 5.5 19 4c.5 9-4.5 14.5-12 15"/><path d="M5 19c2.5-5 6-8.5 10-10.5"/></svg></span>
@@ -348,7 +362,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <button data-go="quiz">
       <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v2M12 17.2v.3"/></svg></span>
       <h3>Quiz</h3>
-      <p>Riscos, controles internos, GIR, PRSAC, RAS e PLD/FT.</p>
+      <p>Riscos, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT.</p>
     </button>
     <button data-go="glossario">
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h13a1 1 0 0 1 1 1v15H6a1 1 0 0 1-1-1V4z"/><path d="M5 16a1 1 0 0 1 1-1h13"/></svg></span>
@@ -358,12 +372,12 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <button data-go="trilha">
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 20V6a2 2 0 0 1 2-2h11l-3 4 3 4H7"/></svg></span>
       <h3>Trilha de aprendizagem</h3>
-      <p>Tipos de risco, controles internos, GIR, RAS, PRSAC, PLD/FT e quiz.</p>
+      <p>Tipos de risco, controles internos, compliance, auditoria interna, GIR, RAS, PRSAC, PLD/FT e quiz.</p>
     </button>
     <button data-go="atualizacoes">
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v4h-4"/></svg></span>
       <h3>Atualizações</h3>
-      <p>Resoluções CMN 4.557/2017 e 4.968/2021, PRSAC, RAS e PLD/FT.</p>
+      <p>Resoluções CMN 4.557/2017, 4.595/2017, 4.879/2020 e 4.968/2021, PRSAC, RAS e PLD/FT.</p>
     </button>
   </div>
 
@@ -404,6 +418,26 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <h3>No seu dia a dia, controle interno é…</h3>
     <p>Conferir antes de assinar · não compartilhar senha nem acesso · registrar o que foi feito e por quem · separar quem pede, quem aprova e quem paga · reportar erro e desvio sem medo · guardar documentos de forma organizada e rastreável. Se algo parece “jeitinho”, provavelmente é um controle sendo furado.</p>
   </div>
+</section>
+
+<!-- COMPLIANCE -->
+<section class="page" id="compliance">
+  <div class="sec-head">
+    <span class="ref">Resolução CMN 4.595/2017</span>
+    <h2>Compliance — política de conformidade</h2>
+    <p>Fazer do jeito certo, seguindo lei, regulamentação e códigos de ética e conduta, com política aprovada pelo conselho, função independente, testes de aderência e relatório anual.</p>
+  </div>
+  <div class="grid" id="grid-compliance"></div>
+</section>
+
+<!-- AUDITORIA INTERNA -->
+<section class="page" id="auditoria">
+  <div class="sec-head">
+    <span class="ref">Resolução CMN 4.879/2020</span>
+    <h2>Auditoria interna</h2>
+    <p>Avaliação independente, autônoma e imparcial da qualidade e da efetividade dos controles internos, do gerenciamento de riscos e da governança.</p>
+  </div>
+  <div class="grid" id="grid-auditoria"></div>
 </section>
 
 <!-- GIR -->
@@ -454,6 +488,32 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
         <button type="button" data-transcricao="video-controles">Transcrição</button>
         <a data-baixar="video-controles" href="assets/controles-completo.mp4" download>Baixar vídeo</a>
         <button type="button" data-compartilhar="video-controles">Compartilhar</button>
+      </div>
+    </article>
+    <article class="video-card" id="video-card-compliance">
+      <span class="tag">CMN 4.595/2017</span>
+      <h3>Compliance</h3>
+      <p>Política de conformidade aprovada pelo conselho, função independente e segregada da auditoria, testes de aderência, capacitação e relatório anual.</p>
+      <video id="video-compliance" controls preload="none" poster="assets/compliance-completo.jpg" playsinline src="assets/compliance-completo.mp4" data-base="assets/compliance-completo" data-titulo="Compliance">
+        <track kind="subtitles" srclang="pt-BR" label="Português" src="assets/compliance-completo.vtt">
+      </video>
+      <div class="video-acoes">
+        <button type="button" data-transcricao="video-compliance">Transcrição</button>
+        <a data-baixar="video-compliance" href="assets/compliance-completo.mp4" download>Baixar vídeo</a>
+        <button type="button" data-compartilhar="video-compliance">Compartilhar</button>
+      </div>
+    </article>
+    <article class="video-card" id="video-card-auditoria">
+      <span class="tag">CMN 4.879/2020</span>
+      <h3>Auditoria interna</h3>
+      <p>Avaliação independente de controles, riscos e governança: unidade subordinada ao conselho, escopo completo, plano anual por risco e acompanhamento das recomendações.</p>
+      <video id="video-auditoria" controls preload="none" poster="assets/auditoria-interna-completo.jpg" playsinline src="assets/auditoria-interna-completo.mp4" data-base="assets/auditoria-interna-completo" data-titulo="Auditoria interna">
+        <track kind="subtitles" srclang="pt-BR" label="Português" src="assets/auditoria-interna-completo.vtt">
+      </video>
+      <div class="video-acoes">
+        <button type="button" data-transcricao="video-auditoria">Transcrição</button>
+        <a data-baixar="video-auditoria" href="assets/auditoria-interna-completo.mp4" download>Baixar vídeo</a>
+        <button type="button" data-compartilhar="video-auditoria">Compartilhar</button>
       </div>
     </article>
     <article class="video-card" id="video-card-gir">
@@ -514,7 +574,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
 <!-- SLIDES -->
 <section class="page" id="slides">
   <div class="sec-head">
-    <h2>Riscos, GIR, controles, PRSAC, RAS e PLD/FT</h2>
+    <h2>Riscos, controles, compliance, auditoria, GIR, PRSAC, RAS e PLD/FT</h2>
   </div>
   <div class="deck" id="deck" aria-live="polite"></div>
   <div class="progress" aria-hidden="true"><span id="slide-progress"></span></div>
@@ -594,7 +654,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
   <div class="sec-head">
     <span class="ref">Normas de cada tema</span>
     <h2>Atualizações</h2>
-    <p>Resoluções e demais normas de tipos de risco, GIR, RAS, controles internos, PRSAC e PLD/FT, com o texto oficial de cada uma.</p>
+    <p>Resoluções e demais normas de tipos de risco, GIR, RAS, controles internos, compliance, auditoria interna, PRSAC e PLD/FT, com o texto oficial de cada uma.</p>
   </div>
   <div class="norma-grupo"><h3>Tipos de risco, GIR e RAS</h3></div>
   <div class="timeline">
@@ -625,12 +685,18 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
       <p>Sistemas de controles internos: cultura de controle, avaliação de riscos, atividades de controle e segregação de funções, informação e comunicação, monitoramento, relatório anual e diretor responsável.</p>
       <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="4968" data-titulo="Resolução CMN nº 4.968, de 25/11/2021" data-fonte="Diário Oficial da União · in.gov.br · 29/11/2021, Seção 1, p. 400–401" data-pdf="assets/norma-4968.pdf" data-txt="assets/norma-4968.txt">Texto oficial</button><a class="fonte-externa" href="https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=4968" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Diário Oficial da União · in.gov.br</span></div>
     </article>
+  </div>
+  <div class="norma-grupo"><h3>Compliance</h3></div>
+  <div class="timeline">
     <article class="update">
       <span class="quando">Conformidade · 2017</span>
       <h3>Resolução CMN nº 4.595, de 28/08/2017</h3>
       <p>Política de conformidade (compliance) e gerenciamento do risco de conformidade.</p>
       <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="4595" data-titulo="Resolução CMN nº 4.595, de 28/08/2017" data-fonte="Banco Central do Brasil · normativos.bcb.gov.br · texto consolidado" data-pdf="assets/norma-4595.pdf" data-txt="assets/norma-4595.txt">Texto oficial</button><a class="fonte-externa" href="https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50427/Res_4595_v3_P.pdf" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Banco Central do Brasil · normativos.bcb.gov.br</span></div>
     </article>
+  </div>
+  <div class="norma-grupo"><h3>Auditoria interna</h3></div>
+  <div class="timeline">
     <article class="update">
       <span class="quando">Auditoria interna · 2020</span>
       <h3>Resolução CMN nº 4.879, de 23/12/2020</h3>
@@ -723,7 +789,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
   </div>
 </div>
 <footer>
-  Gerenciamento integrado de riscos (GIR) e RAS (Resolução CMN 4.557/2017) · Controles internos (Resolução CMN 4.968/2021) · PRSAC (Resolução CMN 4.945/2021) · PLD/FT (Lei 9.613/1998 e Circular BCB 3.978/2020).
+  Gerenciamento integrado de riscos (GIR) e RAS (Resolução CMN 4.557/2017) · Controles internos (Resolução CMN 4.968/2021) · Compliance (Resolução CMN 4.595/2017) · Auditoria interna (Resolução CMN 4.879/2020) · PRSAC (Resolução CMN 4.945/2021) · PLD/FT (Lei 9.613/1998 e Circular BCB 3.978/2020).
 </footer>
 </div>
 
@@ -797,6 +863,10 @@ var SLIDES = [
  {k:"CMN 4.968/2021 · art. 5º", t:"As cinco frentes do controle interno", ul:["1. Cultura de controle","2. Identificação e avaliação de riscos","3. Atividades de controle e segregação de funções","4. Informação e comunicação","5. Monitoramento"]},
  {k:"No dia a dia", t:"Controle interno é o que você já faz — bem feito", ul:["Conferir antes de assinar e registrar o que foi feito","Não compartilhar senha nem acesso","Separar quem pede, quem aprova e quem paga","Reportar erro e desvio sem medo"]},
  {k:"Sinais de alerta", t:"Quando parar e perguntar", ul:["Pedido para “pular uma etapa” ou assinar sem ler","Pressa incomum e pressão para não registrar","Documento incompleto ou garantia vencida","Operação sem justificativa econômica clara"]},
+ {k:"CMN 4.595/2017 · Compliance", t:"Compliance: fazer do jeito certo", ul:["Política de conformidade aprovada pelo conselho de administração","Risco de conformidade gerenciado junto com os demais riscos","Função independente, integralmente segregada da auditoria interna","Objetivo, escopo e responsabilidades claras, sem conflito com os negócios"]},
+ {k:"Compliance na prática", t:"Prevenir, orientar, testar", ul:["Testar a aderência à lei, à regulamentação e aos códigos de conduta","Informar e capacitar empregados e terceirizados relevantes","Relatório no mínimo anual, relatado ao conselho","Falha de conformidade identificada: medida corretiva, sem demora"]},
+ {k:"CMN 4.879/2020 · Auditoria interna", t:"Auditoria interna: olhar independente", ul:["Avalia controles internos, gerenciamento de riscos e governança","Unidade específica subordinada ao conselho de administração","Quem audita não executa: vedações e livre acesso às informações","Chefe aprovado pelo conselho e comunicado ao Banco Central"]},
+ {k:"Auditoria na prática", t:"Avaliar para melhorar", ul:["Escopo completo, inclusive funções terceirizadas e estruturas de riscos e capital","Plano anual baseado em risco e papéis de trabalho com provas","Relatórios de acompanhamento das providências e relatório anual","Não substitui compliance nem controles: avalia e recomenda"]},
  {k:"CMN 4.945/2021 · PRSAC", t:"PRSAC: responsabilidade que orienta o negócio", ul:["Princípios e diretrizes sociais, ambientais e climáticos","Ações implementadas, monitoradas e avaliadas","Diretor responsável, aprovação do conselho e divulgação no site","Revisão no mínimo a cada três anos"]},
  {k:"PRSAC na prática", t:"Crédito que desenvolve sem deixar impacto de lado", p:"Ao financiar o pequeno negócio, a agricultura familiar ou a energia renovável, a agência avalia também os impactos sobre pessoas, meio ambiente e clima — antes de liberar o crédito."},
  {k:"CMN 4.557/2017 · RAS", t:"RAS: quanto risco a instituição aceita correr", ul:["Capacidade: o máximo suportável sem pôr a instituição em perigo","Apetite: o nível escolhido para cumprir a missão","Tolerância: a margem de variação aceita em torno do apetite","Níveis definidos por tipo de risco, quantitativos ou qualitativos"]},
@@ -850,7 +920,7 @@ document.querySelectorAll("[data-go]").forEach(function(b){
 });
 var inicial = location.hash.replace("#","");
 if (inicial === "temas") goTo("prsac");
-else if (["riscos","controles","gir","prsac","ras","pldft","videos","slides","quiz","glossario","trilha","atualizacoes"].indexOf(inicial) !== -1) goTo(inicial);
+else if (["riscos","controles","compliance","auditoria","gir","prsac","ras","pldft","videos","slides","quiz","glossario","trilha","atualizacoes"].indexOf(inicial) !== -1) goTo(inicial);
 
 /* Vídeos: alternar versão */
 document.querySelectorAll(".versoes button").forEach(function(b){
@@ -962,6 +1032,40 @@ var TEMAS = [
   {nome:"Cultura de riscos e o seu papel", oque:"O apetite documentado na RAS, sua conexão com as decisões rotineiras, os procedimentos de reporte de não observância e as políticas, estratégias, processos e limites devem ser disseminados a todo o pessoal, em seus diversos níveis, inclusive prestadores de serviços terceirizados relevantes, por processo estruturado de comunicação. Papéis e responsabilidades de gerenciamento de riscos ficam documentados para cada nível, e as áreas que assumem riscos devem ter profissionais tecnicamente qualificados em quantidade suficiente.",
    ex:"Você percebe que um setor está perto do limite de concentração, ou que um documento não combina com a operação: reporta antes da liberação, pelo canal previsto.",
    alerta:"Saber do limite e não reportar a exceção, ou deixar a meta falar mais alto que o apetite aprovado, enfraquece toda a estrutura."}
+ ]},
+ {id:"compliance", tema:"Compliance", ref:"Resolução CMN 4.595/2017", intro:"Fazer do jeito certo, seguindo lei, regulamentação e códigos de ética e conduta, com política aprovada pelo conselho, função independente, testes de aderência e relatório anual.", cards:[
+  {nome:"O que é compliance", oque:"Compliance é conformidade: fazer do jeito certo, seguindo lei, regulamentação e códigos de ética e conduta. A Resolução CMN 4.595/2017 manda as instituições autorizadas pelo Banco Central manterem uma política de conformidade. Descumprir norma também é risco — multa, sanção, prejuízo e dano à reputação — e o risco de conformidade é gerenciado de forma integrada com os demais riscos da instituição, em linha com o gerenciamento integrado de riscos.",
+   ex:"Num financiamento, enquadramento na linha, documentação completa, garantia válida, limite respeitado e destino do recurso conferido: desenvolver a região dentro da regra.",
+   alerta:"Achar que compliance é só “não ser multado”: conformidade alcança também ética, conduta e as regras internas da instituição."},
+  {nome:"A política de conformidade", oque:"A política é aprovada pelo conselho de administração — sem conselho, assume a diretoria — e compatível com natureza, porte, complexidade, estrutura, perfil de risco e modelo de negócio da instituição. Ela define objetivo, escopo e responsabilidades claras, sem conflito com os negócios, e prevê pessoal treinado, recursos, independência, livre acesso às informações e canais de relato ao conselho.",
+   ex:"Quem aprova o crédito não é quem define nem quem testa a regra de conformidade da operação: responsabilidade clara e sem conflito.",
+   alerta:"Política copiada de outra instituição, sem relação com o porte e o perfil de risco, não protege: ela precisa caber na realidade da agência."},
+  {nome:"Independência e segregação da auditoria interna", oque:"A unidade de conformidade, quando constituída, é integralmente segregada da auditoria interna. São funções diferentes que se coordenam: compliance orienta, testa e previne; a auditoria interna avalia com independência se controles, riscos e governança funcionam.",
+   ex:"Compliance orienta a área de crédito sobre a regra e testa a aderência das operações; a auditoria interna, separada, avalia depois se o processo e os controles funcionaram.",
+   alerta:"Misturar as duas funções enfraquece as duas: quem orienta e previne não pode ser o mesmo que avalia o próprio trabalho."},
+  {nome:"Testar aderência, capacitar e relatar", oque:"Quem atua em compliance testa a aderência à lei, à regulamentação, às recomendações de supervisão e aos códigos de conduta, e mantém conselho e diretoria informados das atualizações. Também auxilia na informação e na capacitação de empregados e prestadores terceirizados relevantes. Todo ano, no mínimo, um relatório traz resultados, conclusões, recomendações e providências, relatado de forma sistemática e tempestiva ao conselho. Política e relatório ficam à disposição do Banco Central, o relatório por no mínimo cinco anos.",
+   ex:"Mudou uma norma que afeta o crédito? Compliance informa as áreas, capacita quem opera e depois testa se a nova regra entrou na prática.",
+   alerta:"Regra que ninguém conhece não protege ninguém: na dúvida sobre como executar, pergunte antes de executar."},
+  {nome:"Conselho, integridade e medidas corretivas", oque:"Cabe ao conselho de administração assegurar a gestão e a efetividade da política, a comunicação a todos os empregados e prestadores relevantes e padrões de integridade e conduta ética como parte da cultura da instituição. Identificada uma falha de conformidade, a resposta é medida corretiva, sem demora.",
+   ex:"Um desvio de enquadramento encontrado num teste de aderência gera correção da operação, ajuste do processo e registro do que foi feito.",
+   alerta:"Falha conhecida e não corrigida vira problema maior: sanção, perda e reputação. Reportar e corrigir é o comportamento esperado."}
+ ]},
+ {id:"auditoria", tema:"Auditoria interna", ref:"Resolução CMN 4.879/2020", intro:"Avaliação independente, autônoma e imparcial da qualidade e da efetividade dos controles internos, do gerenciamento de riscos e da governança.", cards:[
+  {nome:"O que é a auditoria interna", oque:"A Resolução CMN 4.879/2020 regulamenta a atividade de auditoria interna nas instituições autorizadas pelo Banco Central. A atividade é compatível com porte, complexidade e perfil de risco e avalia, de forma independente, autônoma e imparcial, a qualidade e a efetividade dos controles internos, do gerenciamento de riscos e da governança corporativa. Auditoria interna avalia sem ser dona do processo: não substitui compliance nem controles internos.",
+   ex:"A auditoria testa se as conferências previstas no processo de crédito estão mesmo sendo feitas — e se funcionam — sem aprovar nem liberar operação alguma.",
+   alerta:"Tratar a auditoria como “fiscalização interna” que só aponta erro perde o essencial: avaliar para melhorar controles, riscos e governança."},
+  {nome:"Unidade subordinada ao conselho", oque:"A atividade é exercida por unidade específica diretamente subordinada ao conselho de administração, independente das atividades auditadas, contínua e efetiva, com recursos, canais de comunicação e pessoal treinado e experiente. A equipe atua com independência, zelo, integridade, ética e competência, com autoridade para avaliar funções próprias e terceirizadas e livre acesso a quaisquer informações. O chefe da auditoria interna é aprovado pelo conselho e comunicado ao Banco Central.",
+   ex:"Um achado relevante numa área de negócio é relatado ao conselho, sem depender da aprovação da área auditada.",
+   alerta:"Auditoria subordinada a quem ela audita não é independente: a subordinação ao conselho protege o relato."},
+  {nome:"Quem audita não executa", oque:"É vedado ao auditor interno desenvolver medidas de controle e auditar atividade de sua responsabilidade antes de doze meses, para não haver conflito de interesses. A remuneração da equipe não depende do desempenho dos negócios auditados. A unidade segue regulamento específico, aprovado pelo conselho e pelo comitê de auditoria, quando constituído, com objetivo, escopo, posição da unidade, vedações, comunicação dos resultados e padrões reconhecidos de auditoria.",
+   ex:"Quem desenhou a conferência de garantias não audita essa conferência logo em seguida; outro auditor, sem envolvimento, faz a avaliação.",
+   alerta:"Auditor que monta o controle e depois avalia o próprio controle perde a imparcialidade que a norma exige."},
+  {nome:"Escopo completo, inclusive riscos e capital", oque:"O escopo cobre todas as funções da instituição, inclusive as terceirizadas: controles internos, gerenciamento de riscos, governança, informações gerenciais, observância às normas, salvaguarda de ativos e determinações do Banco Central. Nas estruturas de gerenciamento de riscos e de capital, a auditoria avalia políticas, sistemas, modelos e premissas, o capital mantido frente aos riscos e o planejamento de metas e de necessidade de capital.",
+   ex:"Além do processo de crédito, a auditoria avalia se os modelos e premissas usados para medir risco e capital são adequados e efetivos.",
+   alerta:"Função terceirizada não sai do radar: terceirizar a execução não terceiriza a responsabilidade pela avaliação."},
+  {nome:"Plano anual por risco, relatórios e acompanhamento", oque:"O planejamento parte de um plano anual baseado em risco, com processos, classificação, cronograma e recursos. Cada trabalho tem plano específico, papéis de trabalho com as provas e relato de conclusões e recomendações. Há relatório de acompanhamento das providências e relatório anual de auditoria interna, aprovados pelo conselho e pelo comitê de auditoria, quando houver. Os documentos ficam à disposição do Banco Central por no mínimo cinco anos.",
+   ex:"Recomendação aceita vira providência com responsável e prazo, e a auditoria acompanha até a correção ser concluída.",
+   alerta:"Recomendação sem acompanhamento vira papel: o ciclo só fecha quando a providência é implementada e verificada."}
  ]}
 ];
 TEMAS.forEach(function(t, ti){
@@ -976,19 +1080,25 @@ TEMAS.forEach(function(t, ti){
 var GLOSSARIO = [
  ["Apetite por riscos","Nível e tipos de risco que a instituição escolhe assumir para cumprir sua missão, registrado na RAS."],
  ["Beneficiário final","Pessoa natural que, em última instância, possui, controla ou se beneficia de uma empresa ou operação — quem realmente está por trás dela."],
+ ["Auditoria interna","Atividade independente, autônoma e imparcial que avalia controles internos, gerenciamento de riscos e governança, exercida por unidade subordinada ao conselho (Resolução CMN 4.879/2020)."],
  ["Capacidade de risco","Máximo de risco que a instituição suporta sem se pôr em perigo. O apetite deve ficar abaixo dela."],
  ["Coaf","Conselho de Controle de Atividades Financeiras: recebe as comunicações de operações suspeitas de lavagem de dinheiro e financiamento do terrorismo."],
+ ["Comitê de auditoria","Colegiado que, quando constituído, aprova com o conselho o regulamento e os relatórios da auditoria interna (Resolução CMN 4.879/2020)."],
  ["Comitê de riscos","Colegiado que avalia os níveis de apetite por riscos de forma integrada, supervisiona o CRO e a observância da RAS pela diretoria (Resolução CMN 4.557/2017, art. 45)."],
+ ["Compliance (conformidade)","Fazer do jeito certo, seguindo lei, regulamentação e códigos de ética e conduta, com política de conformidade aprovada pelo conselho (Resolução CMN 4.595/2017)."],
  ["CRO — diretor de riscos","Diretor responsável pela unidade específica de gerenciamento de riscos, segregada das áreas de negócio, com reporte independente ao comitê de riscos e ao conselho (Resolução CMN 4.557/2017, art. 44)."],
  ["Estrutura de gerenciamento de capital","Estrutura que monitora e controla o capital, avalia a necessidade de capital diante dos riscos e planeja metas, com plano de capital e plano de contingência (Resolução CMN 4.557/2017, arts. 39 e 40)."],
  ["GIR — gerenciamento integrado de riscos","Estrutura de gerenciamento contínuo e integrado de riscos: todos os riscos e suas interações vistos em conjunto, do identificar ao mitigar (Resolução CMN 4.557/2017, arts. 2º e 6º)."],
  ["IRRBB","Risco de taxa de juros da carteira bancária: efeito das mudanças de juros sobre operações que não são de negociação, como empréstimos e captações de longo prazo."],
  ["KYC — conheça seu cliente","Procedimentos para identificar e validar o cliente, sua atividade, renda ou faturamento, origem dos recursos e beneficiário final."],
  ["Limite de risco","Teto que mantém a exposição dentro do apetite aprovado. Ultrapassar é exceção e precisa ser reportado e autorizado."],
+ ["Papéis de trabalho","Registros e provas que fundamentam as conclusões e recomendações de cada trabalho de auditoria interna."],
  ["PEP — pessoa exposta politicamente","Pessoa que exerce ou exerceu função pública relevante, e seus relacionados, que exige atenção reforçada em PLD/FT."],
  ["PLD/FT","Prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Lei 9.613/1998 e Circular BCB 3.978/2020)."],
+ ["Política de conformidade","Política aprovada pelo conselho que define objetivo, escopo, responsabilidades, independência e canais de relato da função de compliance (Resolução CMN 4.595/2017)."],
  ["PRSAC","Política de Responsabilidade Social, Ambiental e Climática (Resolução CMN 4.945/2021): princípios e diretrizes que orientam negócios, atividades e processos."],
  ["RAS","Declaração de Apetite por Riscos (Resolução CMN 4.557/2017): registra quanto risco a instituição aceita correr, por tipo de risco."],
+ ["Risco de conformidade","Risco de sanções, perdas e dano à reputação por descumprir lei, regulamentação ou códigos de ética e conduta; é gerenciado junto com os demais riscos."],
  ["Risco climático","Perdas por eventos do clima, como enchente e seca, e pela transição para uma economia de baixo carbono."],
  ["Risco de crédito","Possibilidade de o tomador não pagar o que deve, ou pagar atrasado, gerando perda para a instituição."],
  ["Risco de liquidez","Não ter recursos disponíveis para pagar compromissos no prazo, mesmo tendo patrimônio — faltar caixa na hora certa."],
@@ -1020,6 +1130,16 @@ var QUIZ = {
   {p:"Quem analisa o crédito também libera o pagamento. Isso fere qual frente de controle?", o:["Cultura de controle","Segregação de funções","Informação e comunicação"], c:1, e:"Quem executa, aprova e registra devem ser pessoas diferentes, para ninguém controlar o próprio trabalho."},
   {p:"Você percebe um erro num processo. Pela cultura de controle, o esperado é…", o:["Esconder para não gerar problema","Reportar ao gestor, sem medo de punição","Corrigir sem registrar nada"], c:1, e:"Reportar problemas e desvios é dever de todos e comportamento esperado na cultura de controle."},
   {p:"O relatório anual de controles internos (art. 6º da CMN 4.968/2021) deve trazer…", o:["Só os resultados financeiros do ano","Avaliação da efetividade, deficiências, recomendações e cronograma de saneamento","A lista de clientes inadimplentes"], c:1, e:"Ele acompanha a efetividade dos controles e o que será feito para corrigir as deficiências, com prazo."}
+ ],
+ "Compliance":[
+  {p:"Compliance é…", o:["A área que aprova o crédito","Conformidade: fazer do jeito certo, seguindo lei, regulamentação e códigos de ética e conduta","O mesmo que auditoria interna"], c:1, e:"A Resolução CMN 4.595/2017 trata da política de conformidade; compliance orienta, testa e previne."},
+  {p:"Quem aprova a política de conformidade?", o:["Cada gerente, na sua área","O conselho de administração — sem conselho, a diretoria","O cliente, ao contratar"], c:1, e:"A política é aprovada no topo e compatível com porte, complexidade, estrutura, perfil de risco e modelo de negócio."},
+  {p:"A unidade de conformidade, quando constituída, deve ser…", o:["Parte da auditoria interna","Integralmente segregada da auditoria interna","Subordinada à área comercial"], c:1, e:"Compliance orienta, testa e previne; a auditoria avalia com independência. As funções se coordenam, sem se misturar."}
+ ],
+ "Auditoria":[
+  {p:"A auditoria interna avalia, com independência…", o:["Apenas o resultado financeiro do ano","Controles internos, gerenciamento de riscos e governança","As metas comerciais de cada gerente"], c:1, e:"É a avaliação independente, autônoma e imparcial da Resolução CMN 4.879/2020."},
+  {p:"A unidade de auditoria interna é subordinada…", o:["À diretoria comercial","Diretamente ao conselho de administração","À área auditada"], c:1, e:"Subordinação ao conselho, chefe aprovado pelo conselho e comunicado ao Banco Central: independência para relatar."},
+  {p:"Quem audita pode desenvolver o controle que vai auditar?", o:["Sim, sem restrição","Não: é vedado desenvolver medidas de controle e auditar atividade de sua responsabilidade antes de doze meses","Só se o cliente autorizar"], c:1, e:"Quem audita não executa: a vedação evita conflito de interesses e preserva a imparcialidade."}
  ],
  "GIR":[
   {p:"Uma seca quebra a safra, os produtores atrasam os pagamentos, o caixa aperta e a garantia desvaloriza. O que o GIR enxerga nesse caso?", o:["Quatro problemas sem relação entre si","As interações entre os riscos: climático, crédito e liquidez se somando na mesma carteira","Apenas risco operacional"], c:1, e:"Gerenciamento integrado é olhar os efeitos das interações entre os riscos, não cada um em sua gaveta."},
@@ -1102,11 +1222,13 @@ iniciarQuiz("Riscos");
 var TRILHA = [
  {id:"riscos", titulo:"1. Tipos de risco", desc:"Os riscos da CMN 4.557/2017.", pagina:"riscos"},
  {id:"controles", titulo:"2. Controles internos", desc:"As cinco frentes da CMN 4.968/2021.", pagina:"controles"},
- {id:"gir", titulo:"3. GIR — gerenciamento integrado de riscos", desc:"Todos os riscos em conjunto: integração, capital, estresse e governança.", pagina:"gir", alvo:"tema-3-0"},
- {id:"ras", titulo:"4. RAS — apetite a riscos", desc:"Capacidade, apetite, tolerância, limites e exceções.", pagina:"ras", alvo:"tema-1-0"},
- {id:"prsac", titulo:"5. PRSAC", desc:"Responsabilidade social, ambiental e climática orientando o negócio.", pagina:"prsac", alvo:"tema-0-0"},
- {id:"pldft", titulo:"6. PLD/FT", desc:"Fases da lavagem, conheça seu cliente, sinais de alerta e Coaf.", pagina:"pldft", alvo:"tema-2-0"},
- {id:"quiz", titulo:"7. Quiz", desc:"Riscos, controles internos, GIR, PRSAC, RAS e PLD/FT.", pagina:"quiz"}
+ {id:"compliance", titulo:"3. Compliance", desc:"Política de conformidade, testes de aderência e relatório anual.", pagina:"compliance", alvo:"tema-4-0"},
+ {id:"auditoria", titulo:"4. Auditoria interna", desc:"Avaliação independente de controles, riscos e governança.", pagina:"auditoria", alvo:"tema-5-0"},
+ {id:"gir", titulo:"5. GIR — gerenciamento integrado de riscos", desc:"Todos os riscos em conjunto: integração, capital, estresse e governança.", pagina:"gir", alvo:"tema-3-0"},
+ {id:"ras", titulo:"6. RAS — apetite a riscos", desc:"Capacidade, apetite, tolerância, limites e exceções.", pagina:"ras", alvo:"tema-1-0"},
+ {id:"prsac", titulo:"7. PRSAC", desc:"Responsabilidade social, ambiental e climática orientando o negócio.", pagina:"prsac", alvo:"tema-0-0"},
+ {id:"pldft", titulo:"8. PLD/FT", desc:"Fases da lavagem, conheça seu cliente, sinais de alerta e Coaf.", pagina:"pldft", alvo:"tema-2-0"},
+ {id:"quiz", titulo:"9. Quiz", desc:"Riscos, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT.", pagina:"quiz"}
 ];
 var trilhaFeitos = {};
 try { trilhaFeitos = JSON.parse(localStorage.getItem("gecor-trilha-v1") || "{}") || {}; } catch(e) { trilhaFeitos = {}; }
@@ -1165,6 +1287,8 @@ TEMAS.forEach(function(t, ti){ t.cards.forEach(function(c, ci){
 });});
 [["Tipos de risco","video-card-riscos","risco credito liquidez operacional climatico 4557","Os tipos de risco e a estrutura de gerenciamento."],
  ["Controles internos","video-card-controles","controle interno segregacao cultura monitoramento 4968","As cinco frentes do sistema de controles internos."],
+ ["Compliance","video-card-compliance","compliance conformidade politica aderencia relatorio anual segregacao 4595","Política aprovada pelo conselho, função independente, testes de aderência, capacitação e relatório anual."],
+ ["Auditoria interna","video-card-auditoria","auditoria interna independencia conselho escopo plano risco recomendacoes papeis trabalho 4879","Avaliação independente de controles, riscos e governança, com plano anual por risco e acompanhamento das recomendações."],
  ["GIR — Gerenciamento Integrado de Riscos","video-card-gir","gir gerenciamento integrado riscos capital estresse governanca cro 4557","Integração, estrutura de capital, apetite e limites, testes de estresse e governança."],
  ["PRSAC","video-card-prsac","prsac responsabilidade social ambiental climatica 4945","Princípios e diretrizes sociais, ambientais e climáticos."],
  ["RAS — apetite a riscos","video-card-ras","ras apetite tolerancia capacidade limites 4557","Capacidade, apetite e tolerância, limites, governança e monitoramento."],
