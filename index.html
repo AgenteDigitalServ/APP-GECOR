@@ -1,0 +1,1198 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, glossário, trilha de aprendizagem e normas oficiais.">
+<meta name="theme-color" content="#11322B">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="APP GECOR — Controle Interno e Gestão de Riscos">
+<meta property="og:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, glossário, trilha de aprendizagem e normas oficiais.">
+<meta property="og:image" content="assets/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="APP GECOR — Controle Interno e Gestão de Riscos">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="APP GECOR — Controle Interno e Gestão de Riscos">
+<meta name="twitter:description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, glossário, trilha de aprendizagem e normas oficiais.">
+<meta name="twitter:image" content="assets/og-image.png">
+<title>Controle Interno e Gestão de Riscos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Krono: Verde Cofre #11322B 60% · Gelo Mineral #E3EBE7 30% · Ouro Rendimento #D4A845 10% */
+  --bg:#e3ebe7; --paper:#f2f6f3; --ink:#11322b; --muted:#47625a; --line:#c2d1ca;
+  --navy:#11322b; --navy-2:#0a211c; --panel:#1b453c;
+  --card-ink:#e3ebe7; --card-muted:rgba(227,235,231,.82);
+  --gold:#d4a845; --gold-light:#eacb84; --gold-soft:#f4e6c2; --link:#7a5c14;
+  --shadow:0 16px 36px rgba(17,50,43,.20); --radius:22px;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#071a16;--paper:#143a32;--ink:#e3ebe7;--muted:#b7c8c0;--line:#265046;
+  --navy:#174036;--navy-2:#11322b;--panel:#1f4d42;--link:#eacb84;
+  --shadow:0 16px 36px rgba(0,0,0,.45);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.18;margin:0;font-weight:600}
+button{font:inherit;cursor:pointer;min-height:2.75rem}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+a{color:var(--link);font-weight:600;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 56px}
+
+/* Nav */
+nav.tabs{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.tabs .inner{max-width:1080px;margin:0 auto;padding:10px 14px;display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.tabs .inner::-webkit-scrollbar{display:none}
+nav.tabs button{border:1px solid var(--line);background:var(--paper);color:var(--ink);flex:0 0 auto;white-space:nowrap;
+  border-radius:999px;padding:8px 16px;font-weight:600;font-size:.95rem;transition:border-color .2s}
+nav.tabs button:hover{border-color:var(--gold)}
+nav.tabs button[aria-selected="true"]{background:var(--navy);color:var(--card-ink);border-color:var(--navy);
+  box-shadow:inset 0 -3px 0 var(--gold)}
+
+/* Hero — card grande verde cofre sobre gelo mineral */
+.hero{margin:22px 0 8px;background:linear-gradient(150deg,var(--navy) 55%,var(--navy-2));color:var(--card-ink);
+  border-radius:28px;padding:40px 34px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.hero::after{content:"";position:absolute;right:-80px;top:-80px;width:270px;height:270px;border-radius:50%;
+  border:1px solid rgba(212,168,69,.55);box-shadow:0 0 0 26px rgba(212,168,69,.08),0 0 0 54px rgba(212,168,69,.05)}
+.hero h1{font-size:clamp(2rem,5vw,3rem);max-width:15em;position:relative;z-index:1}
+.hero h1::after{content:"";display:block;width:64px;height:3px;background:var(--gold);border-radius:999px;margin-top:20px}
+.hero p{max-width:44em;color:var(--card-muted);position:relative;z-index:1;margin:16px 0 0;font-size:1.05rem}
+.hero .normas{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;position:relative;z-index:1}
+.hero .normas span{background:rgba(227,235,231,.07);border:1px solid rgba(212,168,69,.65);color:var(--gold-light);
+  padding:7px 14px;border-radius:999px;font-size:.88rem;font-weight:600;letter-spacing:.02em}
+
+section.page{display:none;padding-top:28px}
+section.page.active{display:block}
+.sec-head{margin-bottom:18px}
+.sec-head h2{font-size:clamp(1.6rem,3.8vw,2.3rem)}
+.sec-head p{color:var(--muted);max-width:46em;margin:10px 0 0}
+.ref{display:inline-block;background:var(--gold);color:#11322b;border-radius:999px;
+  padding:4px 13px;font-size:.76rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin-bottom:12px}
+
+/* Acesso rápido — cards verde cofre */
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:22px}
+.quick button{text-align:left;background:linear-gradient(160deg,var(--navy),var(--navy-2));border:1px solid var(--navy);
+  border-radius:var(--radius);padding:22px;color:var(--card-ink);box-shadow:var(--shadow);min-height:0;
+  transition:border-color .2s}
+.quick button:hover{border-color:var(--gold)}
+.quick .ico{width:46px;height:46px;border-radius:50%;border:1px solid rgba(212,168,69,.7);
+  background:rgba(212,168,69,.12);display:grid;place-items:center;margin-bottom:14px}
+.quick .ico svg{width:23px;height:23px;stroke:var(--gold-light);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.quick h3{font-size:1.18rem;margin-bottom:6px}
+.quick p{margin:0;color:var(--card-muted);font-size:.92rem}
+
+.callout{margin-top:22px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px 22px;position:relative}
+.callout::before{content:"";position:absolute;top:0;left:24px;width:46px;height:3px;
+  background:var(--gold);border-radius:0 0 999px 999px}
+.callout h3{margin-bottom:8px;font-size:1.3rem}
+.callout p{margin:0;color:var(--muted)}
+.callout strong{color:var(--ink)}
+
+/* Cards de riscos e controles — verde cofre, selo em ouro */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:linear-gradient(165deg,var(--navy),var(--navy-2));border:1px solid var(--navy);
+  border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);color:var(--card-ink)}
+.card .tag,.video-card .tag{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--gold-light);border:1px solid rgba(212,168,69,.6);
+  border-radius:999px;padding:3px 11px}
+.card h3{font-size:1.32rem;margin:12px 0 8px}
+.card p{margin:0 0 12px;color:var(--card-muted);font-size:.96rem}
+.card .ex{background:var(--panel);border:1px solid rgba(212,168,69,.28);border-radius:14px;
+  padding:13px 15px;font-size:.92rem;margin-bottom:12px;color:var(--card-ink)}
+.card .ex b{display:block;font-size:.74rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gold-light);margin-bottom:4px}
+.card .alerta{font-size:.92rem;margin-bottom:0}
+.card .alerta b{color:var(--gold-light)}
+.num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;
+  background:var(--gold);color:#11322b;font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:1.05rem}
+
+.search{width:100%;max-width:460px;padding:12px 18px;border:1px solid var(--line);border-radius:999px;
+  background:var(--paper);color:var(--ink);font:inherit;margin-bottom:18px;min-height:2.75rem}
+.search::placeholder{color:var(--muted)}
+.empty{display:none;color:var(--muted);padding:18px 0}
+
+/* Vídeos */
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.video-card{background:linear-gradient(165deg,var(--navy),var(--navy-2));border:1px solid var(--navy);
+  border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);color:var(--card-ink)}
+.video-card h3{font-size:1.35rem;margin:12px 0 6px}
+.video-card p{color:var(--card-muted);margin:0 0 16px;font-size:.95rem}
+.video-card video{width:100%;max-width:320px;aspect-ratio:9/16;object-fit:cover;border-radius:16px;
+  border:1px solid rgba(212,168,69,.4);background:#000;display:block;margin:0 auto}
+.versoes{display:flex;gap:8px;justify-content:center;margin-top:16px;flex-wrap:wrap}
+.versoes button{border:1px solid rgba(227,235,231,.4);background:transparent;color:var(--card-ink);
+  border-radius:999px;padding:8px 18px;font-weight:600;transition:border-color .2s}
+.versoes button:hover{border-color:var(--gold)}
+.versoes button[aria-pressed="true"]{background:var(--gold);color:#11322b;border-color:var(--gold)}
+
+/* Slides */
+.deck{background:linear-gradient(150deg,var(--navy) 50%,var(--navy-2));color:var(--card-ink);border-radius:28px;
+  padding:44px 38px;min-height:390px;display:flex;flex-direction:column;justify-content:center;
+  position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.deck::after{content:"";position:absolute;right:-95px;bottom:-95px;width:290px;height:290px;border-radius:50%;
+  border:1px solid rgba(212,168,69,.5);box-shadow:0 0 0 28px rgba(212,168,69,.07),0 0 0 58px rgba(212,168,69,.04)}
+.slide{display:none;position:relative;z-index:1}
+.slide.on{display:block}
+.slide .k{font-size:.78rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-light)}
+.slide h3{font-size:clamp(1.7rem,4.2vw,2.5rem);margin:12px 0 16px;max-width:18em}
+.slide h3::after{content:"";display:block;width:52px;height:3px;background:var(--gold);border-radius:999px;margin-top:16px}
+.slide p,.slide li{color:var(--card-muted);font-size:1.05rem;max-width:40em}
+.slide ul{padding-left:1.2em;margin:0}
+.slide li{margin:8px 0}
+.slide li::marker{color:var(--gold-light)}
+.progress{height:4px;background:var(--line);border-radius:999px;margin-top:18px;overflow:hidden}
+.progress span{display:block;height:100%;width:10%;background:var(--gold);border-radius:999px;transition:width .35s ease}
+.deck-nav{display:flex;align-items:center;gap:14px;margin-top:16px;flex-wrap:wrap}
+.deck-nav button{border:1px solid var(--line);background:var(--paper);color:var(--ink);
+  border-radius:999px;padding:10px 22px;font-weight:700;transition:border-color .2s}
+.deck-nav button:hover:not(:disabled){border-color:var(--gold)}
+#slide-next{background:var(--gold);color:#11322b;border-color:var(--gold)}
+.deck-nav button:disabled{opacity:.4;cursor:default}
+.dots{display:flex;gap:7px;flex-wrap:wrap}
+.dots button{width:38px;height:38px;min-height:38px;border-radius:50%;border:1px solid var(--line);
+  background:var(--paper);color:var(--muted);font-size:.82rem;font-weight:700;padding:0}
+.dots button[aria-current="true"]{background:var(--navy);color:var(--gold-light);border-color:var(--gold)}
+.contador{color:var(--muted);font-weight:600}
+
+/* Atualizações */
+.timeline{display:grid;gap:14px}
+.update{background:linear-gradient(165deg,var(--navy),var(--navy-2));border:1px solid var(--navy);
+  border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow);color:var(--card-ink)}
+.update .quando{display:inline-block;font-size:.74rem;font-weight:700;color:var(--gold-light);
+  text-transform:uppercase;letter-spacing:.11em;border:1px solid rgba(212,168,69,.6);
+  border-radius:999px;padding:3px 11px}
+.update h3{font-size:1.25rem;margin:12px 0 6px}
+.update p{margin:0;color:var(--card-muted);font-size:.95rem}
+.fontes{margin-top:22px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px 22px;position:relative}
+.fontes::before{content:"";position:absolute;top:0;left:24px;width:46px;height:3px;
+  background:var(--gold);border-radius:0 0 999px 999px}
+.fontes h3{font-size:1.3rem}
+.fontes ul{margin:12px 0 0;padding-left:1.2em}
+.fontes li{margin:8px 0}
+.fontes li::marker{color:var(--gold)}
+.fontes a{display:inline-block;padding:4px 0}
+.norma-grupo{margin:30px 0 14px}.norma-grupo:first-of-type{margin-top:6px}
+.norma-grupo h3{font-size:1.55rem}
+.update .texto-oficial{display:inline-block;margin-top:16px;background:var(--gold);color:#11322b;
+  border:1px solid var(--gold);border-radius:999px;padding:9px 20px;font-weight:700;text-decoration:none}
+.update .texto-oficial:hover{background:var(--gold-light)}
+.norma-acoes{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:16px}
+.update .norma-acoes .texto-oficial{margin-top:0;font:inherit;cursor:pointer}
+.update .fonte-referencia{color:var(--gold-light);font-size:.88rem;font-weight:600}
+.update .fonte-externa{display:inline-flex;align-items:center;min-height:2.75rem;border:1px solid rgba(212,168,69,.75);color:var(--gold-light);border-radius:999px;padding:9px 20px;font-weight:700;text-decoration:none}
+.update .fonte-externa:hover{border-color:var(--gold);background:rgba(212,168,69,.12)}
+.norma-modal{position:fixed;inset:0;z-index:60;background:rgba(7,26,22,.72);display:flex;align-items:flex-end;justify-content:center;padding:14px}
+.norma-modal[hidden]{display:none}
+.norma-modal-caixa{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:20px;width:min(880px,100%);height:min(92dvh,100%);display:flex;flex-direction:column;box-shadow:var(--shadow);overflow:hidden}
+.norma-modal-topo{padding:20px 22px 14px;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:flex-start}
+.norma-modal-topo h3{font-size:1.35rem;flex:1}
+.norma-modal-topo .fonte{color:var(--muted);font-size:.9rem;margin:6px 0 0}
+.norma-fechar{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:1.25rem;line-height:1}
+.norma-modal-acoes{display:flex;gap:9px;flex-wrap:wrap;align-items:center;padding:13px 22px;border-bottom:1px solid var(--line)}
+.norma-modal-acoes button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 17px;font-weight:700}
+.norma-modal-acoes button[aria-pressed="true"]{background:var(--navy);color:var(--card-ink);border-color:var(--navy)}
+.norma-modal-acoes a{font-size:.9rem}
+.norma-texto{overflow:auto;padding:22px;white-space:pre-wrap;font-size:1rem;line-height:1.65;flex:1;-webkit-overflow-scrolling:touch}
+.norma-pdf{flex:1;width:100%;border:0;background:#fff}
+.norma-pdf[hidden],.norma-texto[hidden]{display:none}
+@media (min-width:720px){.norma-modal{align-items:center}}
+
+footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line);padding-top:18px}
+
+/* Busca geral, temas, quiz, glossário e trilha */
+.busca-box{margin-top:22px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative}
+.busca-box::before{content:"";position:absolute;top:0;left:24px;width:46px;height:3px;background:var(--gold);border-radius:0 0 999px 999px}
+.busca-box h3{font-size:1.3rem;margin-bottom:6px}.busca-box p{color:var(--muted);margin:0 0 14px}
+.busca-box .search{max-width:none;margin:0}
+.resultados{display:grid;gap:10px;margin-top:14px}
+.resultados button{text-align:left;background:linear-gradient(160deg,var(--navy),var(--navy-2));color:var(--card-ink);border:1px solid var(--navy);border-radius:16px;padding:14px 16px}
+.resultados button:hover{border-color:var(--gold)}
+.resultados .tipo{display:block;color:var(--gold-light);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px}
+.resultados .resumo{display:block;color:var(--card-muted);font-size:.9rem;margin-top:3px}
+.highlight{outline:3px solid var(--gold)!important;outline-offset:3px}
+.tema-head{margin:30px 0 14px}.tema-head:first-of-type{margin-top:6px}
+.tema-head h3{font-size:1.55rem}.tema-head p{color:var(--muted);margin:6px 0 0;max-width:46em}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chips button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:600}
+.chips button[aria-pressed="true"]{background:var(--navy);color:var(--card-ink);border-color:var(--navy);box-shadow:inset 0 -3px 0 var(--gold)}
+.quiz-box{background:linear-gradient(165deg,var(--navy),var(--navy-2));color:var(--card-ink);border-radius:var(--radius);padding:28px 24px;box-shadow:var(--shadow)}
+.quiz-box .tag{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--gold-light);border:1px solid rgba(212,168,69,.6);border-radius:999px;padding:3px 11px}
+.quiz-box h3{font-size:1.45rem;margin:14px 0 18px}
+.opcoes{display:grid;gap:10px}
+.opcoes button{text-align:left;background:var(--panel);color:var(--card-ink);border:1px solid rgba(212,168,69,.35);border-radius:14px;padding:14px 16px}
+.opcoes button:hover:not(:disabled){border-color:var(--gold)}
+.opcoes button.certa{background:var(--gold);color:#11322b;border-color:var(--gold);font-weight:700}
+.opcoes button.errada{opacity:.55;text-decoration:line-through}
+.feedback{margin-top:16px;background:rgba(227,235,231,.08);border:1px solid rgba(212,168,69,.45);border-radius:14px;padding:15px 17px;color:var(--card-muted)}
+.feedback b{color:var(--gold-light)}
+.quiz-nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.quiz-nav button{background:var(--gold);color:#11322b;border:1px solid var(--gold);border-radius:999px;padding:10px 22px;font-weight:700}
+.placar{font-size:1.1rem;color:var(--card-muted)}
+.glossario{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.termo{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px}
+.termo h3{font-size:1.18rem;margin-bottom:6px}.termo p{margin:0;color:var(--muted);font-size:.95rem}
+.trilha{display:grid;gap:14px}
+.passo{display:flex;gap:16px;align-items:flex-start;background:linear-gradient(165deg,var(--navy),var(--navy-2));color:var(--card-ink);border:1px solid var(--navy);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.passo.feito{border-color:var(--gold)}
+.passo .num{flex:0 0 auto}.passo h3{font-size:1.28rem;margin:2px 0 6px}.passo p{margin:0;color:var(--card-muted);font-size:.95rem}
+.passo .acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.passo .acoes button{border-radius:999px;padding:8px 16px;font-weight:700;border:1px solid rgba(227,235,231,.4);background:transparent;color:var(--card-ink)}
+.passo .acoes button.concluir[aria-pressed="true"]{background:var(--gold);color:#11322b;border-color:var(--gold)}
+.trilha-progresso{margin:0 0 20px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.trilha-progresso p{margin:0 0 10px;font-weight:600}
+@media (max-width:560px){.passo{flex-direction:column}.quiz-box{padding:24px 18px}}
+@media (max-width:560px){.deck{padding:32px 24px;min-height:350px}.hero{padding:30px 22px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.progress span{transition:none}}
+</style>
+</head>
+<body>
+
+<nav class="tabs" aria-label="Seções do aplicativo">
+  <div class="inner" role="tablist">
+    <button role="tab" data-page="inicio" aria-selected="true">Início</button>
+    <button role="tab" data-page="riscos" aria-selected="false">Tipos de risco</button>
+    <button role="tab" data-page="controles" aria-selected="false">Controles internos</button>
+    <button role="tab" data-page="gir" aria-selected="false">GIR</button>
+    <button role="tab" data-page="prsac" aria-selected="false">PRSAC</button>
+    <button role="tab" data-page="ras" aria-selected="false">RAS</button>
+    <button role="tab" data-page="pldft" aria-selected="false">PLD/FT</button>
+    <button role="tab" data-page="videos" aria-selected="false">Vídeos</button>
+    <button role="tab" data-page="slides" aria-selected="false">Slides</button>
+    <button role="tab" data-page="quiz" aria-selected="false">Quiz</button>
+    <button role="tab" data-page="glossario" aria-selected="false">Glossário</button>
+    <button role="tab" data-page="trilha" aria-selected="false">Trilha</button>
+    <button role="tab" data-page="atualizacoes" aria-selected="false">Atualizações</button>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<!-- INÍCIO -->
+<section class="page active" id="inicio">
+  <div class="hero">
+    <h1>Controle interno e gestão de riscos</h1>
+    <p>Riscos, controles e responsabilidades nas normas do Conselho Monetário Nacional e do Banco Central.</p>
+    <div class="normas">
+      <span>Resolução CMN 4.557/2017 · GIR e RAS</span>
+      <span>Resolução CMN 4.968/2021 · Controles internos</span>
+      <span>Resolução CMN 4.945/2021 · PRSAC</span>
+      <span>Circular BCB 3.978/2020 · PLD/FT</span>
+    </div>
+  </div>
+
+  <div class="busca-box">
+    <h3>Busca</h3>
+    <input class="search" id="busca-geral" type="search" placeholder="Buscar: liquidez, Coaf, apetite…" aria-label="Buscar">
+    <div class="resultados" id="resultados-busca" aria-live="polite"></div>
+  </div>
+
+  <div class="quick">
+    <button data-go="riscos">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3 2.5 20h19L12 3z"/><path d="M12 10v4M12 17.2v.3"/></svg></span>
+      <h3>Tipos de risco</h3>
+      <p>Crédito, mercado, liquidez, operacional, social, ambiental, climático e outros.</p>
+    </button>
+    <button data-go="controles">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+      <h3>Controles internos</h3>
+      <p>Cultura de controle, avaliação de riscos, segregação de funções, comunicação e monitoramento.</p>
+    </button>
+    <button data-go="gir">
+      <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="3.8" r="1.9"/><circle cx="4.4" cy="17.4" r="1.9"/><circle cx="19.6" cy="17.4" r="1.9"/><path d="M12 9V5.8M9.6 13.9l-3.6 2.1M14.4 13.9l3.6 2.1"/></svg></span>
+      <h3>GIR</h3>
+      <p>Gerenciamento integrado de riscos: todos os riscos vistos em conjunto, com capital compatível.</p>
+    </button>
+    <button data-go="videos">
+      <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9.5 5 2.5-5 2.5z"/></svg></span>
+      <h3>Vídeos</h3>
+      <p>Tipos de risco, controles internos, GIR, PRSAC, RAS e PLD/FT.</p>
+    </button>
+    <button data-go="slides">
+      <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v3M8 21h8"/></svg></span>
+      <h3>Slides</h3>
+      <p>Gestão de riscos, GIR, controles internos, PRSAC, RAS e PLD/FT.</p>
+    </button>
+    <button data-go="prsac">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 19C5 11 10 5.5 19 4c.5 9-4.5 14.5-12 15"/><path d="M5 19c2.5-5 6-8.5 10-10.5"/></svg></span>
+      <h3>PRSAC</h3>
+      <p>Responsabilidade social, ambiental e climática.</p>
+    </button>
+    <button data-go="ras">
+      <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></span>
+      <h3>RAS</h3>
+      <p>Apetite a riscos: capacidade, tolerância e limites.</p>
+    </button>
+    <button data-go="pldft">
+      <span class="ico"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></span>
+      <h3>PLD/FT</h3>
+      <p>Prevenção à lavagem de dinheiro e ao financiamento do terrorismo.</p>
+    </button>
+    <button data-go="quiz">
+      <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v2M12 17.2v.3"/></svg></span>
+      <h3>Quiz</h3>
+      <p>Riscos, controles internos, GIR, PRSAC, RAS e PLD/FT.</p>
+    </button>
+    <button data-go="glossario">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h13a1 1 0 0 1 1 1v15H6a1 1 0 0 1-1-1V4z"/><path d="M5 16a1 1 0 0 1 1-1h13"/></svg></span>
+      <h3>Glossário</h3>
+      <p>Apetite, capacidade, tolerância, Coaf, IRRBB, beneficiário final e outros termos.</p>
+    </button>
+    <button data-go="trilha">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 20V6a2 2 0 0 1 2-2h11l-3 4 3 4H7"/></svg></span>
+      <h3>Trilha de aprendizagem</h3>
+      <p>Tipos de risco, controles internos, GIR, RAS, PRSAC, PLD/FT e quiz.</p>
+    </button>
+    <button data-go="atualizacoes">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v4h-4"/></svg></span>
+      <h3>Atualizações</h3>
+      <p>Resoluções CMN 4.557/2017 e 4.968/2021, PRSAC, RAS e PLD/FT.</p>
+    </button>
+  </div>
+
+  <div class="callout">
+    <h3>Por que isso importa para você?</h3>
+    <p>Numa agência de fomento, o dinheiro que financia empresas, produtores e projetos da região precisa voltar para financiar os próximos. <strong>Gerenciar riscos</strong> é enxergar o que pode dar errado antes que dê. <strong>Controle interno</strong> é o conjunto de regras, conferências e responsabilidades que evita erro, fraude e desperdício. Não é burocracia: é o que mantém a agência de pé e a sua assinatura protegida.</p>
+  </div>
+
+  <div class="callout">
+    <h3>CMN 4.557/2017 e CMN 4.968/2021</h3>
+    <p><strong>CMN 4.557/2017</strong> — a instituição deve ter uma estrutura de gerenciamento contínuo e integrado de riscos (GIR) e uma estrutura de gerenciamento de capital, com apetite por riscos definido pela alta administração.<br>
+    <strong>CMN 4.968/2021</strong> — a instituição deve manter um sistema de controles internos proporcional ao seu porte e perfil, com relatório anual e diretor responsável perante o Banco Central.</p>
+  </div>
+</section>
+
+<!-- RISCOS -->
+<section class="page" id="riscos">
+  <div class="sec-head">
+    <span class="ref">Resolução CMN 4.557/2017 · art. 6º</span>
+    <h2>Tipos de risco</h2>
+    <p>Crédito, mercado, IRRBB, operacional, liquidez, social, ambiental, climático, país e transferência, além dos demais riscos relevantes para a instituição.</p>
+  </div>
+  <input class="search" id="busca-risco" type="search" placeholder="Buscar um risco… (ex.: crédito, clima, fraude)" aria-label="Buscar tipo de risco">
+  <div class="grid" id="grid-riscos"></div>
+  <p class="empty" id="sem-resultado">Nenhum risco encontrado com esse termo. Tente outra palavra.</p>
+</section>
+
+<!-- CONTROLES -->
+<section class="page" id="controles">
+  <div class="sec-head">
+    <span class="ref">Resolução CMN 4.968/2021 · art. 5º</span>
+    <h2>Controles internos: as cinco frentes</h2>
+    <p>Cultura de controle, identificação e avaliação de riscos, atividades de controle, informação e comunicação e monitoramento, além do relatório anual e do diretor responsável.</p>
+  </div>
+  <div class="grid" id="grid-controles"></div>
+
+  <div class="callout">
+    <h3>No seu dia a dia, controle interno é…</h3>
+    <p>Conferir antes de assinar · não compartilhar senha nem acesso · registrar o que foi feito e por quem · separar quem pede, quem aprova e quem paga · reportar erro e desvio sem medo · guardar documentos de forma organizada e rastreável. Se algo parece “jeitinho”, provavelmente é um controle sendo furado.</p>
+  </div>
+</section>
+
+<!-- GIR -->
+<section class="page" id="gir">
+  <div class="sec-head">
+    <span class="ref">Resolução CMN 4.557/2017</span>
+    <h2>GIR — Gerenciamento Integrado de Riscos</h2>
+    <p>A estrutura de gerenciamento contínuo e integrado de riscos: todos os riscos vistos em conjunto, com apetite, limites, governança e capital compatível com os riscos assumidos.</p>
+  </div>
+  <div class="grid" id="grid-gir"></div>
+</section>
+
+<!-- VÍDEOS -->
+<section class="page" id="videos">
+  <div class="sec-head">
+    <h2>Vídeos</h2>
+  </div>
+  <div class="videos">
+    <article class="video-card" id="video-card-riscos">
+      <span class="tag">CMN 4.557/2017</span>
+      <h3>Tipos de risco</h3>
+      <p id="desc-riscos">Os tipos de risco e a estrutura de gerenciamento.</p>
+      <video id="video-riscos" controls preload="none" poster="assets/riscos-completo.jpg" playsinline src="assets/riscos-completo.mp4"></video>
+      <div class="versoes">
+        <button aria-pressed="true" data-video="video-riscos" data-src="assets/riscos-completo.mp4" data-poster="assets/riscos-completo.jpg" data-desc="desc-riscos" data-texto="Os tipos de risco e a estrutura de gerenciamento.">Completo · 2:47</button>
+        <button aria-pressed="false" data-video="video-riscos" data-src="assets/riscos-curto.mp4" data-poster="assets/riscos-curto.jpg" data-desc="desc-riscos" data-texto="O essencial sobre gestão de riscos.">Curto · 1:24</button>
+      </div>
+    </article>
+    <article class="video-card" id="video-card-controles">
+      <span class="tag">CMN 4.968/2021</span>
+      <h3>Controles internos</h3>
+      <p id="desc-controles">As cinco frentes do sistema de controles internos.</p>
+      <video id="video-controles" controls preload="none" poster="assets/controles-completo.jpg" playsinline src="assets/controles-completo.mp4"></video>
+      <div class="versoes">
+        <button aria-pressed="true" data-video="video-controles" data-src="assets/controles-completo.mp4" data-poster="assets/controles-completo.jpg" data-desc="desc-controles" data-texto="As cinco frentes do sistema de controles internos.">Completo · 3:01</button>
+        <button aria-pressed="false" data-video="video-controles" data-src="assets/controles-curto.mp4" data-poster="assets/controles-curto.jpg" data-desc="desc-controles" data-texto="O essencial sobre controles internos.">Curto · 0:54</button>
+      </div>
+    </article>
+    <article class="video-card" id="video-card-gir">
+      <span class="tag">CMN 4.557/2017 · GIR</span>
+      <h3>GIR — Gerenciamento Integrado de Riscos</h3>
+      <p>Todos os riscos vistos em conjunto: integração, estrutura de capital, apetite e limites, testes de estresse e governança.</p>
+      <video controls preload="none" poster="assets/gir-completo.jpg" playsinline src="assets/gir-completo.mp4"></video>
+    </article>
+    <article class="video-card" id="video-card-prsac">
+      <span class="tag">CMN 4.945/2021</span>
+      <h3>PRSAC</h3>
+      <p>A Política de Responsabilidade Social, Ambiental e Climática: princípios, diretrizes e como ela se conecta à gestão de riscos.</p>
+      <video controls preload="none" poster="assets/prsac-completo.jpg" playsinline src="assets/prsac-completo.mp4"></video>
+    </article>
+    <article class="video-card" id="video-card-ras">
+      <span class="tag">CMN 4.557/2017 · RAS</span>
+      <h3>RAS — apetite a riscos</h3>
+      <p>A Declaração de Apetite por Riscos: capacidade, apetite e tolerância, limites, governança e monitoramento.</p>
+      <video controls preload="none" poster="assets/ras-apetite-riscos.jpg" playsinline src="assets/ras-apetite-riscos.mp4"></video>
+    </article>
+    <article class="video-card" id="video-card-pldft">
+      <span class="tag">Lei 9.613/1998 · Circular BCB 3.978/2020</span>
+      <h3>PLD/FT</h3>
+      <p>Prevenção à lavagem de dinheiro e ao financiamento do terrorismo: fases da lavagem, conheça seu cliente, sinais de alerta e comunicação ao Coaf.</p>
+      <video controls preload="none" poster="assets/pldft-completo.jpg" playsinline src="assets/pldft-completo.mp4"></video>
+    </article>
+  </div>
+</section>
+
+<!-- SLIDES -->
+<section class="page" id="slides">
+  <div class="sec-head">
+    <h2>Riscos, GIR, controles, PRSAC, RAS e PLD/FT</h2>
+  </div>
+  <div class="deck" id="deck" aria-live="polite"></div>
+  <div class="progress" aria-hidden="true"><span id="slide-progress"></span></div>
+  <div class="deck-nav">
+    <button id="slide-prev">← Anterior</button>
+    <span class="contador" id="slide-contador"></span>
+    <button id="slide-next">Próximo →</button>
+    <div class="dots" id="slide-dots"></div>
+  </div>
+</section>
+
+
+<!-- PRSAC -->
+<section class="page" id="prsac">
+  <div class="sec-head">
+    <span class="ref">Resolução CMN 4.945/2021</span>
+    <h2>PRSAC</h2>
+    <p>A Política de Responsabilidade Social, Ambiental e Climática orienta como a instituição faz negócios, cuidando de pessoas, meio ambiente e clima.</p>
+  </div>
+  <div class="grid" id="grid-prsac"></div>
+</section>
+
+<!-- RAS -->
+<section class="page" id="ras">
+  <div class="sec-head">
+    <span class="ref">Resolução CMN 4.557/2017 · art. 5º</span>
+    <h2>RAS — apetite a riscos</h2>
+    <p>A Declaração de Apetite por Riscos registra os tipos e níveis de risco que a instituição aceita assumir para cumprir sua missão.</p>
+  </div>
+  <div class="grid" id="grid-ras"></div>
+</section>
+
+<!-- PLD/FT -->
+<section class="page" id="pldft">
+  <div class="sec-head">
+    <span class="ref">Lei 9.613/1998 · Circular BCB 3.978/2020 · Carta-Circular BCB 4.001/2020</span>
+    <h2>PLD/FT</h2>
+    <p>Prevenção à lavagem de dinheiro e ao financiamento do terrorismo: impedir que a instituição seja usada para esconder dinheiro de crime ou financiar atos terroristas.</p>
+  </div>
+  <div class="grid" id="grid-pldft"></div>
+</section>
+
+<!-- QUIZ -->
+<section class="page" id="quiz">
+  <div class="sec-head">
+    <h2>Quiz</h2>
+    <p>Escolha um tema e responda.</p>
+  </div>
+  <div class="chips" id="quiz-temas" role="group" aria-label="Tema do quiz"></div>
+  <div class="quiz-box" id="quiz-box" aria-live="polite"></div>
+</section>
+
+<!-- GLOSSÁRIO -->
+<section class="page" id="glossario">
+  <div class="sec-head">
+    <h2>Glossário</h2>
+  </div>
+  <input class="search" id="busca-glossario" type="search" placeholder="Buscar um termo… (ex.: Coaf, apetite)" aria-label="Buscar no glossário">
+  <div class="glossario" id="grid-glossario"></div>
+  <p class="empty" id="glossario-vazio">Nenhum termo encontrado com essa palavra.</p>
+</section>
+
+<!-- TRILHA -->
+<section class="page" id="trilha">
+  <div class="sec-head">
+    <h2>Trilha de aprendizagem</h2>
+  </div>
+  <div class="trilha-progresso">
+    <p id="trilha-texto"></p>
+    <div class="progress" aria-hidden="true"><span id="trilha-barra"></span></div>
+  </div>
+  <div class="trilha" id="lista-trilha"></div>
+</section>
+
+<!-- ATUALIZAÇÕES -->
+<section class="page" id="atualizacoes">
+  <div class="sec-head">
+    <span class="ref">Normas de cada tema</span>
+    <h2>Atualizações</h2>
+    <p>Resoluções e demais normas de tipos de risco, GIR, RAS, controles internos, PRSAC e PLD/FT, com o texto oficial de cada uma.</p>
+  </div>
+  <div class="norma-grupo"><h3>Tipos de risco, GIR e RAS</h3></div>
+  <div class="timeline">
+    <article class="update">
+      <span class="quando">Norma-base · 2017</span>
+      <h3>Resolução CMN nº 4.557, de 23/02/2017</h3>
+      <p>Estrutura de gerenciamento contínuo e integrado de riscos (GIR), estrutura de gerenciamento de capital, Declaração de Apetite por Riscos (RAS) e política de divulgação de informações.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="4557" data-titulo="Resolução CMN nº 4.557, de 23/02/2017" data-fonte="Banco Central do Brasil · normativos.bcb.gov.br · texto consolidado" data-pdf="assets/norma-4557.pdf" data-txt="assets/norma-4557.txt">Texto oficial</button><a class="fonte-externa" href="https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50344/Res_4557_v12_L.pdf" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Banco Central do Brasil · normativos.bcb.gov.br</span></div>
+    </article>
+    <article class="update">
+      <span class="quando">Alteração · 2021</span>
+      <h3>Resolução CMN nº 4.943, de 15/09/2021</h3>
+      <p>Altera a Resolução CMN nº 4.557/2017 e inclui o gerenciamento dos riscos social, ambiental e climático na estrutura de riscos.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="4943" data-titulo="Resolução CMN nº 4.943, de 15/09/2021" data-fonte="Diário Oficial da União · in.gov.br · 16/09/2021, Seção 1, p. 39–40" data-pdf="assets/norma-4943.pdf" data-txt="assets/norma-4943.txt">Texto oficial</button><a class="fonte-externa" href="https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=4943" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Diário Oficial da União · in.gov.br</span></div>
+    </article>
+    <article class="update">
+      <span class="quando">Alteração · 2023</span>
+      <h3>Resolução CMN nº 5.089, de 29/06/2023</h3>
+      <p>Altera a Resolução CMN nº 4.557/2017, com definições e gerenciamento do risco país e do risco de transferência e ajustes no risco climático.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="5089" data-titulo="Resolução CMN nº 5.089, de 29/06/2023" data-fonte="Diário Oficial da União · in.gov.br · 03/07/2023, Seção 1, p. 48–49" data-pdf="assets/norma-5089.pdf" data-txt="assets/norma-5089.txt">Texto oficial</button><a class="fonte-externa" href="https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=5089" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Diário Oficial da União · in.gov.br</span></div>
+    </article>
+  </div>
+  <div class="norma-grupo"><h3>Controles internos</h3></div>
+  <div class="timeline">
+    <article class="update">
+      <span class="quando">Norma-base · 2021</span>
+      <h3>Resolução CMN nº 4.968, de 25/11/2021</h3>
+      <p>Sistemas de controles internos: cultura de controle, avaliação de riscos, atividades de controle e segregação de funções, informação e comunicação, monitoramento, relatório anual e diretor responsável.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="4968" data-titulo="Resolução CMN nº 4.968, de 25/11/2021" data-fonte="Diário Oficial da União · in.gov.br · 29/11/2021, Seção 1, p. 400–401" data-pdf="assets/norma-4968.pdf" data-txt="assets/norma-4968.txt">Texto oficial</button><a class="fonte-externa" href="https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=4968" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Diário Oficial da União · in.gov.br</span></div>
+    </article>
+    <article class="update">
+      <span class="quando">Conformidade · 2017</span>
+      <h3>Resolução CMN nº 4.595, de 28/08/2017</h3>
+      <p>Política de conformidade (compliance) e gerenciamento do risco de conformidade.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="4595" data-titulo="Resolução CMN nº 4.595, de 28/08/2017" data-fonte="Banco Central do Brasil · normativos.bcb.gov.br · texto consolidado" data-pdf="assets/norma-4595.pdf" data-txt="assets/norma-4595.txt">Texto oficial</button><a class="fonte-externa" href="https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50427/Res_4595_v3_P.pdf" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Banco Central do Brasil · normativos.bcb.gov.br</span></div>
+    </article>
+    <article class="update">
+      <span class="quando">Auditoria interna · 2020</span>
+      <h3>Resolução CMN nº 4.879, de 23/12/2020</h3>
+      <p>Atividade de auditoria interna e avaliação independente dos controles internos, do gerenciamento de riscos e da governança.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="4879" data-titulo="Resolução CMN nº 4.879, de 23/12/2020" data-fonte="Diário Oficial da União · in.gov.br · 24/12/2020, Seção 1, p. 98–99" data-pdf="assets/norma-4879.pdf" data-txt="assets/norma-4879.txt">Texto oficial</button><a class="fonte-externa" href="https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=4879" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Diário Oficial da União · in.gov.br</span></div>
+    </article>
+  </div>
+  <div class="norma-grupo"><h3>PRSAC</h3></div>
+  <div class="timeline">
+    <article class="update">
+      <span class="quando">Norma-base · 2021</span>
+      <h3>Resolução CMN nº 4.945, de 15/09/2021</h3>
+      <p>Política de Responsabilidade Social, Ambiental e Climática (PRSAC) e ações para a sua efetividade, com diretor responsável e divulgação pública.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="4945" data-titulo="Resolução CMN nº 4.945, de 15/09/2021" data-fonte="Diário Oficial da União · in.gov.br · 16/09/2021, Seção 1, p. 41–42" data-pdf="assets/norma-4945.pdf" data-txt="assets/norma-4945.txt">Texto oficial</button><a class="fonte-externa" href="https://www.in.gov.br/web/dou/-/resolucao-cmn-n-4.945-de-15-de-setembro-de-2021-345117266" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Diário Oficial da União · in.gov.br</span></div>
+    </article>
+    <article class="update">
+      <span class="quando">Relatório GRSAC · 2021</span>
+      <h3>Resolução BCB nº 139, de 15/09/2021</h3>
+      <p>Divulgação do Relatório de Riscos e Oportunidades Sociais, Ambientais e Climáticas (Relatório GRSAC). O GRSAC é o relatório social, ambiental e climático; o RAS deste aplicativo é a Declaração de Apetite por Riscos.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="139" data-titulo="Resolução BCB nº 139, de 15/09/2021" data-fonte="Diário Oficial da União · in.gov.br · 16/09/2021, Seção 1, p. 43" data-pdf="assets/norma-139.pdf" data-txt="assets/norma-139.txt">Texto oficial</button><a class="fonte-externa" href="https://www.in.gov.br/web/dou/-/resolucao-bcb-n-139-de-15-de-setembro-de-2021-345117355" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Diário Oficial da União · in.gov.br</span></div>
+    </article>
+  </div>
+  <div class="norma-grupo"><h3>PLD/FT e prevenção a fraudes</h3></div>
+  <div class="timeline">
+    <article class="update">
+      <span class="quando">Lei · 1998</span>
+      <h3>Lei nº 9.613, de 03/03/1998</h3>
+      <p>Crimes de lavagem ou ocultação de bens, direitos e valores, prevenção do uso do sistema financeiro para esses ilícitos e criação do Coaf.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="lei-9613" data-titulo="Lei nº 9.613, de 03/03/1998" data-fonte="Presidência da República · planalto.gov.br · texto compilado" data-pdf="" data-txt="assets/norma-lei-9613.txt">Texto oficial</button><a class="fonte-externa" href="https://www.planalto.gov.br/ccivil_03/leis/l9613compilado.htm" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Presidência da República · planalto.gov.br</span></div>
+    </article>
+    <article class="update">
+      <span class="quando">Norma-base · 2020</span>
+      <h3>Circular BCB nº 3.978, de 23/01/2020</h3>
+      <p>Política, procedimentos e controles internos de prevenção à lavagem de dinheiro e ao financiamento do terrorismo: abordagem baseada em risco, conheça seu cliente, monitoramento e comunicação ao Coaf.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="3978" data-titulo="Circular BCB nº 3.978, de 23/01/2020" data-fonte="Banco Central do Brasil · normativos.bcb.gov.br · texto consolidado" data-pdf="assets/norma-3978.pdf" data-txt="assets/norma-3978.txt">Texto oficial</button><a class="fonte-externa" href="https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50905/Circ_3978_v6_L.pdf" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Banco Central do Brasil · normativos.bcb.gov.br</span></div>
+    </article>
+    <article class="update">
+      <span class="quando">Sinais de alerta · 2020</span>
+      <h3>Carta-Circular BCB nº 4.001, de 29/01/2020</h3>
+      <p>Relação de operações e situações que podem configurar indícios de lavagem de dinheiro e de financiamento do terrorismo, passíveis de comunicação ao Coaf.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="4001" data-titulo="Carta-Circular BCB nº 4.001, de 29/01/2020" data-fonte="Banco Central do Brasil · normativos.bcb.gov.br · texto consolidado" data-pdf="assets/norma-4001.pdf" data-txt="assets/norma-4001.txt">Texto oficial</button><a class="fonte-externa" href="https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50911/C_Circ_4001_v4_P.pdf" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Banco Central do Brasil · normativos.bcb.gov.br</span></div>
+    </article>
+    <article class="update">
+      <span class="quando">Sanções da ONU · 2020</span>
+      <h3>Resolução BCB nº 44, de 24/11/2020</h3>
+      <p>Cumprimento das sanções do Conselho de Segurança das Nações Unidas, incluída a indisponibilidade de ativos, nos termos da Lei nº 13.810/2019.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="44" data-titulo="Resolução BCB nº 44, de 24/11/2020" data-fonte="Diário Oficial da União · in.gov.br · 25/11/2020, Seção 1, p. 106" data-pdf="assets/norma-44.pdf" data-txt="assets/norma-44.txt">Texto oficial</button><a class="fonte-externa" href="https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=44" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Diário Oficial da União · in.gov.br</span></div>
+    </article>
+    <article class="update">
+      <span class="quando">Fraudes · 2023</span>
+      <h3>Resolução Conjunta BCB/CMN nº 6, de 23/05/2023</h3>
+      <p>Compartilhamento de dados e informações sobre indícios de fraudes entre as instituições autorizadas a funcionar pelo Banco Central.</p>
+      <div class="norma-acoes"><button type="button" class="texto-oficial" data-norma="conjunta-6" data-titulo="Resolução Conjunta BCB/CMN nº 6, de 23/05/2023" data-fonte="Diário Oficial da União · in.gov.br · 24/05/2023, Seção 1, p. 108–109" data-pdf="assets/norma-conjunta-6.pdf" data-txt="assets/norma-conjunta-6.txt">Texto oficial</button><a class="fonte-externa" href="https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&amp;numero=6" target="_blank" rel="noopener noreferrer">Fonte externa</a><span class="fonte-referencia">Fonte: Diário Oficial da União · in.gov.br</span></div>
+    </article>
+  </div>
+  <div class="fontes">
+    <h3>Fontes oficiais</h3>
+    <p style="color:var(--muted);margin:10px 0 0">Textos e PDFs oficiais incorporados ao aplicativo: Banco Central do Brasil (normativos.bcb.gov.br), Diário Oficial da União (in.gov.br) e Presidência da República (planalto.gov.br), para a Lei nº 9.613/1998. Conteúdo revisado em dezembro de 2026.</p>
+  </div>
+</section>
+
+
+<div class="norma-modal" id="norma-modal" hidden role="dialog" aria-modal="true" aria-labelledby="norma-modal-titulo">
+  <div class="norma-modal-caixa">
+    <div class="norma-modal-topo">
+      <div style="flex:1;min-width:0">
+        <h3 id="norma-modal-titulo"></h3>
+        <p class="fonte" id="norma-modal-fonte"></p>
+      </div>
+      <button type="button" class="norma-fechar" id="norma-fechar" aria-label="Fechar texto oficial">×</button>
+    </div>
+    <div class="norma-modal-acoes">
+      <button type="button" id="norma-ver-texto" aria-pressed="true">Ler texto</button>
+      <button type="button" id="norma-ver-pdf" aria-pressed="false">Ver PDF</button>
+      <a id="norma-pdf-nova-aba" href="#" rel="noopener">Abrir PDF</a>
+    </div>
+    <div class="norma-texto" id="norma-texto" tabindex="0"></div>
+    <iframe class="norma-pdf" id="norma-pdf" title="PDF oficial da norma" hidden></iframe>
+  </div>
+</div>
+<footer>
+  Gerenciamento integrado de riscos (GIR) e RAS (Resolução CMN 4.557/2017) · Controles internos (Resolução CMN 4.968/2021) · PRSAC (Resolução CMN 4.945/2021) · PLD/FT (Lei 9.613/1998 e Circular BCB 3.978/2020).
+</footer>
+</div>
+
+<script>
+var RISCOS = [
+ {tag:"Art. 6º, I", nome:"Risco de crédito", oque:"A possibilidade de o tomador não pagar o que deve — ou pagar atrasado — gerando perda para a instituição.",
+  ex:"Uma empresa financiada perde o principal cliente e para de pagar as parcelas do empréstimo.",
+  alerta:"Atrasos recorrentes, garantias vencidas ou insuficientes e concentração de muitos financiamentos num mesmo setor ou grupo."},
+ {tag:"Art. 6º, II", nome:"Risco de mercado", oque:"Perdas causadas por oscilações de preços e taxas no mercado: juros, câmbio, preços de títulos e de mercadorias.",
+  ex:"A agência tem títulos cuja remuneração cai quando a taxa de juros sobe, reduzindo o resultado da carteira.",
+  alerta:"Posições grandes expostas a uma única variável (dólar, Selic, preço de commodity) sem limite definido."},
+ {tag:"Art. 6º, III", nome:"Risco IRRBB", oque:"O risco de as mudanças nas taxas de juros afetarem o valor e o resultado das operações que não são de negociação — a carteira bancária (empréstimos e captações de longo prazo).",
+  ex:"Financiamentos longos a taxa fixa captados com recursos de custo variável: se os juros sobem, a margem aperta.",
+  alerta:"Descasamento de prazos e taxas entre o que a agência empresta e o que ela capta."},
+ {tag:"Art. 6º, IV", nome:"Risco operacional", oque:"Perdas por falhas de processos, pessoas, sistemas ou eventos externos — erro, fraude, pane, documento extraviado.",
+  ex:"Um pagamento liberado em duplicidade por falha de conferência, ou um contrato assinado sem a garantia exigida.",
+  alerta:"Processo que só uma pessoa conhece, conferências “de memória”, acessos compartilhados e retrabalho frequente."},
+ {tag:"Art. 6º, V", nome:"Risco de liquidez", oque:"Não ter recursos disponíveis para pagar compromissos no prazo, mesmo tendo patrimônio — faltar caixa na hora certa.",
+  ex:"Muitos desembolsos de financiamentos aprovados vencendo no mesmo mês em que uma captação importante vence.",
+  alerta:"Dependência de poucas fontes de captação e descasamento entre vencimentos de entradas e saídas."},
+ {tag:"Art. 6º, VI", nome:"Risco social", oque:"Perdas ligadas à violação de direitos e garantias fundamentais ou a atos lesivos ao interesse comum, associados às atividades da instituição ou dos projetos financiados.",
+  ex:"Financiar empreendimento envolvido em trabalho em condições degradantes ou conflito com comunidades locais.",
+  alerta:"Denúncias trabalhistas, embargos e projetos sem avaliação de impacto sobre pessoas e comunidades."},
+ {tag:"Art. 6º, VII", nome:"Risco ambiental", oque:"Perdas decorrentes da degradação do meio ambiente associada às operações — inclusive o custo de reparar danos de quem foi financiado.",
+  ex:"Um projeto financiado é embargado por desmatamento irregular e para de gerar receita para pagar o financiamento.",
+  alerta:"Licenças ambientais vencidas, autuações e atividades em áreas protegidas sem regularização."},
+ {tag:"Art. 6º, VIII", nome:"Risco climático", oque:"Perdas por eventos do clima (enchente, seca, queimada) e pela transição para uma economia de baixo carbono, que pode desvalorizar atividades e garantias.",
+  ex:"Seca prolongada quebra a safra de produtores financiados; enchente danifica imóveis dados em garantia.",
+  alerta:"Carteira concentrada em região ou cultura muito exposta a eventos extremos, sem seguro ou mitigação."},
+ {tag:"Art. 6º, IX", nome:"Risco país e de transferência", oque:"Perdas ligadas a outro país: o governo estrangeiro impede a transferência de recursos, ou a situação do país compromete quem deve à instituição.",
+  ex:"Uma operação de comércio exterior em que o pagamento fica retido por restrição cambial no país do comprador.",
+  alerta:"Exposição a países em crise, sanções internacionais ou controles de capital."},
+ {tag:"Demais riscos relevantes", nome:"Risco de integridade", oque:"Envolvimento em corrupção, fraude, conflito de interesses ou conduta antiética que gera perda financeira, sanção e dano à reputação.",
+  ex:"Aprovar financiamento de empresa ligada a parente sem declarar o conflito, ou aceitar vantagem de cliente.",
+  alerta:"Pedidos para “pular etapa”, presentes de fornecedores e decisões sem registro nem justificativa."},
+ {tag:"Demais riscos relevantes", nome:"Risco cibernético", oque:"Ataques e falhas de tecnologia que vazam dados, param sistemas ou desviam recursos — parte do risco operacional, com atenção crescente do regulador.",
+  ex:"E-mail falso de “fornecedor” com boleto adulterado, ou ransomware que trava os sistemas da agência.",
+  alerta:"Senhas fracas ou compartilhadas, sistemas sem atualização e cliques em links desconhecidos."},
+ {tag:"Demais riscos relevantes", nome:"PLD/FT — lavagem de dinheiro e financiamento do terrorismo", oque:"Ser usado, sem perceber, para dar aparência legal a dinheiro de origem criminosa ou para financiar terrorismo.",
+  ex:"Cliente que movimenta valores incompatíveis com a renda declarada ou usa terceiros para operar a conta.",
+  alerta:"Documentação incompleta, beneficiário final obscuro e operações sem justificativa econômica aparente."}
+];
+
+var CONTROLES = [
+ {n:"1", nome:"Cultura de controle", oque:"Todo mundo sabe suas responsabilidades, conhece o código de ética e tem o dever de reportar problemas, desvios e violações. Metas não podem incentivar risco acima do aprovado.",
+  ex:"Você percebe um erro num processo e comunica ao gestor sem medo de punição — reportar é o comportamento esperado."},
+ {n:"2", nome:"Identificação e avaliação de riscos", oque:"Avaliar continuamente fatores internos e externos que afetam os objetivos, atualizar os controles diante de riscos novos e analisar o potencial de fraude em todos os níveis.",
+  ex:"Ao lançar uma linha de financiamento nova, a área mapeia antes onde pode haver erro, fraude ou inadimplência."},
+ {n:"3", nome:"Atividades de controle e segregação de funções", oque:"Políticas e procedimentos, aprovações para operações sensíveis, reconciliações, controle físico de ativos e separação de quem executa, aprova e registra — para ninguém controlar o próprio trabalho.",
+  ex:"Quem analisa o crédito não é quem libera o pagamento; quem cadastra o fornecedor não aprova a nota."},
+ {n:"4", nome:"Informação e comunicação", oque:"Informações relevantes, confiáveis e tempestivas circulando para quem decide — e canais para comunicar desvios, inclusive com testes periódicos de segurança dos sistemas.",
+  ex:"Relatórios de inadimplência e de exceções chegam à diretoria no prazo, com dados conferidos na fonte."},
+ {n:"5", nome:"Monitoramento", oque:"Acompanhamento contínuo e avaliações periódicas para verificar se os controles funcionam e corrigir deficiências com prazo e responsável.",
+  ex:"Auditoria interna testa se as conferências previstas estão mesmo sendo feitas — e cobra o plano de correção."},
+ {n:"§", nome:"Relatório anual (art. 6º)", oque:"Todo ano, o acompanhamento dos controles vira relatório com a avaliação da efetividade, as deficiências encontradas, recomendações e cronograma de saneamento. Vai ao conselho ou à diretoria e às auditorias, e fica à disposição do Banco Central por cinco anos.",
+  ex:"A deficiência apontada no ano anterior precisa aparecer com o que foi feito para corrigi-la."},
+ {n:"§", nome:"Diretor responsável (art. 10)", oque:"A instituição designa, perante o Banco Central, um diretor responsável pelo cumprimento da resolução. Controle interno tem dono na alta administração — não é tarefa só da área técnica.",
+  ex:"Em fiscalização, é esse diretor que responde pelo sistema de controles internos da agência."}
+];
+
+var SLIDES = [
+ {k:"Abertura", t:"Controle interno e gestão de riscos", p:"Por que uma agência de fomento precisa dos dois — e qual é o papel de cada colaborador."},
+ {k:"O contexto", t:"O dinheiro precisa voltar para financiar de novo", p:"Agência de fomento empresta para desenvolver a região. Se o risco não é gerenciado e o controle falha, o recurso se perde — e quem deixa de ser financiado é o próximo empreendedor."},
+ {k:"CMN 4.557/2017", t:"Gestão de riscos: enxergar antes", ul:["Estrutura permanente e integrada de gerenciamento de riscos","Apetite por riscos (RAS) definido pela alta administração","Diretor de riscos, comitê e testes de estresse","Identificar, medir, monitorar, controlar e mitigar"]},
+ {k:"CMN 4.557/2017 · art. 6º", t:"Os riscos que a norma manda gerenciar", ul:["Crédito, mercado, IRRBB, operacional e liquidez","Social, ambiental e climático","País e transferência","E os demais relevantes: integridade, cibernético, PLD/FT"]},
+ {k:"Exemplo prático", t:"Um financiamento, vários riscos juntos", p:"Financiar uma agroindústria envolve crédito (vai pagar?), climático (seca na região?), ambiental (licença em dia?), operacional (contrato e garantia corretos?) e integridade (há conflito de interesses?). Risco raramente vem sozinho."},
+ {k:"CMN 4.557/2017 · GIR", t:"GIR: todos os riscos, uma visão só", ul:["Estrutura de gerenciamento contínuo e integrado de riscos","Efeitos das interações entre os riscos, inclusive com o risco de PLD/FT","Proporcional ao porte, ao modelo de negócio e à exposição aos riscos","Postura prospectiva: olhar para a frente, não só para o passado"]},
+ {k:"GIR na prática", t:"O ciclo que não para", ul:["Identificar, mensurar, avaliar, monitorar e reportar","Controlar e mitigar, com limites ligados ao apetite da RAS","Estrutura de gerenciamento de capital ao lado: plano de capital e plano de contingência","Risco novo identificado antes de lançar produto ou mudar processo"]},
+ {k:"GIR · Governança e estresse", t:"Quem decide, quem questiona, quem testa", ul:["Conselho fixa o apetite, aprova políticas e limites e promove a cultura de riscos","Comitê de riscos avalia o apetite de forma integrada e supervisiona o CRO","CRO: diretor de riscos, unidade segregada das áreas de negócio","Testes de estresse: sensibilidade, cenários e teste reverso revisam apetite e limites"]},
+ {k:"CMN 4.968/2021", t:"Controles internos: evitar o erro e a fraude", ul:["Sistema proporcional ao porte e ao perfil da instituição","Três objetivos: desempenho, informação e conformidade","Relatório anual e diretor responsável perante o BCB"]},
+ {k:"CMN 4.968/2021 · art. 5º", t:"As cinco frentes do controle interno", ul:["1. Cultura de controle","2. Identificação e avaliação de riscos","3. Atividades de controle e segregação de funções","4. Informação e comunicação","5. Monitoramento"]},
+ {k:"No dia a dia", t:"Controle interno é o que você já faz — bem feito", ul:["Conferir antes de assinar e registrar o que foi feito","Não compartilhar senha nem acesso","Separar quem pede, quem aprova e quem paga","Reportar erro e desvio sem medo"]},
+ {k:"Sinais de alerta", t:"Quando parar e perguntar", ul:["Pedido para “pular uma etapa” ou assinar sem ler","Pressa incomum e pressão para não registrar","Documento incompleto ou garantia vencida","Operação sem justificativa econômica clara"]},
+ {k:"CMN 4.945/2021 · PRSAC", t:"PRSAC: responsabilidade que orienta o negócio", ul:["Princípios e diretrizes sociais, ambientais e climáticos","Ações implementadas, monitoradas e avaliadas","Diretor responsável, aprovação do conselho e divulgação no site","Revisão no mínimo a cada três anos"]},
+ {k:"PRSAC na prática", t:"Crédito que desenvolve sem deixar impacto de lado", p:"Ao financiar o pequeno negócio, a agricultura familiar ou a energia renovável, a agência avalia também os impactos sobre pessoas, meio ambiente e clima — antes de liberar o crédito."},
+ {k:"CMN 4.557/2017 · RAS", t:"RAS: quanto risco a instituição aceita correr", ul:["Capacidade: o máximo suportável sem pôr a instituição em perigo","Apetite: o nível escolhido para cumprir a missão","Tolerância: a margem de variação aceita em torno do apetite","Níveis definidos por tipo de risco, quantitativos ou qualitativos"]},
+ {k:"RAS na prática", t:"Do apetite nascem limites — e exceção se reporta", p:"Limites e alçadas mantêm a exposição dentro do nível aprovado pelo conselho. Estourou um limite, é exceção: reporta, trata e só continua com autorização. Nenhuma meta pode incentivar risco acima do apetite."},
+ {k:"Lei 9.613/1998 · PLD/FT", t:"PLD/FT: não deixar a instituição ser usada", ul:["Lavagem em três fases: colocação, ocultação e integração","Política e controles proporcionais ao risco (Circular BCB 3.978/2020)","Conheça seu cliente e o beneficiário final","Monitoramento, análise e comunicação ao Coaf, com sigilo"]},
+ {k:"PLD/FT na prática", t:"Sinal de alerta não é condenação — é para analisar", ul:["Valores fracionados ou incompatíveis com a capacidade","Muito dinheiro em espécie e pressa incomum","Terceiros sem relação com o projeto","Recusa em explicar a origem dos recursos"]},
+ {k:"Fechamento", t:"Risco gerenciado, controle funcionando", p:"Gestão de riscos decide quanto risco a agência aceita correr. Controle interno garante que, no caminho, ninguém se desvie. Os dois juntos protegem a instituição, o cliente e a sua assinatura."}
+];
+
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+
+document.getElementById("grid-riscos").innerHTML = RISCOS.map(function(r){
+  return '<article class="card" id="risco-'+RISCOS.indexOf(r)+'" data-busca="'+esc((r.nome+" "+r.oque+" "+r.ex).toLowerCase())+'">'
+    +'<span class="tag">'+esc(r.tag)+'</span><h3>'+esc(r.nome)+'</h3><p>'+esc(r.oque)+'</p>'
+    +'<div class="ex"><b>Exemplo na agência</b>'+esc(r.ex)+'</div>'
+    +'<p class="alerta"><b>Sinal de alerta:</b> '+esc(r.alerta)+'</p></article>';
+}).join("");
+
+document.getElementById("grid-controles").innerHTML = CONTROLES.map(function(c){
+  return '<article class="card" id="controle-'+CONTROLES.indexOf(c)+'"><span class="num">'+esc(c.n)+'</span><h3>'+esc(c.nome)+'</h3><p>'+esc(c.oque)+'</p>'
+    +'<div class="ex"><b>Na prática</b>'+esc(c.ex)+'</div></article>';
+}).join("");
+
+document.getElementById("busca-risco").addEventListener("input", function(e){
+  var q = e.target.value.trim().toLowerCase(), visiveis = 0;
+  document.querySelectorAll("#grid-riscos .card").forEach(function(card){
+    var show = !q || card.getAttribute("data-busca").indexOf(q) !== -1;
+    card.style.display = show ? "" : "none";
+    if (show) visiveis++;
+  });
+  document.getElementById("sem-resultado").style.display = visiveis ? "none" : "block";
+});
+
+/* Navegação entre seções */
+function goTo(id){
+  document.querySelectorAll("section.page").forEach(function(s){ s.classList.toggle("active", s.id === id); });
+  document.querySelectorAll("nav.tabs button").forEach(function(b){
+    b.setAttribute("aria-selected", b.getAttribute("data-page") === id ? "true" : "false");
+  });
+  if (id !== "videos") document.querySelectorAll("video").forEach(function(v){ v.pause(); });
+  var abaAtiva = document.querySelector('nav.tabs button[data-page="' + id + '"]');
+  if (abaAtiva && abaAtiva.scrollIntoView) abaAtiva.scrollIntoView({block:"nearest", inline:"center"});
+  window.scrollTo({top:0});
+  try { history.replaceState(null, "", "#" + id); } catch(e){}
+}
+document.querySelectorAll("nav.tabs button").forEach(function(b){
+  b.addEventListener("click", function(){ goTo(b.getAttribute("data-page")); });
+});
+document.querySelectorAll("[data-go]").forEach(function(b){
+  b.addEventListener("click", function(){ goTo(b.getAttribute("data-go")); });
+});
+var inicial = location.hash.replace("#","");
+if (inicial === "temas") goTo("prsac");
+else if (["riscos","controles","gir","prsac","ras","pldft","videos","slides","quiz","glossario","trilha","atualizacoes"].indexOf(inicial) !== -1) goTo(inicial);
+
+/* Vídeos: alternar versão */
+document.querySelectorAll(".versoes button").forEach(function(b){
+  b.addEventListener("click", function(){
+    var v = document.getElementById(b.getAttribute("data-video"));
+    var tocando = !v.paused;
+    v.src = b.getAttribute("data-src");
+    if (b.getAttribute("data-poster")) v.poster = b.getAttribute("data-poster");
+    v.load();
+    if (tocando) v.play();
+    document.getElementById(b.getAttribute("data-desc")).textContent = b.getAttribute("data-texto");
+    b.parentElement.querySelectorAll("button").forEach(function(x){
+      x.setAttribute("aria-pressed", x === b ? "true" : "false");
+    });
+  });
+});
+
+/* Slides */
+var deck = document.getElementById("deck");
+deck.innerHTML = SLIDES.map(function(s, i){
+  var corpo = s.ul ? "<ul>" + s.ul.map(function(li){ return "<li>"+esc(li)+"</li>"; }).join("") + "</ul>"
+                   : "<p>"+esc(s.p)+"</p>";
+  return '<div class="slide'+(i===0?" on":"")+'"><span class="k">'+esc(s.k)+'</span><h3>'+esc(s.t)+'</h3>'+corpo+'</div>';
+}).join("");
+var dots = document.getElementById("slide-dots");
+dots.innerHTML = SLIDES.map(function(s, i){
+  return '<button aria-label="Ir para o slide '+(i+1)+'"'+(i===0?' aria-current="true"':"")+'>'+(i+1)+'</button>';
+}).join("");
+var atual = 0;
+function showSlide(i){
+  atual = Math.max(0, Math.min(SLIDES.length - 1, i));
+  deck.querySelectorAll(".slide").forEach(function(s, j){ s.classList.toggle("on", j === atual); });
+  dots.querySelectorAll("button").forEach(function(d, j){
+    if (j === atual) d.setAttribute("aria-current","true"); else d.removeAttribute("aria-current");
+  });
+  document.getElementById("slide-progress").style.width = ((atual + 1) / SLIDES.length * 100) + "%";
+  document.getElementById("slide-contador").textContent = (atual + 1) + " de " + SLIDES.length;
+  document.getElementById("slide-prev").disabled = atual === 0;
+  document.getElementById("slide-next").disabled = atual === SLIDES.length - 1;
+}
+document.getElementById("slide-prev").addEventListener("click", function(){ showSlide(atual - 1); });
+document.getElementById("slide-next").addEventListener("click", function(){ showSlide(atual + 1); });
+dots.querySelectorAll("button").forEach(function(d, i){
+  d.addEventListener("click", function(){ showSlide(i); });
+});
+document.addEventListener("keydown", function(e){
+  if (!document.getElementById("slides").classList.contains("active")) return;
+  if (e.key === "ArrowRight") showSlide(atual + 1);
+  if (e.key === "ArrowLeft") showSlide(atual - 1);
+});
+showSlide(0);
+/* ===== PRSAC, RAS e PLD/FT ===== */
+var TEMAS = [
+ {id:"prsac", tema:"PRSAC", ref:"Resolução CMN 4.945/2021", intro:"A Política de Responsabilidade Social, Ambiental e Climática orienta como a instituição faz negócios, cuidando de pessoas, meio ambiente e clima.", cards:[
+  {nome:"O que é a PRSAC", oque:"Um conjunto de princípios e diretrizes: o compromisso escrito de considerar os impactos sociais, ambientais e climáticos ao emprestar, contratar e atender. Vale para instituições dos segmentos S1 a S5, de forma proporcional ao porte, ao modelo de negócio e à exposição a esses riscos.",
+   ex:"Antes de financiar um empreendimento, a agência avalia também o efeito dele sobre trabalhadores, comunidade, meio ambiente e clima — não só a capacidade de pagamento.",
+   alerta:"Tratar a PRSAC como papel na gaveta: ela precisa aparecer nas decisões do dia a dia e considerar as partes interessadas, do cliente à comunidade impactada."},
+  {nome:"Ações, governança e revisão", oque:"Política sem ação não vale: a instituição implementa ações, monitora continuamente e avalia a efetividade com critérios claros e verificáveis. Há um diretor responsável; o comitê é obrigatório no S1 e no S2 e facultativo no S3, S4 e S5. O conselho aprova e revisa no mínimo a cada três anos, ou antes diante de mudança relevante.",
+   ex:"A agência define ações ligadas ao crédito que concede, acompanha os resultados e leva a avaliação à diretoria ou ao conselho.",
+   alerta:"Ação sem critério verificável e sem monitoramento não comprova efetividade — e a revisão não pode passar de três anos."},
+  {nome:"Transparência e ligação com os riscos", oque:"A PRSAC, as ações e os critérios de avaliação são divulgados no site, em local único e fácil de achar. Ela se conecta ao gerenciamento dos riscos social, ambiental e climático da Resolução CMN 4.557/2017.",
+   ex:"Financiar o pequeno negócio que gera emprego, a agricultura familiar sustentável e a energia renovável, avaliando impactos antes de liberar o crédito.",
+   alerta:"Impacto não avaliado vira risco: embargo, conflito com a comunidade ou dano climático podem travar o projeto e o pagamento do financiamento."}
+ ]},
+ {id:"ras", tema:"RAS — apetite a riscos", ref:"Resolução CMN 4.557/2017 · art. 5º", intro:"A Declaração de Apetite por Riscos registra os tipos e níveis de risco que a instituição aceita assumir para cumprir sua missão.", cards:[
+  {nome:"Capacidade, apetite e tolerância", oque:"Três medidas diferentes. Capacidade é o máximo de risco que a instituição suporta sem se pôr em perigo. Apetite é o nível que ela escolhe assumir. Tolerância é a margem de variação aceita em torno desse nível. Apetite não é coragem nem medo: zero risco é não financiar ninguém; risco sem limite põe a instituição em perigo.",
+   ex:"A agência pode financiar o pequeno negócio e a agricultura familiar, mas dentro de um teto de inadimplência e de concentração por setor.",
+   alerta:"Confundir apetite com capacidade: operar no limite máximo suportável não deixa margem para imprevisto."},
+  {nome:"Como a RAS é elaborada e aprovada", oque:"A elaboração considera os riscos que a instituição aceita assumir, sua capacidade de gerenciá-los com prudência, os objetivos estratégicos e a competitividade e o ambiente regulatório. O apetite é definido por tipo de risco — crédito, mercado, liquidez, operacional, social, ambiental, climático e outros — em níveis quantitativos ou qualitativos. Quem fixa e revisa é o conselho de administração, com apoio do comitê de riscos, da diretoria e do diretor de riscos.",
+   ex:"Para cada tipo de risco, um nível claro: quanto de concentração num setor, quanta exposição a um cliente, que tipo de operação não se faz.",
+   alerta:"Nenhuma meta pode incentivar risco acima do apetite aprovado — meta que empurra para fora da RAS é sinal de alerta."},
+  {nome:"Limites, exceções e monitoramento", oque:"Do apetite nascem limites e alçadas que mantêm a exposição dentro do nível aprovado. Políticas, estratégias e limites da estrutura de riscos devem ser compatíveis com a RAS. Exposições e exceções são monitoradas e reportadas à diretoria e ao conselho, e os testes de estresse alimentam a revisão do apetite.",
+   ex:"Estourou um limite de concentração? É exceção: reporta, trata e só continua com autorização de quem pode aprovar.",
+   alerta:"Exceção que vira rotina sem registro nem autorização significa, na prática, apetite maior do que o aprovado."}
+ ]},
+ {id:"pldft", tema:"PLD/FT", ref:"Lei 9.613/1998 · Circular BCB 3.978/2020 · Carta-Circular BCB 4.001/2020", intro:"Prevenção à lavagem de dinheiro e ao financiamento do terrorismo: impedir que a instituição seja usada para esconder dinheiro de crime ou financiar atos terroristas.", cards:[
+  {nome:"As três fases da lavagem", oque:"Colocação: o dinheiro ilícito entra no sistema. Ocultação: transferências e operações embaralham o caminho para esconder a origem. Integração: o dinheiro volta com aparência de recurso limpo. A base legal é a Lei 9.613/1998; a Circular BCB 3.978/2020 organiza política, procedimentos e controles, e a Carta-Circular BCB 4.001/2020 traz exemplos de indícios.",
+   ex:"Recurso de origem criminosa entra como se fosse receita de uma empresa financiada e depois circula entre contas até parecer faturamento normal.",
+   alerta:"Operação sem justificativa econômica aparente pode ser uma das fases acontecendo na sua frente."},
+  {nome:"Política baseada em risco e conheça seu cliente", oque:"A política de PLD/FT é aprovada, atualizada e compatível com o risco, com diretor formalmente responsável e avaliação interna de risco mostrando onde reforçar os controles. Conhecer o cliente é validar quem ele é, sua atividade, renda ou faturamento, a origem dos recursos e o beneficiário final — quem realmente controla a empresa. Maior risco, atenção reforçada, inclusive com pessoas expostas politicamente (PEP).",
+   ex:"Num financiamento a uma empresa, conferir sócios, beneficiário final e se o faturamento declarado combina com o valor e o objeto do crédito.",
+   alerta:"Cadastro incompleto, beneficiário final obscuro e documento aceito sem conferência abrem a porta para o uso indevido da instituição."},
+  {nome:"Sinais de alerta, análise e comunicação ao Coaf", oque:"Sinais de alerta: valores fracionados, movimentação incompatível com a capacidade, muito dinheiro em espécie, pressa incomum, terceiros sem relação com o projeto e recusa em explicar a origem dos recursos. Alerta não é condenação: é analisado e registrado em dossiê; confirmada a suspeita, comunica-se ao Coaf até o dia útil seguinte à decisão, sem avisar os envolvidos. Registros ficam guardados por dez anos, e há avaliação anual de efetividade.",
+   ex:"Cliente fraciona depósitos e não explica a origem: você registra, escala internamente e não comenta a análise com ele.",
+   alerta:"Nunca avise o cliente sobre análise ou comunicação ao Coaf, não complete informação por ele e não tome atalho no cadastro."}
+ ]},
+ {id:"gir", tema:"GIR", ref:"Resolução CMN 4.557/2017", intro:"A estrutura de gerenciamento contínuo e integrado de riscos: todos os riscos vistos em conjunto, com apetite, limites, governança e capital compatível com os riscos assumidos.", cards:[
+  {nome:"O que é o GIR", oque:"Gerenciamento Integrado de Riscos é a estrutura permanente que a Resolução CMN 4.557/2017 exige para cuidar de todos os riscos de forma contínua e integrada — não risco por risco, em gavetas separadas. A estrutura deve ser compatível com o modelo de negócio, proporcional à dimensão e à relevância da exposição aos riscos, adequada ao perfil de riscos da instituição e capaz de avaliar os efeitos das condições macroeconômicas e dos mercados. E deve olhar para a frente: postura prospectiva, antecipando o que pode acontecer.",
+   ex:"Ao decidir financiar um setor inteiro da região, a agência avalia em conjunto crédito, clima, liquidez, concentração e capital — antes de assumir a exposição, não depois do prejuízo.",
+   alerta:"GIR não é só um relatório nem tarefa de uma área só: é a forma de decidir quanto risco assumir, com quem decide enxergando o conjunto."},
+  {nome:"Duas estruturas: riscos e capital", oque:"A resolução pede duas estruturas lado a lado: a de gerenciamento contínuo e integrado de riscos e a de gerenciamento contínuo de capital. Gerenciar capital é monitorar e controlar o capital mantido, avaliar quanto capital é necessário para fazer face aos riscos e planejar metas e necessidade de capital conforme os objetivos estratégicos. A estrutura de capital prevê políticas, sistemas, avaliação dos impactos dos testes de estresse, plano de capital com horizonte mínimo de três anos, plano de contingência de capital e avaliação da adequação do capital.",
+   ex:"Crescer a carteira de financiamentos consome capital: o plano de capital mostra se o crescimento cabe, considerando inclusive os termos da RAS.",
+   alerta:"Assumir risco sem capital compatível é o caminho para a instituição não suportar as perdas quando elas vierem."},
+  {nome:"Integração: a visão consolidada", oque:"O gerenciamento deve ser integrado: identificar, mensurar, avaliar, monitorar, reportar, controlar e mitigar os efeitos adversos das interações entre os riscos — inclusive a interação com o risco de os produtos e serviços serem usados para lavagem de dinheiro ou financiamento do terrorismo. Na gestão isolada, cada risco parece pequeno; na visão consolidada, aparece o efeito somado: um evento puxa o outro.",
+   ex:"Uma seca prolongada quebra a safra (risco climático), os produtores atrasam (risco de crédito), o caixa aperta (risco de liquidez) e a terra dada em garantia desvaloriza — tudo ao mesmo tempo, na mesma carteira.",
+   alerta:"Concentração no mesmo setor, região ou mercadoria faz vários clientes sofrerem juntos: quem olha só a operação isolada subestima a perda total."},
+  {nome:"Apetite por riscos e limites", oque:"Os níveis de apetite por riscos ficam documentados na RAS, discriminados por tipo de risco. As políticas e estratégias de gerenciamento estabelecem limites e procedimentos para manter a exposição dentro desses níveis, com rastreamento e reporte tempestivo de exceções às políticas, aos limites e ao apetite. Exceção, quando necessária, é autorizada pelo conselho de administração — e a remuneração não pode incentivar comportamento incompatível com o apetite aprovado.",
+   ex:"Teto de concentração por setor, limite de exposição por cliente ou grupo e alçadas de aprovação mantêm a carteira dentro do nível que a alta administração aprovou.",
+   alerta:"Limite estourado sem reporte nem autorização significa, na prática, exposição maior do que a aprovada na RAS."},
+  {nome:"O ciclo: do identificar ao mitigar", oque:"A estrutura de gerenciamento de riscos deve identificar, mensurar, avaliar, monitorar, reportar, controlar e mitigar cada risco relevante. Isso inclui identificar previamente os riscos de novos produtos e serviços, de mudanças relevantes em produtos, processos, sistemas e modelo de negócio e de alterações nas perspectivas macroeconômicas. Relatórios gerenciais tempestivos levam à diretoria, ao comitê de riscos e ao conselho as exposições agregadas, a aderência à RAS e aos limites, as ações de mitigação e a disseminação da cultura de riscos.",
+   ex:"Antes de lançar uma linha de crédito nova, mapeiam-se os riscos; depois, acompanham-se inadimplência e concentração, reporta-se à diretoria e ajustam-se limites, garantias ou critérios.",
+   alerta:"Identificar o risco e não controlar, mitigar nem reportar não é gerenciar: o ciclo é contínuo, não uma foto tirada uma vez por ano."},
+  {nome:"Testes de estresse", oque:"O programa de testes de estresse identifica vulnerabilidades simulando eventos adversos. Na análise de sensibilidade, varia um parâmetro relevante; na análise de cenários, vários parâmetros variam juntos, de forma coerente, ao longo de um período; no teste de estresse reverso, parte-se de um nível de perda, capital ou liquidez — inclusive o de inviabilidade — para descobrir que eventos levariam até lá. Os resultados entram nas decisões estratégicas, na revisão do apetite, das políticas e dos limites e na avaliação de capital e liquidez. Diretoria e conselho participam ativamente e aprovam os cenários.",
+   ex:"E se a seca vier junto com alta de juros e o dobro de inadimplência? O teste mostra se capital e liquidez aguentam — e o que mudar antes.",
+   alerta:"Cenário leve demais não testa nada; e a baixa probabilidade de um cenário, sozinha, não é motivo para excluí-lo do programa."},
+  {nome:"Governança e papéis", oque:"O conselho de administração fixa e revisa os níveis de apetite na RAS, aprova e revisa ao menos uma vez por ano políticas, estratégias, limites, programa de testes de estresse e plano de capital, assegura recursos e promove a cultura de gerenciamento de riscos. O comitê de riscos avalia o apetite considerando os riscos individualmente e de forma integrada, supervisiona o CRO e a observância da RAS pela diretoria. O CRO é o diretor de gerenciamento de riscos, responsável por unidade específica segregada das áreas de negócio e da auditoria interna, com independência para se reportar diretamente ao comitê, ao principal executivo e ao conselho. À diretoria cabe conduzir, conforme as políticas aprovadas, as atividades que implicam assunção de riscos. Sem conselho de administração, suas competências passam à diretoria.",
+   ex:"Uma proposta que concentra exposição num único grupo sobe para decisão com parecer independente da área de riscos — não só com a defesa de quem quer fechar a operação.",
+   alerta:"Quem assume o risco não pode ser o único a avaliar o próprio risco: segregação e independência protegem a decisão."},
+  {nome:"Cultura de riscos e o seu papel", oque:"O apetite documentado na RAS, sua conexão com as decisões rotineiras, os procedimentos de reporte de não observância e as políticas, estratégias, processos e limites devem ser disseminados a todo o pessoal, em seus diversos níveis, inclusive prestadores de serviços terceirizados relevantes, por processo estruturado de comunicação. Papéis e responsabilidades de gerenciamento de riscos ficam documentados para cada nível, e as áreas que assumem riscos devem ter profissionais tecnicamente qualificados em quantidade suficiente.",
+   ex:"Você percebe que um setor está perto do limite de concentração, ou que um documento não combina com a operação: reporta antes da liberação, pelo canal previsto.",
+   alerta:"Saber do limite e não reportar a exceção, ou deixar a meta falar mais alto que o apetite aprovado, enfraquece toda a estrutura."}
+ ]}
+];
+TEMAS.forEach(function(t, ti){
+  document.getElementById("grid-" + t.id).innerHTML = t.cards.map(function(c, ci){
+    return '<article class="card" id="tema-'+ti+'-'+ci+'"><span class="tag">'+esc(t.tema)+'</span><h3>'+esc(c.nome)+'</h3><p>'+esc(c.oque)+'</p>'
+      + '<div class="ex"><b>Exemplo na agência</b>'+esc(c.ex)+'</div>'
+      + '<p class="alerta"><b>Ponto de atenção:</b> '+esc(c.alerta)+'</p></article>';
+  }).join("");
+});
+
+/* ===== Glossário ===== */
+var GLOSSARIO = [
+ ["Apetite por riscos","Nível e tipos de risco que a instituição escolhe assumir para cumprir sua missão, registrado na RAS."],
+ ["Beneficiário final","Pessoa natural que, em última instância, possui, controla ou se beneficia de uma empresa ou operação — quem realmente está por trás dela."],
+ ["Capacidade de risco","Máximo de risco que a instituição suporta sem se pôr em perigo. O apetite deve ficar abaixo dela."],
+ ["Coaf","Conselho de Controle de Atividades Financeiras: recebe as comunicações de operações suspeitas de lavagem de dinheiro e financiamento do terrorismo."],
+ ["Comitê de riscos","Colegiado que avalia os níveis de apetite por riscos de forma integrada, supervisiona o CRO e a observância da RAS pela diretoria (Resolução CMN 4.557/2017, art. 45)."],
+ ["CRO — diretor de riscos","Diretor responsável pela unidade específica de gerenciamento de riscos, segregada das áreas de negócio, com reporte independente ao comitê de riscos e ao conselho (Resolução CMN 4.557/2017, art. 44)."],
+ ["Estrutura de gerenciamento de capital","Estrutura que monitora e controla o capital, avalia a necessidade de capital diante dos riscos e planeja metas, com plano de capital e plano de contingência (Resolução CMN 4.557/2017, arts. 39 e 40)."],
+ ["GIR — gerenciamento integrado de riscos","Estrutura de gerenciamento contínuo e integrado de riscos: todos os riscos e suas interações vistos em conjunto, do identificar ao mitigar (Resolução CMN 4.557/2017, arts. 2º e 6º)."],
+ ["IRRBB","Risco de taxa de juros da carteira bancária: efeito das mudanças de juros sobre operações que não são de negociação, como empréstimos e captações de longo prazo."],
+ ["KYC — conheça seu cliente","Procedimentos para identificar e validar o cliente, sua atividade, renda ou faturamento, origem dos recursos e beneficiário final."],
+ ["Limite de risco","Teto que mantém a exposição dentro do apetite aprovado. Ultrapassar é exceção e precisa ser reportado e autorizado."],
+ ["PEP — pessoa exposta politicamente","Pessoa que exerce ou exerceu função pública relevante, e seus relacionados, que exige atenção reforçada em PLD/FT."],
+ ["PLD/FT","Prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Lei 9.613/1998 e Circular BCB 3.978/2020)."],
+ ["PRSAC","Política de Responsabilidade Social, Ambiental e Climática (Resolução CMN 4.945/2021): princípios e diretrizes que orientam negócios, atividades e processos."],
+ ["RAS","Declaração de Apetite por Riscos (Resolução CMN 4.557/2017): registra quanto risco a instituição aceita correr, por tipo de risco."],
+ ["Risco climático","Perdas por eventos do clima, como enchente e seca, e pela transição para uma economia de baixo carbono."],
+ ["Risco de crédito","Possibilidade de o tomador não pagar o que deve, ou pagar atrasado, gerando perda para a instituição."],
+ ["Risco de liquidez","Não ter recursos disponíveis para pagar compromissos no prazo, mesmo tendo patrimônio — faltar caixa na hora certa."],
+ ["Risco operacional","Perdas por falhas de processos, pessoas, sistemas ou eventos externos: erro, fraude, pane, documento extraviado."],
+ ["Segregação de funções","Separar quem executa, quem aprova e quem registra, para ninguém controlar o próprio trabalho."],
+ ["Teste de estresse","Simulação de cenários adversos para avaliar se a instituição suporta perdas e para revisar apetite, políticas e limites."],
+ ["Tolerância a riscos","Margem de variação aceita em torno do nível de apetite definido na RAS."]
+];
+function renderGlossario(q){
+  var lista = GLOSSARIO.slice().sort(function(a,b){ return a[0].localeCompare(b[0],"pt-BR"); })
+    .filter(function(g){ return !q || normalizar(g[0]+" "+g[1]).indexOf(q) !== -1; });
+  document.getElementById("grid-glossario").innerHTML = lista.map(function(g){
+    return '<article class="termo" id="termo-'+slug(g[0])+'"><h3>'+esc(g[0])+'</h3><p>'+esc(g[1])+'</p></article>';
+  }).join("");
+  document.getElementById("glossario-vazio").style.display = lista.length ? "none" : "block";
+}
+document.getElementById("busca-glossario").addEventListener("input", function(e){
+  renderGlossario(normalizar(e.target.value.trim()));
+});
+
+/* ===== Quiz ===== */
+var QUIZ = {
+ "Riscos":[
+  {p:"Um produtor financiado perde a safra numa seca prolongada e para de pagar. Que riscos aparecem juntos?", o:["Só risco de mercado","Risco climático e risco de crédito","Só risco país"], c:1, e:"O evento climático (seca) afeta a capacidade de pagamento, virando também risco de crédito. Risco raramente vem sozinho."},
+  {p:"O que é risco de liquidez?", o:["O tomador não pagar o empréstimo","Faltar caixa para pagar compromissos no prazo, mesmo tendo patrimônio","Oscilação do preço de um título"], c:1, e:"Liquidez é ter recurso disponível na hora certa. Patrimônio sem caixa não paga compromisso vencendo."},
+  {p:"Qual destes é um sinal de alerta de risco operacional?", o:["Processo que só uma pessoa conhece e conferência “de memória”","Carteira diversificada por setor","Garantia avaliada e registrada"], c:0, e:"Dependência de uma pessoa e conferência sem registro são terreno fértil para erro e fraude."}
+ ],
+ "Controles":[
+  {p:"Quem analisa o crédito também libera o pagamento. Isso fere qual frente de controle?", o:["Cultura de controle","Segregação de funções","Informação e comunicação"], c:1, e:"Quem executa, aprova e registra devem ser pessoas diferentes, para ninguém controlar o próprio trabalho."},
+  {p:"Você percebe um erro num processo. Pela cultura de controle, o esperado é…", o:["Esconder para não gerar problema","Reportar ao gestor, sem medo de punição","Corrigir sem registrar nada"], c:1, e:"Reportar problemas e desvios é dever de todos e comportamento esperado na cultura de controle."},
+  {p:"O relatório anual de controles internos (art. 6º da CMN 4.968/2021) deve trazer…", o:["Só os resultados financeiros do ano","Avaliação da efetividade, deficiências, recomendações e cronograma de saneamento","A lista de clientes inadimplentes"], c:1, e:"Ele acompanha a efetividade dos controles e o que será feito para corrigir as deficiências, com prazo."}
+ ],
+ "GIR":[
+  {p:"Uma seca quebra a safra, os produtores atrasam os pagamentos, o caixa aperta e a garantia desvaloriza. O que o GIR enxerga nesse caso?", o:["Quatro problemas sem relação entre si","As interações entre os riscos: climático, crédito e liquidez se somando na mesma carteira","Apenas risco operacional"], c:1, e:"Gerenciamento integrado é olhar os efeitos das interações entre os riscos, não cada um em sua gaveta."},
+  {p:"No teste de estresse reverso, o exercício parte de…", o:["Um cenário leve, para confirmar que está tudo bem","Um nível de perda, capital ou liquidez — inclusive o de inviabilidade — para descobrir que eventos levariam até lá","Apenas da variação de um único parâmetro"], c:1, e:"Sensibilidade varia um parâmetro; cenários variam vários juntos; o reverso parte do resultado adverso e procura suas causas."},
+  {p:"Quem é o CRO na estrutura da CMN 4.557/2017?", o:["O diretor comercial responsável pelas metas de crédito","O diretor de gerenciamento de riscos, à frente de unidade segregada das áreas de negócio, com reporte independente ao comitê e ao conselho","O auditor externo da instituição"], c:1, e:"Quem questiona o risco precisa de independência de quem assume o risco para fechar negócio."}
+ ],
+ "PRSAC":[
+  {p:"A PRSAC (CMN 4.945/2021) é…", o:["Um relatório anual de resultados","Um conjunto de princípios e diretrizes sociais, ambientais e climáticos que orienta os negócios","Uma linha de crédito sustentável"], c:1, e:"É o compromisso escrito de considerar impactos sociais, ambientais e climáticos nas decisões."},
+  {p:"Com que frequência mínima a PRSAC deve ser revisada pelo conselho?", o:["Todo mês","A cada três anos, ou antes diante de mudança relevante","Nunca, depois de aprovada"], c:1, e:"Revisão no mínimo a cada três anos, ou antes se houver produto relevante ou mudança importante no negócio."},
+  {p:"Onde a PRSAC, as ações e os critérios de avaliação devem ser divulgados?", o:["Só internamente, por e-mail","No site, em local único e fácil de achar","Apenas quando o Banco Central pedir"], c:1, e:"Transparência: divulgação pública no site, em local único e de fácil identificação."}
+ ],
+ "RAS":[
+  {p:"Na RAS, capacidade de risco é…", o:["O nível de risco que a instituição escolhe assumir","O máximo de risco suportável sem pôr a instituição em perigo","A margem de variação em torno do apetite"], c:1, e:"Capacidade é o teto suportável; apetite é o nível escolhido, abaixo dele; tolerância é a margem de variação."},
+  {p:"Quem fixa e revisa os níveis de apetite por riscos?", o:["Cada gerente, na sua área","O conselho de administração, com apoio do comitê de riscos, da diretoria e do diretor de riscos","O cliente, ao contratar o crédito"], c:1, e:"Apetite é decisão da alta administração — e nenhuma meta pode incentivar risco acima dele."},
+  {p:"Um limite de concentração por setor foi ultrapassado. O que deve acontecer?", o:["Nada, se o cliente for bom","É exceção: reportar, tratar e só continuar com autorização de quem pode aprovar","Aumentar o limite na hora, sem registro"], c:1, e:"Exceção sem registro e autorização vira, na prática, apetite maior do que o aprovado."}
+ ],
+ "PLD/FT":[
+  {p:"Quais são as três fases da lavagem de dinheiro?", o:["Cadastro, análise e aprovação","Colocação, ocultação e integração","Captação, aplicação e resgate"], c:1, e:"O dinheiro ilícito entra (colocação), o caminho é embaralhado (ocultação) e ele volta com aparência limpa (integração)."},
+  {p:"Beneficiário final é…", o:["Quem assina o contrato pela empresa","Quem realmente possui ou controla a empresa, em última instância","O gerente da conta"], c:1, e:"Conhecer o cliente inclui identificar quem está por trás da empresa, não só quem aparece no papel."},
+  {p:"Confirmada uma suspeita de lavagem, a comunicação ao Coaf deve ser feita…", o:["Avisando o cliente antes, por transparência","Até o dia útil seguinte à decisão, sem avisar os envolvidos","Só no fechamento do ano"], c:1, e:"Comunicação rápida e sigilosa: nunca avise o cliente sobre análise ou comunicação ao Coaf."}
+ ]
+};
+var quizTema = "Riscos", quizIdx = 0, quizAcertos = 0, quizRespondida = false;
+var quizTemasEl = document.getElementById("quiz-temas");
+quizTemasEl.innerHTML = Object.keys(QUIZ).map(function(t){
+  return '<button aria-pressed="'+(t===quizTema)+'" data-tema="'+esc(t)+'">'+esc(t)+'</button>';
+}).join("");
+quizTemasEl.querySelectorAll("button").forEach(function(b){
+  b.addEventListener("click", function(){ iniciarQuiz(b.getAttribute("data-tema")); });
+});
+function iniciarQuiz(tema){
+  quizTema = tema; quizIdx = 0; quizAcertos = 0;
+  quizTemasEl.querySelectorAll("button").forEach(function(b){
+    b.setAttribute("aria-pressed", b.getAttribute("data-tema") === tema ? "true" : "false");
+  });
+  renderPergunta();
+}
+function renderPergunta(){
+  quizRespondida = false;
+  var lista = QUIZ[quizTema], q = lista[quizIdx], box = document.getElementById("quiz-box");
+  box.innerHTML = '<span class="tag">'+esc(quizTema)+' · Pergunta '+(quizIdx+1)+' de '+lista.length+'</span>'
+    + '<h3>'+esc(q.p)+'</h3><div class="opcoes">'
+    + q.o.map(function(op, i){ return '<button data-op="'+i+'">'+esc(op)+'</button>'; }).join("")
+    + '</div><div id="quiz-feedback"></div>';
+  box.querySelectorAll(".opcoes button").forEach(function(b){
+    b.addEventListener("click", function(){
+      if (quizRespondida) return;
+      quizRespondida = true;
+      var escolha = parseInt(b.getAttribute("data-op"), 10), acertou = escolha === q.c;
+      if (acertou) quizAcertos++;
+      box.querySelectorAll(".opcoes button").forEach(function(x, i){
+        x.disabled = true;
+        if (i === q.c) x.classList.add("certa");
+        else if (i === escolha) x.classList.add("errada");
+      });
+      var ultima = quizIdx === lista.length - 1;
+      document.getElementById("quiz-feedback").innerHTML =
+        '<div class="feedback"><b>'+(acertou ? "✓ Correto." : "✕ Não foi dessa vez.")+'</b> '+esc(q.e)+'</div>'
+        + '<div class="quiz-nav"><button id="quiz-proxima">'+(ultima ? "Ver placar" : "Próxima pergunta →")+'</button></div>';
+      document.getElementById("quiz-proxima").addEventListener("click", function(){
+        if (ultima) renderPlacar(); else { quizIdx++; renderPergunta(); }
+      });
+    });
+  });
+}
+function renderPlacar(){
+  var total = QUIZ[quizTema].length, box = document.getElementById("quiz-box");
+  var msg = quizAcertos === total ? "Perfeito — tema dominado." :
+            quizAcertos >= Math.ceil(total/2) ? "Bom caminho." :
+            "Tente de novo.";
+  box.innerHTML = '<span class="tag">'+esc(quizTema)+' · Resultado</span>'
+    + '<h3>Você acertou '+quizAcertos+' de '+total+'</h3>'
+    + '<p class="placar">'+esc(msg)+'</p>'
+    + '<div class="quiz-nav"><button id="quiz-refazer">Refazer este tema</button></div>';
+  document.getElementById("quiz-refazer").addEventListener("click", function(){ iniciarQuiz(quizTema); });
+}
+iniciarQuiz("Riscos");
+
+/* ===== Trilha de aprendizagem ===== */
+var TRILHA = [
+ {id:"riscos", titulo:"1. Tipos de risco", desc:"Os riscos da CMN 4.557/2017.", pagina:"riscos"},
+ {id:"controles", titulo:"2. Controles internos", desc:"As cinco frentes da CMN 4.968/2021.", pagina:"controles"},
+ {id:"gir", titulo:"3. GIR — gerenciamento integrado de riscos", desc:"Todos os riscos em conjunto: integração, capital, estresse e governança.", pagina:"gir", alvo:"tema-3-0"},
+ {id:"ras", titulo:"4. RAS — apetite a riscos", desc:"Capacidade, apetite, tolerância, limites e exceções.", pagina:"ras", alvo:"tema-1-0"},
+ {id:"prsac", titulo:"5. PRSAC", desc:"Responsabilidade social, ambiental e climática orientando o negócio.", pagina:"prsac", alvo:"tema-0-0"},
+ {id:"pldft", titulo:"6. PLD/FT", desc:"Fases da lavagem, conheça seu cliente, sinais de alerta e Coaf.", pagina:"pldft", alvo:"tema-2-0"},
+ {id:"quiz", titulo:"7. Quiz", desc:"Riscos, controles internos, GIR, PRSAC, RAS e PLD/FT.", pagina:"quiz"}
+];
+var trilhaFeitos = {};
+try { trilhaFeitos = JSON.parse(localStorage.getItem("gecor-trilha-v1") || "{}") || {}; } catch(e) { trilhaFeitos = {}; }
+function salvarTrilha(){ try { localStorage.setItem("gecor-trilha-v1", JSON.stringify(trilhaFeitos)); } catch(e){} }
+function renderTrilha(){
+  var feitos = TRILHA.filter(function(p){ return trilhaFeitos[p.id]; }).length;
+  document.getElementById("trilha-texto").textContent =
+    feitos === TRILHA.length ? "Trilha completa — parabéns! ("+feitos+" de "+TRILHA.length+")"
+                             : "Progresso: "+feitos+" de "+TRILHA.length+" temas concluídos";
+  document.getElementById("trilha-barra").style.width = (feitos / TRILHA.length * 100) + "%";
+  document.getElementById("lista-trilha").innerHTML = TRILHA.map(function(p, i){
+    var feito = !!trilhaFeitos[p.id];
+    return '<article class="passo'+(feito ? " feito" : "")+'"><span class="num">'+(feito ? "✓" : (i+1))+'</span>'
+      + '<div><h3>'+esc(p.titulo)+'</h3><p>'+esc(p.desc)+'</p>'
+      + '<div class="acoes"><button data-abrir="'+i+'">Abrir tema</button>'
+      + '<button class="concluir" data-concluir="'+i+'" aria-pressed="'+feito+'">'+(feito ? "✓ Concluído" : "Marcar como concluído")+'</button>'
+      + '</div></div></article>';
+  }).join("");
+  document.querySelectorAll("[data-abrir]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var p = TRILHA[parseInt(b.getAttribute("data-abrir"), 10)];
+      goTo(p.pagina);
+      if (p.alvo) destacar(p.alvo);
+    });
+  });
+  document.querySelectorAll("[data-concluir]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var p = TRILHA[parseInt(b.getAttribute("data-concluir"), 10)];
+      trilhaFeitos[p.id] = !trilhaFeitos[p.id];
+      salvarTrilha(); renderTrilha();
+    });
+  });
+}
+renderTrilha();
+renderGlossario("");
+
+/* ===== Busca geral ===== */
+function normalizar(t){
+  return (t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+function slug(t){ return normalizar(t).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
+function destacar(id){
+  var el = document.getElementById(id);
+  if (!el) return;
+  setTimeout(function(){
+    el.scrollIntoView({behavior:"smooth", block:"center"});
+    el.classList.add("highlight");
+    setTimeout(function(){ el.classList.remove("highlight"); }, 2600);
+  }, 60);
+}
+var INDICE = [];
+RISCOS.forEach(function(r, i){ INDICE.push({tipo:"Card · Tipos de risco", titulo:r.nome, resumo:r.oque, pagina:"riscos", alvo:"risco-"+i, texto:r.nome+" "+r.oque+" "+r.ex+" "+r.alerta}); });
+CONTROLES.forEach(function(c, i){ INDICE.push({tipo:"Card · Controles internos", titulo:c.nome, resumo:c.oque, pagina:"controles", alvo:"controle-"+i, texto:c.nome+" "+c.oque+" "+c.ex}); });
+TEMAS.forEach(function(t, ti){ t.cards.forEach(function(c, ci){
+  INDICE.push({tipo:"Card · "+t.tema, titulo:c.nome, resumo:c.oque, pagina:t.id, alvo:"tema-"+ti+"-"+ci, texto:t.tema+" "+c.nome+" "+c.oque+" "+c.ex+" "+c.alerta});
+});});
+[["Tipos de risco","video-card-riscos","risco credito liquidez operacional climatico 4557","Os tipos de risco e a estrutura de gerenciamento."],
+ ["Controles internos","video-card-controles","controle interno segregacao cultura monitoramento 4968","As cinco frentes do sistema de controles internos."],
+ ["GIR — Gerenciamento Integrado de Riscos","video-card-gir","gir gerenciamento integrado riscos capital estresse governanca cro 4557","Integração, estrutura de capital, apetite e limites, testes de estresse e governança."],
+ ["PRSAC","video-card-prsac","prsac responsabilidade social ambiental climatica 4945","Princípios e diretrizes sociais, ambientais e climáticos."],
+ ["RAS — apetite a riscos","video-card-ras","ras apetite tolerancia capacidade limites 4557","Capacidade, apetite e tolerância, limites, governança e monitoramento."],
+ ["PLD/FT","video-card-pldft","pld ft lavagem dinheiro coaf conheca cliente beneficiario final","Fases da lavagem, conheça seu cliente, sinais de alerta e comunicação ao Coaf."]
+].forEach(function(v){ INDICE.push({tipo:"Vídeo", titulo:v[0], resumo:v[3], pagina:"videos", alvo:v[1], texto:v[0]+" "+v[2]}); });
+SLIDES.forEach(function(s, i){
+  INDICE.push({tipo:"Slide "+(i+1), titulo:s.t, resumo:s.p || (s.ul || []).join(" · "), pagina:"slides", slide:i,
+    texto:s.k+" "+s.t+" "+(s.p || "")+" "+(s.ul || []).join(" ")});
+});
+GLOSSARIO.forEach(function(g){
+  INDICE.push({tipo:"Glossário", titulo:g[0], resumo:g[1], pagina:"glossario", alvo:"termo-"+slug(g[0]), texto:g[0]+" "+g[1]});
+});
+document.getElementById("busca-geral").addEventListener("input", function(e){
+  var q = normalizar(e.target.value.trim()), box = document.getElementById("resultados-busca");
+  if (q.length < 2) { box.innerHTML = ""; return; }
+  var achados = INDICE.filter(function(item){ return normalizar(item.texto).indexOf(q) !== -1; }).slice(0, 12);
+  box.innerHTML = achados.length ? achados.map(function(item, i){
+      return '<button data-resultado="'+i+'"><span class="tipo">'+esc(item.tipo)+'</span>'+esc(item.titulo)
+        + '<span class="resumo">'+esc(item.resumo.length > 140 ? item.resumo.slice(0, 140) + "…" : item.resumo)+'</span></button>';
+    }).join("")
+    : '<p style="color:var(--muted);margin:0">Nada encontrado com esse termo. Tente outra palavra.</p>';
+  box.querySelectorAll("[data-resultado]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var item = achados[parseInt(b.getAttribute("data-resultado"), 10)];
+      if (item.pagina === "glossario") { document.getElementById("busca-glossario").value = ""; renderGlossario(""); }
+      goTo(item.pagina);
+      if (typeof item.slide === "number") showSlide(item.slide);
+      if (item.alvo) destacar(item.alvo);
+    });
+  });
+});
+
+</script>
+
+<script>
+(function(){
+  var modal=document.getElementById('norma-modal');
+  var titulo=document.getElementById('norma-modal-titulo');
+  var fonte=document.getElementById('norma-modal-fonte');
+  var texto=document.getElementById('norma-texto');
+  var pdf=document.getElementById('norma-pdf');
+  var btnTexto=document.getElementById('norma-ver-texto');
+  var btnPdf=document.getElementById('norma-ver-pdf');
+  var linkPdf=document.getElementById('norma-pdf-nova-aba');
+  var fechar=document.getElementById('norma-fechar');
+  var cache={}; var ultimoFoco=null; var pdfAtual='';
+  function mostrarTexto(){
+    texto.hidden=false; pdf.hidden=true;
+    btnTexto.setAttribute('aria-pressed','true'); btnPdf.setAttribute('aria-pressed','false');
+  }
+  function mostrarPdf(){
+    if(!pdfAtual) return;
+    if(pdf.getAttribute('src')!==pdfAtual) pdf.setAttribute('src',pdfAtual);
+    texto.hidden=true; pdf.hidden=false;
+    btnTexto.setAttribute('aria-pressed','false'); btnPdf.setAttribute('aria-pressed','true');
+  }
+  btnTexto.addEventListener('click',mostrarTexto);
+  btnPdf.addEventListener('click',mostrarPdf);
+  function fecharModal(){
+    modal.hidden=true; pdf.removeAttribute('src'); document.body.style.overflow='';
+    if(ultimoFoco) ultimoFoco.focus();
+  }
+  fechar.addEventListener('click',fecharModal);
+  modal.addEventListener('click',function(e){ if(e.target===modal) fecharModal(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!modal.hidden) fecharModal(); });
+  document.querySelectorAll('button.texto-oficial[data-norma]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      ultimoFoco=btn;
+      titulo.textContent=btn.getAttribute('data-titulo');
+      fonte.textContent=btn.getAttribute('data-fonte');
+      pdfAtual=btn.getAttribute('data-pdf')||'';
+      btnPdf.hidden=!pdfAtual; linkPdf.hidden=!pdfAtual;
+      if(pdfAtual) linkPdf.setAttribute('href',pdfAtual);
+      modal.hidden=false; document.body.style.overflow='hidden';
+      mostrarTexto(); texto.scrollTop=0; fechar.focus();
+      var txt=btn.getAttribute('data-txt');
+      if(cache[txt]){ texto.textContent=cache[txt]; return; }
+      texto.textContent='Carregando texto oficial…';
+      fetch(txt).then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); })
+        .then(function(s){ cache[txt]=s; texto.textContent=s; texto.scrollTop=0; })
+        .catch(function(){
+          texto.textContent='Não foi possível carregar o texto incorporado.';
+          if(pdfAtual) mostrarPdf();
+        });
+    });
+  });
+})();
+</script>
+</body>
+</html>
