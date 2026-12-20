@@ -227,6 +227,8 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
 .resultados button:hover{border-color:var(--gold)}
 .resultados .tipo{display:block;color:var(--gold-light);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px}
 .resultados .resumo{display:block;color:var(--card-muted);font-size:.9rem;margin-top:3px}
+.resultados-grupo{margin:10px 0 0;font-size:.95rem;color:var(--navy)}
+.resultados-grupo:first-child{margin-top:2px}
 .highlight{outline:3px solid var(--gold)!important;outline-offset:3px}
 .tema-head{margin:30px 0 14px}.tema-head:first-of-type{margin-top:6px}
 .tema-head h3{font-size:1.55rem}.tema-head p{color:var(--muted);margin:6px 0 0;max-width:46em}
@@ -359,7 +361,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
 
   <div class="busca-box">
     <h3>Busca</h3>
-    <input class="search" id="busca-geral" type="search" placeholder="Buscar: liquidez, Coaf, apetite…" aria-label="Buscar">
+    <input class="search" id="busca-geral" type="search" placeholder="Buscar: liquidez, Coaf, apetite, 4.557…" aria-label="Buscar">
     <div class="resultados" id="resultados-busca" aria-live="polite"></div>
   </div>
 
@@ -1629,10 +1631,10 @@ function destacar(id){
   }, 60);
 }
 var INDICE = [];
-RISCOS.forEach(function(r, i){ INDICE.push({tipo:"Card · Tipos de risco", titulo:r.nome, resumo:r.oque, pagina:"riscos", alvo:"risco-"+i, texto:r.nome+" "+r.oque+" "+r.ex+" "+r.alerta}); });
-CONTROLES.forEach(function(c, i){ INDICE.push({tipo:"Card · Controles internos", titulo:c.nome, resumo:c.oque, pagina:"controles", alvo:"controle-"+i, texto:c.nome+" "+c.oque+" "+c.ex}); });
+RISCOS.forEach(function(r, i){ INDICE.push({grupo:"Card", tipo:"Card · Tipos de risco", titulo:r.nome, resumo:r.oque, pagina:"riscos", alvo:"risco-"+i, texto:r.nome+" "+r.oque+" "+r.ex+" "+r.alerta}); });
+CONTROLES.forEach(function(c, i){ INDICE.push({grupo:"Card", tipo:"Card · Controles internos", titulo:c.nome, resumo:c.oque, pagina:"controles", alvo:"controle-"+i, texto:c.nome+" "+c.oque+" "+c.ex}); });
 TEMAS.forEach(function(t, ti){ t.cards.forEach(function(c, ci){
-  INDICE.push({tipo:"Card · "+t.tema, titulo:c.nome, resumo:c.oque, pagina:t.id, alvo:"tema-"+ti+"-"+ci, texto:t.tema+" "+c.nome+" "+c.oque+" "+c.ex+" "+c.alerta});
+  INDICE.push({grupo:"Card", tipo:"Card · "+t.tema, titulo:c.nome, resumo:c.oque, pagina:t.id, alvo:"tema-"+ti+"-"+ci, texto:t.tema+" "+c.nome+" "+c.oque+" "+c.ex+" "+c.alerta});
 });});
 [["Tipos de risco","video-card-riscos","risco credito liquidez operacional climatico 4557","Os tipos de risco e a estrutura de gerenciamento."],
  ["Controles internos","video-card-controles","controle interno segregacao cultura monitoramento 4968","As cinco frentes do sistema de controles internos."],
@@ -1642,30 +1644,94 @@ TEMAS.forEach(function(t, ti){ t.cards.forEach(function(c, ci){
  ["PRSAC","video-card-prsac","prsac responsabilidade social ambiental climatica 4945","Princípios e diretrizes sociais, ambientais e climáticos."],
  ["RAS — apetite a riscos","video-card-ras","ras apetite tolerancia capacidade limites 4557","Capacidade, apetite e tolerância, limites, governança e monitoramento."],
  ["PLD/FT","video-card-pldft","pld ft lavagem dinheiro coaf conheca cliente beneficiario final","Fases da lavagem, conheça seu cliente, sinais de alerta e comunicação ao Coaf."]
-].forEach(function(v){ INDICE.push({tipo:"Vídeo", titulo:v[0], resumo:v[3], pagina:"videos", alvo:v[1], texto:v[0]+" "+v[2]}); });
+].forEach(function(v){ INDICE.push({grupo:"Vídeo", tipo:"Vídeo", titulo:v[0], resumo:v[3], pagina:"videos", alvo:v[1], texto:v[0]+" "+v[2]}); });
 SLIDES.forEach(function(s, i){
-  INDICE.push({tipo:"Slide "+(i+1), titulo:s.t, resumo:s.p || (s.ul || []).join(" · "), pagina:"slides", slide:i,
+  INDICE.push({grupo:"Slide", tipo:"Slide "+(i+1), titulo:s.t, resumo:s.p || (s.ul || []).join(" · "), pagina:"slides", slide:i,
     texto:s.k+" "+s.t+" "+(s.p || "")+" "+(s.ul || []).join(" ")});
 });
 GLOSSARIO.forEach(function(g){
-  INDICE.push({tipo:"Glossário", titulo:g[0], resumo:g[1], pagina:"glossario", alvo:"termo-"+slug(g[0]), texto:g[0]+" "+g[1]});
+  INDICE.push({grupo:"Termo", tipo:"Termo", titulo:g[0], resumo:g[1], pagina:"glossario", alvo:"termo-"+slug(g[0]), texto:g[0]+" "+g[1]});
 });
+/* Normas da área de Atualizações: título, tema, resumo e texto oficial local */
+var NORMAS_BUSCA = [];
+(function(){
+  var tema = "";
+  document.querySelectorAll("#atualizacoes .norma-grupo h3, #atualizacoes article.update").forEach(function(el){
+    if (el.tagName === "H3") { tema = el.textContent.trim(); return; }
+    var btn = el.querySelector("button.texto-oficial[data-norma]");
+    if (!btn) return;
+    var titulo = btn.getAttribute("data-titulo") || el.querySelector("h3").textContent.trim();
+    var resumoEl = el.querySelector("p");
+    var quandoEl = el.querySelector(".quando");
+    var numero = (btn.getAttribute("data-norma") || "").replace(/\D/g, "");
+    el.id = "norma-card-" + btn.getAttribute("data-norma");
+    var item = {grupo:"Norma", tipo:"Norma · " + tema, titulo:titulo,
+      resumo:resumoEl ? resumoEl.textContent.trim() : "", pagina:"atualizacoes",
+      alvo:el.id, normaBtn:btn, txt:btn.getAttribute("data-txt") || "", textoOficial:"",
+      texto:tema + " " + titulo + " " + numero + " " + (quandoEl ? quandoEl.textContent : "") + " " + (resumoEl ? resumoEl.textContent : "")};
+    INDICE.push(item); NORMAS_BUSCA.push(item);
+  });
+})();
+INDICE.forEach(function(item){
+  item.busca = normalizar(item.texto) + " " + normalizar(item.texto).replace(/[^a-z0-9]+/g, " ");
+});
+/* Carrega os textos oficiais locais e inclui os trechos no índice */
+NORMAS_BUSCA.forEach(function(item){
+  if (!item.txt) return;
+  fetch(item.txt).then(function(r){ if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(function(s){
+      item.textoOficial = s;
+      item.busca += " " + normalizar(s);
+      var campo = document.getElementById("busca-geral");
+      if (campo && normalizar(campo.value.trim()).length >= 2)
+        campo.dispatchEvent(new Event("input", {bubbles:true}));
+    }).catch(function(){});
+});
+function trechoNorma(item, termos){
+  if (!item.textoOficial) return "";
+  var norm = normalizar(item.textoOficial), pos = -1;
+  termos.slice().sort(function(a,b){ return b.length - a.length; }).forEach(function(t){ if (pos !== -1) return; var i = norm.indexOf(t); if (i !== -1) pos = i; });
+  if (pos === -1) return "";
+  var ini = Math.max(0, pos - 70), fim = Math.min(item.textoOficial.length, pos + 110);
+  return (ini > 0 ? "…" : "") + item.textoOficial.slice(ini, fim).replace(/\s+/g, " ").trim() + (fim < item.textoOficial.length ? "…" : "");
+}
 document.getElementById("busca-geral").addEventListener("input", function(e){
   var q = normalizar(e.target.value.trim()), box = document.getElementById("resultados-busca");
   if (q.length < 2) { box.innerHTML = ""; return; }
-  var achados = INDICE.filter(function(item){ return normalizar(item.texto).indexOf(q) !== -1; }).slice(0, 12);
-  box.innerHTML = achados.length ? achados.map(function(item, i){
-      return '<button data-resultado="'+i+'"><span class="tipo">'+esc(item.tipo)+'</span>'+esc(item.titulo)
-        + '<span class="resumo">'+esc(item.resumo.length > 140 ? item.resumo.slice(0, 140) + "…" : item.resumo)+'</span></button>';
-    }).join("")
+  var termos = q.split(/\s+/).filter(Boolean);
+  var achados = INDICE.filter(function(item){
+    return termos.every(function(t){ return item.busca.indexOf(t) !== -1; });
+  });
+  var ordem = ["Norma", "Card", "Vídeo", "Slide", "Termo"];
+  var limites = {"Norma":8, "Card":6, "Vídeo":4, "Slide":4, "Termo":4};
+  var exibidos = [];
+  var html = "";
+  ordem.forEach(function(grupo){
+    var doGrupo = achados.filter(function(item){ return item.grupo === grupo; }).slice(0, limites[grupo]);
+    if (!doGrupo.length) return;
+    html += '<h4 class="resultados-grupo">' + grupo + 's</h4>';
+    doGrupo.forEach(function(item){
+      var i = exibidos.length; exibidos.push(item);
+      var resumo = item.resumo;
+      if (item.grupo === "Norma") {
+        var trecho = trechoNorma(item, termos);
+        var noResumo = termos.every(function(t){ return normalizar(item.titulo + " " + item.resumo).indexOf(t) !== -1; });
+        if (trecho && !noResumo) resumo = trecho;
+      }
+      html += '<button data-resultado="'+i+'"><span class="tipo">'+esc(item.tipo)+'</span>'+esc(item.titulo)
+        + '<span class="resumo">'+esc(resumo.length > 180 ? resumo.slice(0, 180) + "…" : resumo)+'</span></button>';
+    });
+  });
+  box.innerHTML = exibidos.length ? html
     : '<p style="color:var(--muted);margin:0">Nada encontrado com esse termo. Tente outra palavra.</p>';
   box.querySelectorAll("[data-resultado]").forEach(function(b){
     b.addEventListener("click", function(){
-      var item = achados[parseInt(b.getAttribute("data-resultado"), 10)];
+      var item = exibidos[parseInt(b.getAttribute("data-resultado"), 10)];
       if (item.pagina === "glossario") { document.getElementById("busca-glossario").value = ""; renderGlossario(""); }
       goTo(item.pagina);
       if (typeof item.slide === "number") showSlide(item.slide);
       if (item.alvo) destacar(item.alvo);
+      if (item.normaBtn) item.normaBtn.click();
     });
   });
 });
