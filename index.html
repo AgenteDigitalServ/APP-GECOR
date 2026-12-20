@@ -6,8 +6,13 @@
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="APP GECOR: controle interno e gestão de riscos — tipos de risco, controles internos, compliance, auditoria interna, GIR, PRSAC, RAS e PLD/FT, com vídeos, slides, quiz, prova final, glossário, trilha de aprendizagem com comprovante e normas oficiais.">
 <meta name="theme-color" content="#11322B">
+<link rel="manifest" href="assets/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="APP GECOR">
 <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" sizes="192x192" href="assets/icon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="APP GECOR — Controle Interno e Gestão de Riscos">
@@ -71,6 +76,13 @@ nav.tabs button[aria-selected="true"]{background:var(--navy);color:var(--card-in
 .hero .normas{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;position:relative;z-index:1}
 .hero .normas span{background:rgba(227,235,231,.07);border:1px solid rgba(212,168,69,.65);color:var(--gold-light);
   padding:7px 14px;border-radius:999px;font-size:.88rem;font-weight:600;letter-spacing:.02em}
+.instalar-btn{position:relative;z-index:1;margin-top:24px;display:inline-flex;align-items:center;gap:9px;
+  background:var(--gold);color:#11322b;border:1px solid var(--gold);border-radius:999px;
+  padding:11px 26px;font-weight:700}
+.instalar-btn:hover{background:var(--gold-light)}
+.instalar-btn[hidden]{display:none}
+.instalar-btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;
+  stroke-linecap:round;stroke-linejoin:round}
 
 section.page{display:none;padding-top:28px}
 section.page.active{display:block}
@@ -357,6 +369,10 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
       <span>Resolução CMN 4.945/2021 · PRSAC</span>
       <span>Circular BCB 3.978/2020 · PLD/FT</span>
     </div>
+    <button class="instalar-btn" id="instalar-app" type="button" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>
+      Instalar app
+    </button>
   </div>
 
   <div class="busca-box">
@@ -1885,6 +1901,47 @@ document.getElementById("busca-geral").addEventListener("input", function(e){
       }
     });
   });
+})();
+</script>
+<script>
+(function(){
+  /* Botão de instalação: aparece só quando o navegador oferece instalar. */
+  var btn = document.getElementById("instalar-app");
+  var promptInstalar = null;
+  window.addEventListener("beforeinstallprompt", function(e){
+    e.preventDefault();
+    promptInstalar = e;
+    if (btn) btn.hidden = false;
+  });
+  if (btn) btn.addEventListener("click", function(){
+    if (!promptInstalar) return;
+    /* Mostra a caixa de instalação do próprio navegador. */
+    var mostrarInstalacao = promptInstalar.prompt.bind(promptInstalar);
+    mostrarInstalacao();
+    promptInstalar.userChoice.then(function(escolha){
+      if (escolha && escolha.outcome === "accepted"){
+        btn.hidden = true;
+        promptInstalar = null;
+      }
+    }).catch(function(){});
+  });
+  window.addEventListener("appinstalled", function(){
+    promptInstalar = null;
+    if (btn) btn.hidden = true;
+  });
+
+  /* Service worker (offline): na raiz controla o app inteiro; onde a raiz
+     não é servida, a cópia em assets/ assume, sem quebrar a página. */
+  try {
+    var host = window.location.hostname;
+    var seguro = window.location.protocol === "https:" ||
+                 host === "localhost" || host === "127.0.0.1" || host === "[::1]";
+    if (seguro && "serviceWorker" in navigator){
+      navigator.serviceWorker.register("sw.js").catch(function(){
+        return navigator.serviceWorker.register("assets/sw.js");
+      }).catch(function(){});
+    }
+  } catch(e){}
 })();
 </script>
 </body>
