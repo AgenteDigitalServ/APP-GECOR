@@ -182,6 +182,7 @@ section.page.active{display:block}
   background:var(--paper);color:var(--muted);font-size:.82rem;font-weight:700;padding:0}
 .dots button[aria-current="true"]{background:var(--navy);color:var(--gold-light);border-color:var(--gold)}
 .contador{color:var(--muted);font-weight:600}
+.pdf-acoes{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}
 
 /* Atualizações */
 .timeline{display:grid;gap:14px}
@@ -316,6 +317,25 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
 .certificado-data{margin-top:22px!important;font-weight:600}
 @media (max-width:560px){.passo{flex-direction:column}.quiz-box{padding:24px 18px}.certificado-topo,.certificado-corpo{padding:22px}.certificado-temas{grid-template-columns:1fr}}
 @media print{
+  :root{color-scheme:light;--bg:#fff;--paper:#fff;--ink:#11322b;--muted:#47625a;--line:#c2d1ca;
+    --navy:#11322b;--navy-2:#0a211c;--panel:#1b453c;--link:#7a5c14;--shadow:none}
+  body{background:#fff;padding:0}
+  nav.tabs,footer,.pdf-acoes,.deck-nav,.progress,.versoes,.video-acoes,.search,.empty,.busca-box,
+  .instalar-btn,.chips,.quiz-nav,.passo .acoes,.norma-acoes,.norma-modal,
+  .comprovante-form,.comprovante-acoes,.comprovante-erro,video{display:none!important}
+  .wrap{max-width:none;padding:0}
+  section.page{display:none;padding-top:0}
+  section.page.active{display:block}
+  .hero,.card,.video-card,.quiz-box,.passo,.update,.quick button{box-shadow:none;
+    print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .grid,.videos,.glossario{grid-template-columns:1fr 1fr}
+  .card,.video-card,.termo,.passo,.update,.callout,.fontes{break-inside:avoid}
+  .deck{min-height:0;padding:0;background:none;overflow:visible;box-shadow:none}
+  .deck::after{display:none}
+  .slide{display:block;background:linear-gradient(150deg,var(--navy) 50%,var(--navy-2));
+    border-radius:18px;padding:34px 32px;margin-bottom:16px;break-inside:avoid;
+    print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  a{color:inherit;text-decoration:none}
   body.tem-comprovante{background:#fff;padding:0}
   body.tem-comprovante nav.tabs,body.tem-comprovante footer,body.tem-comprovante .wrap>section:not(#trilha),
   body.tem-comprovante #trilha .sec-head,body.tem-comprovante .trilha-progresso,body.tem-comprovante #lista-trilha,
@@ -473,6 +493,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <h2>Tipos de risco</h2>
     <p>Crédito, mercado, IRRBB, operacional, liquidez, social, ambiental, climático, país e transferência, além dos demais riscos relevantes para a instituição.</p>
   </div>
+  <div class="pdf-acoes"><button type="button" class="btn-ouro" data-cards-pdf="riscos">Baixar cards em PDF</button></div>
   <input class="search" id="busca-risco" type="search" placeholder="Buscar um risco… (ex.: crédito, clima, fraude)" aria-label="Buscar tipo de risco">
   <div class="grid" id="grid-riscos"></div>
   <p class="empty" id="sem-resultado">Nenhum risco encontrado com esse termo. Tente outra palavra.</p>
@@ -485,6 +506,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <h2>Controles internos: as cinco frentes</h2>
     <p>Cultura de controle, identificação e avaliação de riscos, atividades de controle, informação e comunicação e monitoramento, além do relatório anual e do diretor responsável.</p>
   </div>
+  <div class="pdf-acoes"><button type="button" class="btn-ouro" data-cards-pdf="controles">Baixar cards em PDF</button></div>
   <div class="grid" id="grid-controles"></div>
 
   <div class="callout">
@@ -500,6 +522,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <h2>Compliance — política de conformidade</h2>
     <p>Fazer do jeito certo, seguindo lei, regulamentação e códigos de ética e conduta, com política aprovada pelo conselho, função independente, testes de aderência e relatório anual.</p>
   </div>
+  <div class="pdf-acoes"><button type="button" class="btn-ouro" data-cards-pdf="compliance">Baixar cards em PDF</button></div>
   <div class="grid" id="grid-compliance"></div>
 </section>
 
@@ -510,6 +533,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <h2>Auditoria interna</h2>
     <p>Avaliação independente, autônoma e imparcial da qualidade e da efetividade dos controles internos, do gerenciamento de riscos e da governança.</p>
   </div>
+  <div class="pdf-acoes"><button type="button" class="btn-ouro" data-cards-pdf="auditoria">Baixar cards em PDF</button></div>
   <div class="grid" id="grid-auditoria"></div>
 </section>
 
@@ -520,6 +544,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <h2>GIR — Gerenciamento Integrado de Riscos</h2>
     <p>A estrutura de gerenciamento contínuo e integrado de riscos: todos os riscos vistos em conjunto, com apetite, limites, governança e capital compatível com os riscos assumidos.</p>
   </div>
+  <div class="pdf-acoes"><button type="button" class="btn-ouro" data-cards-pdf="gir">Baixar cards em PDF</button></div>
   <div class="grid" id="grid-gir"></div>
 </section>
 
@@ -649,6 +674,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
   <div class="sec-head">
     <h2>Riscos, controles, compliance, auditoria, GIR, PRSAC, RAS e PLD/FT</h2>
   </div>
+  <div class="pdf-acoes"><button type="button" class="btn-ouro" id="slides-pdf">Baixar slides em PDF</button></div>
   <div class="deck" id="deck" aria-live="polite"></div>
   <div class="progress" aria-hidden="true"><span id="slide-progress"></span></div>
   <div class="deck-nav">
@@ -667,6 +693,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <h2>PRSAC</h2>
     <p>A Política de Responsabilidade Social, Ambiental e Climática orienta como a instituição faz negócios, cuidando de pessoas, meio ambiente e clima.</p>
   </div>
+  <div class="pdf-acoes"><button type="button" class="btn-ouro" data-cards-pdf="prsac">Baixar cards em PDF</button></div>
   <div class="grid" id="grid-prsac"></div>
 </section>
 
@@ -677,6 +704,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <h2>RAS — apetite a riscos</h2>
     <p>A Declaração de Apetite por Riscos registra os tipos e níveis de risco que a instituição aceita assumir para cumprir sua missão.</p>
   </div>
+  <div class="pdf-acoes"><button type="button" class="btn-ouro" data-cards-pdf="ras">Baixar cards em PDF</button></div>
   <div class="grid" id="grid-ras"></div>
 </section>
 
@@ -687,6 +715,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.88rem;border-top:1px solid 
     <h2>PLD/FT</h2>
     <p>Prevenção à lavagem de dinheiro e ao financiamento do terrorismo: impedir que a instituição seja usada para esconder dinheiro de crime ou financiar atos terroristas.</p>
   </div>
+  <div class="pdf-acoes"><button type="button" class="btn-ouro" data-cards-pdf="pldft">Baixar cards em PDF</button></div>
   <div class="grid" id="grid-pldft"></div>
 </section>
 
@@ -1561,12 +1590,12 @@ document.getElementById("comprovante-nome").addEventListener("keydown", function
 function pdfEscapar(t){
   var mapa = {"á":225,"à":224,"â":226,"ã":227,"é":233,"ê":234,"í":237,"ó":243,"ô":244,"õ":245,"ú":250,"ü":252,"ç":231,
     "Á":193,"À":192,"Â":194,"Ã":195,"É":201,"Ê":202,"Í":205,"Ó":211,"Ô":212,"Õ":213,"Ú":218,"Ü":220,"Ç":199,
-    "—":151,"–":150,"·":183,"“":147,"”":148,"‘":145,"’":146};
+    "—":151,"–":150,"·":183,"“":147,"”":148,"‘":145,"’":146,"•":149,"º":186,"ª":170,"§":167,"✓":45,"→":62};
   return String(t).split("").map(function(ch){
     if (ch === "\\" || ch === "(" || ch === ")") return "\\" + ch;
     var codigo = mapa[ch];
     if (codigo) return "\\" + codigo.toString(8).padStart(3, "0");
-    if (ch.charCodeAt(0) > 127) return ch.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    if (ch.charCodeAt(0) > 127) return ch.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\x20-\x7E]/g, "");
     return ch;
   }).join("");
 }
@@ -1605,14 +1634,44 @@ function baixarComprovantePdf(){
   }
   texto("F1", 13, "0.278 0.384 0.353", 48, y, d.data);
   var conteudo = linhas.join("\n");
-  var objetos = [
-    "<< /Type /Catalog /Pages 2 0 R >>",
-    "<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
-    "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>",
-    "<< /Length " + conteudo.length + " >>\nstream\n" + conteudo + "\nendstream",
-    "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>",
-    "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>"
-  ];
+  montarPdf([conteudo], 595, 842, "comprovante-app-gecor.pdf");
+}
+document.getElementById("comprovante-imprimir").addEventListener("click", baixarComprovantePdf);
+
+/* ===== PDF de slides e cards, gerado no aparelho ===== */
+var PDF_COR = {verde:"0.067 0.196 0.169", verde2:"0.039 0.129 0.110", gelo:"0.890 0.922 0.906",
+  geloSuave:"0.753 0.812 0.788", papel:"0.949 0.965 0.953", ouro:"0.831 0.659 0.271",
+  ouroClaro:"0.918 0.796 0.518", ouroEscuro:"0.478 0.361 0.078", texto:"0.067 0.196 0.169",
+  suave:"0.278 0.384 0.353", linha:"0.761 0.820 0.792"};
+function pdfTexto(linhas, fonte, tamanho, cor, x, y, t){
+  linhas.push("BT /" + fonte + " " + tamanho + " Tf " + cor + " rg " + Math.round(x) + " " + Math.round(y) + " Td (" + pdfEscapar(t) + ") Tj ET");
+}
+function pdfQuebrar(t, tamanho, largura, negrito){
+  var max = Math.max(8, Math.floor(largura / (tamanho * (negrito ? 0.56 : 0.50))));
+  var linhas = [], atual = "";
+  String(t).split(/\s+/).forEach(function(p){
+    while (p.length > max){
+      if (atual){ linhas.push(atual); atual = ""; }
+      linhas.push(p.slice(0, max)); p = p.slice(max);
+    }
+    if (!atual) atual = p;
+    else if ((atual + " " + p).length <= max) atual += " " + p;
+    else { linhas.push(atual); atual = p; }
+  });
+  if (atual) linhas.push(atual);
+  return linhas.length ? linhas : [""];
+}
+function montarPdf(paginas, largura, altura, arquivo){
+  var n = paginas.length, fonte1 = 3 + 2 * n, fonte2 = fonte1 + 1, objetos = [];
+  var kids = paginas.map(function(_, i){ return (3 + 2 * i) + " 0 R"; }).join(" ");
+  objetos.push("<< /Type /Catalog /Pages 2 0 R >>");
+  objetos.push("<< /Type /Pages /Kids [" + kids + "] /Count " + n + " >>");
+  paginas.forEach(function(conteudo, i){
+    objetos.push("<< /Type /Page /Parent 2 0 R /MediaBox [0 0 " + largura + " " + altura + "] /Resources << /Font << /F1 " + fonte1 + " 0 R /F2 " + fonte2 + " 0 R >> >> /Contents " + (4 + 2 * i) + " 0 R >>");
+    objetos.push("<< /Length " + conteudo.length + " >>\nstream\n" + conteudo + "\nendstream");
+  });
+  objetos.push("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>");
+  objetos.push("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>");
   var pdf = "%PDF-1.4\n", posicoes = [];
   objetos.forEach(function(obj, i){
     posicoes.push(pdf.length);
@@ -1624,11 +1683,119 @@ function baixarComprovantePdf(){
   pdf += "trailer\n<< /Size " + (objetos.length + 1) + " /Root 1 0 R >>\nstartxref\n" + xref + "\n%%EOF";
   var url = URL.createObjectURL(new Blob([pdf], {type: "application/pdf"}));
   var a = document.createElement("a");
-  a.href = url; a.download = "comprovante-app-gecor.pdf";
+  a.href = url; a.download = arquivo;
   document.body.appendChild(a); a.click(); document.body.removeChild(a);
   setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
 }
-document.getElementById("comprovante-imprimir").addEventListener("click", baixarComprovantePdf);
+function baixarSlidesPdf(){
+  var paginas = SLIDES.map(function(s, i){
+    var l = [];
+    l.push(PDF_COR.verde + " rg 0 0 842 595 re f");
+    l.push(PDF_COR.verde2 + " rg 0 0 842 64 re f");
+    l.push(PDF_COR.ouro + " rg 0 64 842 3 re f");
+    pdfTexto(l, "F2", 12, PDF_COR.ouroClaro, 64, 502, s.k.toUpperCase());
+    var titulo = pdfQuebrar(s.t, 31, 700, true), y = 458;
+    titulo.forEach(function(t){ pdfTexto(l, "F2", 31, PDF_COR.gelo, 64, y, t); y -= 37; });
+    var regra = y + 37 - 26;
+    l.push(PDF_COR.ouro + " rg 64 " + Math.round(regra) + " 56 3 re f");
+    y = regra - 42;
+    if (s.ul){
+      s.ul.forEach(function(item){
+        var linhasItem = pdfQuebrar(item, 15.5, 636, false);
+        linhasItem.forEach(function(t, j){
+          if (j === 0) pdfTexto(l, "F2", 15.5, PDF_COR.ouroClaro, 64, y, "•");
+          pdfTexto(l, "F1", 15.5, PDF_COR.geloSuave, 92, y, t);
+          y -= 22;
+        });
+        y -= 12;
+      });
+    } else {
+      pdfQuebrar(s.p, 16, 660, false).forEach(function(t){
+        pdfTexto(l, "F1", 16, PDF_COR.geloSuave, 64, y, t);
+        y -= 24;
+      });
+    }
+    pdfTexto(l, "F2", 11, PDF_COR.ouroClaro, 64, 26, "APP GECOR");
+    var numero = "Slide " + (i + 1) + " de " + SLIDES.length;
+    pdfTexto(l, "F1", 11, PDF_COR.geloSuave, 778 - numero.length * 5.5, 26, numero);
+    return l.join("\n");
+  });
+  montarPdf(paginas, 842, 595, "slides-app-gecor.pdf");
+}
+function dadosCardsPdf(id){
+  if (id === "riscos") return {tema:"Tipos de risco", ref:"Resolução CMN 4.557/2017 · art. 6º",
+    intro:"Crédito, mercado, IRRBB, operacional, liquidez, social, ambiental, climático, país e transferência, além dos demais riscos relevantes para a instituição.",
+    cards:RISCOS.map(function(r){ return {tag:r.tag, nome:r.nome, oque:r.oque, exRotulo:"Exemplo na agência", ex:r.ex, alertaRotulo:"Sinal de alerta", alerta:r.alerta}; })};
+  if (id === "controles") return {tema:"Controles internos", ref:"Resolução CMN 4.968/2021 · art. 5º",
+    intro:"Cultura de controle, identificação e avaliação de riscos, atividades de controle, informação e comunicação e monitoramento, além do relatório anual e do diretor responsável.",
+    cards:CONTROLES.map(function(c){ return {tag:(c.n === "§" ? "CMN 4.968/2021" : "Frente " + c.n), nome:c.nome, oque:c.oque, exRotulo:"Na prática", ex:c.ex}; })};
+  var tema = null;
+  TEMAS.forEach(function(t){ if (t.id === id) tema = t; });
+  if (!tema) return null;
+  return {tema:(id === "gir" ? "GIR — Gerenciamento Integrado de Riscos" : tema.tema), ref:tema.ref, intro:tema.intro,
+    cards:tema.cards.map(function(c){ return {nome:c.nome, oque:c.oque, exRotulo:"Exemplo na agência", ex:c.ex, alertaRotulo:"Ponto de atenção", alerta:c.alerta}; })};
+}
+function baixarCardsPdf(id){
+  var d = dadosCardsPdf(id);
+  if (!d) return;
+  var X = 48, LARG = 499, IX = 72, ILARG = 451, FUNDO = 64;
+  var introLinhas = pdfQuebrar(d.intro, 12, LARG, false);
+  var paginas = [[]], y = 712 - (introLinhas.length - 1) * 17 - 26;
+  d.cards.forEach(function(c){
+    var tag = c.tag ? c.tag.toUpperCase() : null;
+    var titulo = pdfQuebrar(c.nome, 16, ILARG, true);
+    var oque = pdfQuebrar(c.oque, 11.5, ILARG, false);
+    var ex = pdfQuebrar(c.ex, 11, ILARG, false);
+    var alerta = c.alerta ? pdfQuebrar(c.alerta, 11, ILARG, false) : [];
+    var altura = 28 + (tag ? 26 : 0) + titulo.length * 21 + 4 + oque.length * 16.5 + 10 + 19 + ex.length * 15.5
+      + (alerta.length ? 10 + 19 + alerta.length * 15.5 : 0) + 22;
+    if (y - altura < FUNDO){ paginas.push([]); y = 786; }
+    var l = paginas[paginas.length - 1], topo = y, base = topo - altura;
+    l.push(PDF_COR.papel + " rg " + X + " " + Math.round(base) + " " + LARG + " " + Math.round(altura) + " re f");
+    l.push(PDF_COR.linha + " RG 1 w " + X + " " + Math.round(base) + " " + LARG + " " + Math.round(altura) + " re S");
+    l.push(PDF_COR.ouro + " rg " + X + " " + Math.round(topo - 4) + " " + LARG + " 4 re f");
+    var cy = topo - 30;
+    if (tag){ pdfTexto(l, "F2", 10, PDF_COR.ouroEscuro, IX, cy, tag); cy -= 26; }
+    titulo.forEach(function(t){ pdfTexto(l, "F2", 16, PDF_COR.texto, IX, cy, t); cy -= 21; });
+    cy -= 4;
+    oque.forEach(function(t){ pdfTexto(l, "F1", 11.5, PDF_COR.suave, IX, cy, t); cy -= 16.5; });
+    cy -= 10;
+    pdfTexto(l, "F2", 10, PDF_COR.ouroEscuro, IX, cy, c.exRotulo.toUpperCase()); cy -= 19;
+    ex.forEach(function(t){ pdfTexto(l, "F1", 11, PDF_COR.texto, IX, cy, t); cy -= 15.5; });
+    if (alerta.length){
+      cy -= 10;
+      pdfTexto(l, "F2", 10, PDF_COR.ouroEscuro, IX, cy, c.alertaRotulo.toUpperCase()); cy -= 19;
+      alerta.forEach(function(t){ pdfTexto(l, "F1", 11, PDF_COR.texto, IX, cy, t); cy -= 15.5; });
+    }
+    y = base - 16;
+  });
+  var total = paginas.length;
+  var streams = paginas.map(function(l, i){
+    var s = [PDF_COR.gelo + " rg 0 0 595 842 re f"];
+    if (i === 0){
+      s.push(PDF_COR.verde + " rg 0 738 595 104 re f");
+      s.push(PDF_COR.ouro + " rg 0 734 595 4 re f");
+      pdfTexto(s, "F2", 11, PDF_COR.ouroClaro, X, 806, d.ref.toUpperCase());
+      pdfQuebrar(d.tema, 24, LARG, true).forEach(function(t, j){
+        pdfTexto(s, "F2", 24, PDF_COR.gelo, X, 776 - j * 29, t);
+      });
+      introLinhas.forEach(function(t, j){ pdfTexto(s, "F1", 12, PDF_COR.suave, X, 712 - j * 17, t); });
+    } else {
+      pdfTexto(s, "F2", 11, PDF_COR.texto, X, 810, d.tema);
+      s.push(PDF_COR.ouro + " rg " + X + " 798 40 3 re f");
+    }
+    s = s.concat(l);
+    pdfTexto(s, "F2", 10, PDF_COR.ouroEscuro, X, 36, "APP GECOR");
+    var numero = "Página " + (i + 1) + " de " + total;
+    pdfTexto(s, "F1", 10, PDF_COR.suave, 595 - X - numero.length * 5, 36, numero);
+    return s.join("\n");
+  });
+  montarPdf(streams, 595, 842, "cards-" + id + "-app-gecor.pdf");
+}
+document.getElementById("slides-pdf").addEventListener("click", baixarSlidesPdf);
+document.querySelectorAll("[data-cards-pdf]").forEach(function(b){
+  b.addEventListener("click", function(){ baixarCardsPdf(b.getAttribute("data-cards-pdf")); });
+});
 renderTrilha();
 renderGlossario("");
 
