@@ -13,7 +13,7 @@
      acesso, para não baixar dezenas de MB de uma vez. */
 'use strict';
 
-var VERSAO = 'v2';
+var VERSAO = 'v3';
 var CACHE_PRE = 'app-gecor-' + VERSAO + '-precache';
 var CACHE_RUNTIME = 'app-gecor-' + VERSAO + '-runtime';
 var CACHES_ATUAIS = [CACHE_PRE, CACHE_RUNTIME];
